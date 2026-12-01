@@ -14,10 +14,11 @@
 
 1. [¿Qué hay en esta carpeta?](#qué-hay-en-esta-carpeta)
 2. [Plantillas disponibles](#plantillas-disponibles)
-3. [Presupuesto del proyecto](#presupuesto-del-proyecto)
-4. [Presupuesto de la empresa](#presupuesto-de-la-empresa)
-5. [Estructura de la carpeta](#estructura-de-la-carpeta)
-6. [Cómo agregar una plantilla nueva](#cómo-agregar-una-plantilla-nueva)
+3. [Project Charter (Acta de Constitución)](#project-charter-acta-de-constitución)
+4. [Presupuesto del proyecto](#presupuesto-del-proyecto)
+5. [Presupuesto de la empresa](#presupuesto-de-la-empresa)
+6. [Estructura de la carpeta](#estructura-de-la-carpeta)
+7. [Cómo agregar una plantilla nueva](#cómo-agregar-una-plantilla-nueva)
 
 ## ¿Qué hay en esta carpeta?
 
@@ -26,23 +27,38 @@ para planear, presentar y dar seguimiento al proyecto y a la empresa (presupuest
 
 Cada plantilla tiene su propia subcarpeta con:
 
-- el archivo **editable** (`.docx`), para actualizarlo cuando cambien los datos;
+- el archivo **editable** (`.docx`), cuando existe, para actualizarlo si cambian los datos;
 - una subcarpeta **`pdf/`** con la versión lista para entregar o imprimir;
 - una subcarpeta **`imagenes/`** con las páginas del PDF, para verlas aquí sin descargar nada.
 
 Todas usan la identidad visual de SICPES: sus logotipos, tipografía Arial y la paleta oficial
 (`#2F8A5C` · `#4CAF50` · `#81C784` · `#C7CCB9` · `#FDFBF7`).
 
-## Plantillas disponibles
 
-| Plantilla | ¿Para qué sirve? | Editable | PDF |
-| :--- | :--- | :--- | :--- |
-| **Presupuesto del proyecto** | Lo que cuesta desarrollar y poner en operación la plataforma SICPES; se presenta al cliente para su aprobación. | [Presupuesto_Proyecto_SICPES.docx](presupuesto-proyecto/Presupuesto_Proyecto_SICPES.docx) | [Presupuesto_Proyecto_SICPES.pdf](presupuesto-proyecto/pdf/Presupuesto_Proyecto_SICPES.pdf) |
-| **Presupuesto de la empresa** | Lo que cuesta operar durante un año la empresa que desarrolla y mantiene SICPES. | [Presupuesto_Empresa_SICPES.docx](presupuesto-empresa/Presupuesto_Empresa_SICPES.docx) | [Presupuesto_Empresa_SICPES.pdf](presupuesto-empresa/pdf/Presupuesto_Empresa_SICPES.pdf) |
+## Project Charter (Acta de Constitución)
 
-Todos los precios son **reales**: se consultaron en noviembre de 2026 en las páginas oficiales de cada
-servicio o en tiendas y fuentes públicas, y se convirtieron a pesos con el tipo de cambio FIX de Banxico
-(US$1 = $19.16 · €1 = $20.85). Cada documento incluye sus supuestos y los enlaces a sus fuentes.
+Documento que **autoriza formalmente el arranque de SICPES**. Define el nombre y las siglas del
+proyecto, el equipo y sus roles, el planteamiento del problema, el objetivo general y los objetivos
+específicos, los entregables, el alcance, los supuestos y riesgos, los recursos, el tiempo y las
+adquisiciones. Al final lleva las **firmas del equipo y del cliente**.
+
+<p align="center">
+  <a href="project-charter/pdf/project_charter.pdf">
+    <img src="./project-charter/imagenes/project-charter-pagina-1.png" alt="Project Charter de SICPES, página 1" width="49%"/>
+  </a>
+  <a href="project-charter/pdf/project_charter.pdf">
+    <img src="./project-charter/imagenes/project-charter-pagina-2.png" alt="Project Charter de SICPES, página 2" width="49%"/>
+  </a>
+</p>
+
+| Dato | Valor |
+| :--- | :--- |
+| **Proyecto** | Sistema Integral de Control de Pensión de Estudiantes (**SICPES**) |
+| **Equipo** | 5 integrantes y un docente asesor/evaluador |
+| **Avance reportado** | 18 de noviembre de 2026 |
+| **Entrega final** | Diciembre de 2026 |
+| **Costo del proyecto** | Ver [Presupuesto del proyecto](#presupuesto-del-proyecto) |
+| **Estado** | Firmado por el equipo y el cliente |
 
 ## Presupuesto del proyecto
 
@@ -107,6 +123,10 @@ colaboradores en nómina y trabajo remoto. Lo elabora el equipo y lo **autoriza 
 ```text
 plantillas/
 ├── README.md                                   # este documento
+├── project-charter/
+│   ├── pdf/
+│   │   └── project_charter.pdf                 # acta de constitución firmada
+│   └── imagenes/                               # páginas del PDF (2)
 ├── presupuesto-proyecto/
 │   ├── Presupuesto_Proyecto_SICPES.docx        # editable
 │   ├── pdf/

@@ -214,6 +214,21 @@ Se eligieron tonos verdes porque transmiten confianza, calma y hogar, y hacen qu
 
 ## Gestión del Proyecto
 
+### Acta de Constitución del Proyecto (Project Charter)
+
+El Project Charter autoriza formalmente el inicio de SICPES: define el equipo y sus roles, el planteamiento del problema, el objetivo general y los objetivos específicos, los entregables, el alcance, los supuestos y riesgos, los recursos, el tiempo y las adquisiciones. Está firmado por el equipo y por el cliente.
+
+<p align="center">
+  <a href="plantillas/project-charter/pdf/project_charter.pdf">
+    <img src="./plantillas/project-charter/imagenes/project-charter-pagina-1.png" alt="Project Charter de SICPES, página 1" width="49%"/>
+  </a>
+  <a href="plantillas/project-charter/pdf/project_charter.pdf">
+    <img src="./plantillas/project-charter/imagenes/project-charter-pagina-2.png" alt="Project Charter de SICPES, página 2" width="49%"/>
+  </a>
+</p>
+
+Documento completo: [project_charter.pdf](plantillas/project-charter/pdf/project_charter.pdf) · Más plantillas en el [README de plantillas](plantillas/README.md).
+
 ### Estructura Organizacional
 
 El organigrama muestra cómo se reparte el trabajo en el equipo: la líder de proyecto coordina, y cada integrante se encarga de un área (backend, base de datos, frontend), mientras que las pruebas, el soporte y la documentación son responsabilidad de todo el equipo.
