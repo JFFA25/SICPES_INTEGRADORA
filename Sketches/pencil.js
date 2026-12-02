@@ -14,16 +14,15 @@
   const HAND = "'Patrick Hand', 'Caveat', cursive, system-ui";
   const DISPLAY = "'Caveat', 'Patrick Hand', cursive, system-ui";
 
-  const SHARED = ['splash', 'loading', 'forgotPassword', 'lockAccount', 'unlockAccount', 'aboutSoftware', 'aboutTeam'];
-  const STUDENT = ['splash', 'loading', 'landing', 'studentLogin', 'forgotPassword', 'lockAccount', 'unlockAccount', 'register', 'verifyEmail', 'home', 'reserve', 'roomDetail', 'requestStatus', 'payments', 'paymentDetail', 'rateService', 'rateConfirm', 'profile', 'aboutSoftware', 'aboutTeam'];
-  const ADMIN = ['splash', 'loading', 'adminLogin', 'forgotPassword', 'lockAccount', 'unlockAccount', 'reservations', 'assignRoom', 'pendingPayments', 'validatePayment', 'debts', 'floors', 'settings', 'aboutSoftware', 'aboutTeam'];
+  const SHARED = ['splash', 'loading', 'forgotPassword', 'aboutSoftware', 'aboutTeam'];
+  const STUDENT = ['splash', 'loading', 'landing', 'studentLogin', 'forgotPassword', 'register', 'verifyEmail', 'home', 'reserve', 'roomDetail', 'requestStatus', 'payments', 'paymentDetail', 'rateService', 'rateConfirm', 'profile', 'aboutSoftware', 'aboutTeam'];
+  const ADMIN = ['splash', 'loading', 'adminLogin', 'forgotPassword', 'reservations', 'assignRoom', 'pendingPayments', 'validatePayment', 'debts', 'floors', 'settings', 'aboutSoftware', 'aboutTeam'];
 
   const META = {
-    splash: { code: 'C1', title: 'SPLASH SCREEN' }, landing: { code: 'E1', title: 'LANDING' }, studentLogin: { code: 'E2', title: 'INICIAR SESIÓN' },
-    forgotPassword: { code: 'E3', title: 'RECUPERAR CONTRASEÑA' }, lockAccount: { code: 'C2', title: 'CUENTA BLOQUEADA' },
-    unlockAccount: { code: 'C3', title: 'CÓDIGO DE DESBLOQUEO' }, register: { code: 'E4', title: 'CREAR CUENTA' },
+    splash: { code: 'C1', title: 'SPLASH SCREEN' }, landing: { code: 'E1', title: 'HOME / INICIO' }, studentLogin: { code: 'E2', title: 'INICIAR SESIÓN' },
+    forgotPassword: { code: 'E3', title: 'RECUPERAR CONTRASEÑA' }, register: { code: 'E4', title: 'CREAR CUENTA' },
     verifyEmail: { code: 'E5', title: 'VERIFICAR CORREO' }, loading: { code: 'E6', title: 'LOADING SCREEN' },
-    home: { code: 'E7', title: 'INICIO' }, reserve: { code: 'E8', title: 'RESERVAR HABITACIÓN' },
+    home: { code: 'E7', title: 'PANEL DEL RESIDENTE' }, reserve: { code: 'E8', title: 'RESERVAR HABITACIÓN' },
     roomDetail: { code: 'E9', title: 'DETALLE DE HABITACIÓN' }, requestStatus: { code: 'E10', title: 'ESTADO DE MI PETICIÓN' },
     payments: { code: 'E11', title: 'GESTIÓN DE PAGOS' }, paymentDetail: { code: 'E12', title: 'DETALLE DE PAGO' },
     rateService: { code: 'E13', title: 'EVALUAR EL SERVICIO' }, rateConfirm: { code: 'E14', title: 'EVALUACIÓN ENVIADA' },
@@ -39,11 +38,9 @@
     landing: 'CTA principal -> abre E8',
     studentLogin: 'valida credenciales -> E6',
     forgotPassword: 'envía enlace -> vuelve a login',
-    lockAccount: '3 intentos -> desbloqueo C3',
-    unlockAccount: 'valida OTP 6 dígitos -> E6',
     register: 'registro -> verificar correo E5',
     verifyEmail: 'confirma OTP -> carga E6',
-    loading: 'sincroniza -> redirige a Home',
+    loading: 'sincroniza -> redirige al destino',
     home: 'resumen residente -> E8 / E11',
     reserve: 'configura y solicita -> E10',
     roomDetail: 'solicitar cuarto -> abre E10',
@@ -218,7 +215,7 @@
   function resolveActionDest(action, role) {
     if (!action) return null;
     const isAdmin = role === 'admin';
-    if (action === 'student-login' || action === 'admin-login' || action === 'verify-email' || action === 'unlock-code') return 'loading';
+    if (action === 'student-login' || action === 'admin-login' || action === 'verify-email') return 'loading';
     if (action === 'register') return 'verifyEmail';
     if (action === 'forgot-send') return isAdmin ? 'adminLogin' : 'studentLogin';
     if (action === 'reserve' || action === 'room-request') return 'requestStatus';
@@ -479,7 +476,7 @@
           const sb = rel(socSvg);
           if (sb) {
             const prov = socSvg.getAttribute('data-social') || '';
-            const glyph = prov === 'google' ? 'G' : prov === 'facebook' ? 'f' : prov === 'linkedin' ? 'in' : '•';
+            const glyph = prov === 'google' ? 'G' : prov === 'github' ? 'GH' : prov === 'discord' ? 'DC' : '•';
             r.circle(sb.cx, sb.cy, Math.max(13, sb.w), { stroke: PEN, strokeWidth: 1.2, fill: '#F5F0E3', fillStyle: 'solid', roughness: 0.7 });
             centeredText(group, sb.cx, sb.cy + 3.5, glyph, 9.5, { weight: 700, display: true });
           }

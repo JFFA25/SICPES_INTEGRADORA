@@ -4,9 +4,9 @@
 // ============================================================
 window.PENCIL_SCREENS = {
   landing: {
-    code: 'E1', title: 'LANDING', role: 'Estudiante',
+    code: 'E1', title: 'HOME / INICIO', role: 'Estudiante',
     mobile: [
-      {type:'tag', text:'E1 · LANDING', x:32, y:40},
+      {type:'tag', text:'E1 · HOME / INICIO', x:32, y:40},
       {type:'phoneFrame', x:20, y:26, w:400, h:828},
       {type:'header', x:36, y:60, w:368, h:30, label:'SICPES RESIDENCIAL'},
       {type:'button', x:310, y:62, w:84, h:26, text:'Entrar', style:'outline', go:'studentLogin'},
@@ -35,7 +35,7 @@ window.PENCIL_SCREENS = {
       {type:'note', x:250, y:695, text:'toca tarjeta -> abre E9', target:{x:220, y:640}}
     ],
     desktop: [
-      {type:'tag', text:'E1 · LANDING PWA', x:44, y:48},
+      {type:'tag', text:'E1 · HOME / INICIO PWA', x:44, y:48},
       {type:'browserFrame', x:30, y:30, w:1140, h:760, url:'https://app.sicpes.mx'},
       {type:'header', x:50, y:76, w:1100, h:38, label:'SICPES · SISTEMA INTEGRAL RESIDENCIAL'},
       {type:'topNav', x:420, y:84, w:420, items:['Inicio', 'Habitaciones', 'Servicios', 'Reglamento', 'Contacto']},
@@ -90,13 +90,12 @@ window.PENCIL_SCREENS = {
       {type:'button', x:36, y:402, w:368, h:42, text:'Entrar', style:'hatched', go:'loading'},
       {type:'divider', x:36, y:470, w:368, text:'O CONTINÚA CON'},
       {type:'button', x:36, y:494, w:116, h:36, text:'Google', style:'outline', go:'loading'},
-      {type:'button', x:162, y:494, w:116, h:36, text:'Facebook', style:'outline', go:'loading'},
-      {type:'button', x:288, y:494, w:116, h:36, text:'LinkedIn', style:'outline', go:'loading'},
+      {type:'button', x:162, y:494, w:116, h:36, text:'GitHub', style:'outline', go:'loading'},
+      {type:'button', x:288, y:494, w:116, h:36, text:'Discord', style:'outline', go:'loading'},
       {type:'card', x:36, y:560, w:368, h:65},
       {type:'subtitle', x:56, y:588, text:'¿No tienes una cuenta todavia?', size:12},
       {type:'button', x:260, y:575, w:130, h:32, text:'Regístrate aquí', style:'hatched', go:'register'},
       {type:'note', x:280, y:435, text:'valida y abre E6 / E7', target:{x:220, y:423}},
-      {type:'note', x:45, y:640, text:'3 fallos -> abre C2', target:{x:120, y:423}, go:'lockAccount'},
       {type:'note', x:210, y:640, text:'enlace a registro E4', target:{x:325, y:591}}
 
     ],
@@ -118,11 +117,10 @@ window.PENCIL_SCREENS = {
       {type:'button', x:640, y:475, w:400, h:44, text:'Entrar al panel', style:'hatched', go:'loading'},
       {type:'divider', x:640, y:540, w:400, text:'O ACCEDE CON CUENTA VINCULADA'},
       {type:'button', x:640, y:560, w:125, h:36, text:'Google', style:'outline', go:'loading'},
-      {type:'button', x:778, y:560, w:125, h:36, text:'Facebook', style:'outline', go:'loading'},
-      {type:'button', x:915, y:560, w:125, h:36, text:'LinkedIn', style:'outline', go:'loading'},
+      {type:'button', x:778, y:560, w:125, h:36, text:'GitHub', style:'outline', go:'loading'},
+      {type:'button', x:915, y:560, w:125, h:36, text:'Discord', style:'outline', go:'loading'},
       {type:'button', x:730, y:618, w:220, h:28, text:'¿Nuevo residente? Crea tu cuenta', style:'link', go:'register'},
       {type:'note', x:900, y:455, text:'abre E3', target:{x:735, y:452}},
-      {type:'note', x:620, y:640, text:'3 fallos -> abre C2', target:{x:740, y:495}, go:'lockAccount'},
       {type:'note', x:950, y:640, text:'abre E4', target:{x:840, y:632}}
     ]
   },
@@ -795,8 +793,7 @@ window.PENCIL_SCREENS = {
       {type:'subtitle', x:56, y:428, text:'🔒 Acceso registrado y monitoreado', size:11},
       {type:'button', x:36, y:465, w:368, h:42, text:'Entrar al panel', style:'hatched', go:'reservations'},
       {type:'button', x:36, y:520, w:368, h:36, text:'← Volver al portal de estudiantes', style:'outline', go:'studentLogin'},
-      {type:'note', x:240, y:580, text:'valida admin y abre A2', target:{x:220, y:486}},
-      {type:'note', x:45, y:580, text:'3 fallos -> abre C2', target:{x:140, y:486}, go:'lockAccount'}
+      {type:'note', x:240, y:580, text:'valida admin y abre A2', target:{x:220, y:486}}
     ],
     desktop: [
       {type:'tag', text:'A1 · ACCESO ADMIN PWA', x:44, y:48},
@@ -809,8 +806,7 @@ window.PENCIL_SCREENS = {
       {type:'field', x:400, y:340, w:400, label:'CORREO DE ADMINISTRADOR'},
       {type:'field', x:400, y:415, w:400, label:'CONTRASEÑA'},
       {type:'button', x:400, y:490, w:400, h:44, text:'Entrar al panel administrativo', style:'hatched', go:'reservations'},
-      {type:'note', x:780, y:555, text:'abre reservaciones A2', target:{x:600, y:512}},
-      {type:'note', x:400, y:555, text:'3 fallos -> abre C2', target:{x:500, y:512}, go:'lockAccount'}
+      {type:'note', x:780, y:555, text:'abre reservaciones A2', target:{x:600, y:512}}
     ]
   },
 
@@ -1199,97 +1195,6 @@ window.PENCIL_SCREENS = {
       {type:'button', x:310, y:542, w:275, h:38, text:'Acerca del software (C4)', style:'outline', go:'aboutSoftware'},
       {type:'button', x:605, y:542, w:275, h:38, text:'Acerca del equipo / empresa (C5)', style:'outline', go:'aboutTeam'},
       {type:'note', x:770, y:615, text:'pantalla inicial comun a ambos roles', target:{x:600, y:500}, go:'landing'}
-    ]
-  },
-
-  lockAccount: {
-    code: 'C2', title: 'CUENTA BLOQUEADA', role: 'Común',
-    mobile: [
-      {type:'tag', text:'C2 · CUENTA BLOQUEADA (COMÚN)', x:32, y:40},
-      {type:'phoneFrame', x:20, y:26, w:400, h:828},
-      {type:'header', x:36, y:60, w:368, h:30, label:'SEGURIDAD · BLOQUEO DE CUENTA'},
-      {type:'avatar', x:220, y:135, r:32},
-      {type:'chip', x:130, y:185, text:'ALERTA: 3 INTENTOS FALLIDOS'},
-      {type:'title', x:52, y:238, text:'Cuenta bloqueada temporalmente', size:22},
-      {type:'subtitle', x:44, y:264, text:'Se supero el limite de intentos de autenticacion permitidos.', size:11},
-      {type:'card', x:36, y:295, w:368, h:130},
-      {type:'title', x:54, y:328, text:'Tiempo restante de bloqueo: 15:00 min', size:15},
-      {type:'subtitle', x:54, y:354, text:'Por seguridad hemos protegido tu cuenta.', size:11},
-      {type:'subtitle', x:54, y:376, text:'Puedes desbloquearla con un codigo OTP enviado a tu correo.', size:11},
-      {type:'button', x:36, y:450, w:368, h:44, text:'Solicitar codigo de desbloqueo →', style:'hatched', go:'unlockAccount'},
-      {type:'button', x:36, y:506, w:368, h:38, text:'Recuperar contraseña por correo', style:'outline', go:'forgotPassword'},
-      {type:'button', x:36, y:556, w:368, h:36, text:'← Volver a Iniciar sesion', style:'link', go:'studentLogin'},
-      {type:'note', x:220, y:625, text:'solicita OTP -> abre C3', target:{x:220, y:472}, go:'unlockAccount'}
-    ],
-    desktop: [
-      {type:'tag', text:'C2 · CUENTA BLOQUEADA PWA (COMÚN)', x:44, y:48},
-      {type:'browserFrame', x:30, y:30, w:1140, h:760, url:'https://app.sicpes.mx/bloqueo'},
-      {type:'header', x:50, y:76, w:1100, h:38, label:'SICPES · PROTECCIÓN CONTRA ACCESOS NO AUTORIZADOS'},
-      {type:'card', x:280, y:150, w:640, h:500},
-      {type:'avatar', x:600, y:210, r:34},
-      {type:'chip', x:480, y:260, text:'BLOQUEO POR 3 INTENTOS FALLIDOS'},
-      {type:'title', x:375, y:315, text:'Tu cuenta ha sido bloqueada por seguridad', size:24},
-      {type:'subtitle', x:350, y:342, text:'Detectamos multiples intentos fallidos en Estudiante (E2) o Admin (A1).', size:12},
-      {type:'card', x:330, y:368, w:540, h:95},
-      {type:'title', x:355, y:400, text:'Temporizador de seguridad: 15:00 minutos', size:16},
-      {type:'subtitle', x:355, y:428, text:'Verifica tu identidad mediante codigo de 6 digitos para reactivar el acceso.', size:12},
-      {type:'button', x:330, y:485, w:540, h:44, text:'Desbloquear cuenta mediante codigo (C3) →', style:'hatched', go:'unlockAccount'},
-      {type:'button', x:330, y:542, w:260, h:38, text:'Recuperar contraseña (E3)', style:'outline', go:'forgotPassword'},
-      {type:'button', x:610, y:542, w:260, h:38, text:'Volver al login (E2 / A1)', style:'outline', go:'studentLogin'},
-      {type:'note', x:770, y:605, text:'pasa a verificacion C3', target:{x:600, y:507}, go:'unlockAccount'}
-    ]
-  },
-
-  unlockAccount: {
-    code: 'C3', title: 'CÓDIGO DE DESBLOQUEO', role: 'Común',
-    mobile: [
-      {type:'tag', text:'C3 · CÓDIGO DE DESBLOQUEO (COMÚN)', x:32, y:40},
-      {type:'phoneFrame', x:20, y:26, w:400, h:828},
-      {type:'header', x:36, y:60, w:368, h:30, label:'DESBLOQUEO CON CÓDIGO OTP'},
-      {type:'avatar', x:220, y:125, r:26},
-      {type:'title', x:46, y:182, text:'Desbloquear cuenta', size:23},
-      {type:'subtitle', x:46, y:208, text:'Ingresa el codigo de 6 digitos enviado a tu correo registrado.', size:11},
-      {type:'card', x:42, y:245, w:50, h:58},
-      {type:'title', x:60, y:282, text:'8', size:22},
-      {type:'card', x:102, y:245, w:50, h:58},
-      {type:'title', x:120, y:282, text:'4', size:22},
-      {type:'card', x:162, y:245, w:50, h:58},
-      {type:'title', x:180, y:282, text:'1', size:22},
-      {type:'card', x:222, y:245, w:50, h:58},
-      {type:'title', x:240, y:282, text:'9', size:22},
-      {type:'card', x:282, y:245, w:50, h:58},
-      {type:'title', x:300, y:282, text:'0', size:22},
-      {type:'card', x:342, y:245, w:50, h:58},
-      {type:'title', x:360, y:282, text:'2', size:22},
-      {type:'button', x:36, y:335, w:368, h:44, text:'Validar codigo y desbloquear →', style:'hatched', go:'loading'},
-      {type:'button', x:36, y:392, w:368, h:38, text:'Reenviar codigo de seguridad', style:'outline', go:'unlockAccount'},
-      {type:'button', x:36, y:444, w:368, h:34, text:'← Volver a Iniciar sesion', style:'link', go:'studentLogin'},
-      {type:'note', x:220, y:515, text:'codigo valido -> abre carga E6', target:{x:220, y:357}, go:'loading'}
-    ],
-    desktop: [
-      {type:'tag', text:'C3 · CÓDIGO DE DESBLOQUEO PWA (COMÚN)', x:44, y:48},
-      {type:'browserFrame', x:30, y:30, w:1140, h:760, url:'https://app.sicpes.mx/desbloquear'},
-      {type:'header', x:50, y:76, w:1100, h:38, label:'SICPES · VALIDACIÓN DE CÓDIGO DE DESBLOQUEO'},
-      {type:'card', x:300, y:150, w:600, h:480},
-      {type:'avatar', x:600, y:205, r:28},
-      {type:'title', x:410, y:265, text:'Codigo de verificacion para desbloqueo', size:24},
-      {type:'subtitle', x:380, y:292, text:'Introduce los 6 digitos enviados por Mailtrap / Twilio a tu cuenta.', size:12},
-      {type:'card', x:380, y:325, w:62, h:68},
-      {type:'title', x:404, y:368, text:'8', size:24},
-      {type:'card', x:456, y:325, w:62, h:68},
-      {type:'title', x:480, y:368, text:'4', size:24},
-      {type:'card', x:532, y:325, w:62, h:68},
-      {type:'title', x:556, y:368, text:'1', size:24},
-      {type:'card', x:608, y:325, w:62, h:68},
-      {type:'title', x:632, y:368, text:'9', size:24},
-      {type:'card', x:684, y:325, w:62, h:68},
-      {type:'title', x:708, y:368, text:'0', size:24},
-      {type:'card', x:760, y:325, w:62, h:68},
-      {type:'title', x:784, y:368, text:'2', size:24},
-      {type:'button', x:380, y:425, w:442, h:44, text:'Confirmar codigo y reactivar cuenta (E6)', style:'hatched', go:'loading'},
-      {type:'button', x:380, y:482, w:215, h:36, text:'Reenviar codigo OTP', style:'outline', go:'unlockAccount'},
-      {type:'button', x:607, y:482, w:215, h:36, text:'Volver al login', style:'outline', go:'studentLogin'},
-      {type:'note', x:760, y:560, text:'desbloquea y sincroniza en E6', target:{x:600, y:447}, go:'loading'}
     ]
   },
 

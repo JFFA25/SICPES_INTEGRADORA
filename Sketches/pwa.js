@@ -30,15 +30,13 @@ const PWA_RATING_LABELS = { 1: 'Muy insatisfecho', 2: 'Insatisfecho', 3: 'Neutra
 /* Catálogo de pantallas, códigos, roles y rutas visibles en la barra de direcciones. */
 const PWA_SCREENS = {
   splash: { role: 'shared', title: 'Splash Screen', label: 'SPLASH SCREEN', route: '/splash' },
-  landing: { role: 'student', title: 'Landing', label: 'LANDING', route: '/' },
+  landing: { role: 'student', title: 'Home / Inicio', label: 'HOME / INICIO', route: '/' },
   studentLogin: { role: 'student', title: 'Iniciar sesión', label: 'INICIAR SESIÓN', route: '/login' },
   forgotPassword: { role: 'shared', title: 'Recuperar contraseña', label: 'RECUPERAR CONTRASEÑA', route: '/recuperar' },
-  lockAccount: { role: 'shared', title: 'Cuenta bloqueada', label: 'CUENTA BLOQUEADA', route: '/bloqueo' },
-  unlockAccount: { role: 'shared', title: 'Código de desbloqueo', label: 'DESBLOQUEAR CUENTA', route: '/desbloquear' },
   register: { role: 'student', title: 'Crear cuenta', label: 'CREAR CUENTA', route: '/registro' },
   verifyEmail: { role: 'student', title: 'Verificar correo', label: 'VERIFICAR CORREO', route: '/verificar-correo' },
   loading: { role: 'shared', title: 'Loading Screen', label: 'LOADING SCREEN', route: '/cargando' },
-  home: { role: 'student', title: 'Inicio', label: 'INICIO', route: '/panel' },
+  home: { role: 'student', title: 'Panel del residente', label: 'PANEL DEL RESIDENTE', route: '/panel' },
   reserve: { role: 'student', title: 'Reservar habitación', label: 'RESERVAR HABITACIÓN', route: '/reservar' },
   roomDetail: { role: 'student', title: 'Detalle de habitación', label: 'DETALLE DE HABITACIÓN', route: '/habitacion' },
   requestStatus: { role: 'student', title: 'Estado de mi petición', label: 'ESTADO DE MI PETICIÓN', route: '/peticion' },
@@ -58,23 +56,21 @@ const PWA_SCREENS = {
   floors: { role: 'admin', title: 'Pisos', label: 'PISOS', route: '/admin/pisos' },
   settings: { role: 'admin', title: 'Configuración global', label: 'CONFIGURACIÓN', route: '/admin/configuracion' }
 };
-const PWA_SHARED = ['splash','loading','forgotPassword','lockAccount','unlockAccount','aboutSoftware','aboutTeam'];
-const PWA_CODES = { splash:'C1', landing:'E1', studentLogin:'E2', forgotPassword:'E3', lockAccount:'C2', unlockAccount:'C3', register:'E4', verifyEmail:'E5', loading:'E6', home:'E7', reserve:'E8', roomDetail:'E9', requestStatus:'E10', payments:'E11', paymentDetail:'E12', rateService:'E13', rateConfirm:'E14', profile:'E15', aboutSoftware:'C4', aboutTeam:'C5', adminLogin:'A1', reservations:'A2', assignRoom:'A3', pendingPayments:'A4', validatePayment:'A5', debts:'A6', floors:'A7', settings:'A8' };
-const PWA_STUDENT = ['splash','loading','landing','studentLogin','forgotPassword','lockAccount','unlockAccount','register','verifyEmail','home','reserve','roomDetail','requestStatus','payments','paymentDetail','rateService','rateConfirm','profile','aboutSoftware','aboutTeam'];
-const PWA_ADMIN = ['splash','loading','adminLogin','forgotPassword','lockAccount','unlockAccount','reservations','assignRoom','pendingPayments','validatePayment','debts','floors','settings','aboutSoftware','aboutTeam'];
+const PWA_SHARED = ['splash','loading','forgotPassword','aboutSoftware','aboutTeam'];
+const PWA_CODES = { splash:'C1', landing:'E1', studentLogin:'E2', forgotPassword:'E3', register:'E4', verifyEmail:'E5', loading:'E6', home:'E7', reserve:'E8', roomDetail:'E9', requestStatus:'E10', payments:'E11', paymentDetail:'E12', rateService:'E13', rateConfirm:'E14', profile:'E15', aboutSoftware:'C4', aboutTeam:'C5', adminLogin:'A1', reservations:'A2', assignRoom:'A3', pendingPayments:'A4', validatePayment:'A5', debts:'A6', floors:'A7', settings:'A8' };
+const PWA_STUDENT = ['splash','loading','landing','studentLogin','forgotPassword','register','verifyEmail','home','reserve','roomDetail','requestStatus','payments','paymentDetail','rateService','rateConfirm','profile','aboutSoftware','aboutTeam'];
+const PWA_ADMIN = ['splash','loading','adminLogin','forgotPassword','reservations','assignRoom','pendingPayments','validatePayment','debts','floors','settings','aboutSoftware','aboutTeam'];
 const PWA_ROOTS = new Set(['splash','landing','home','reserve','payments','profile','reservations','pendingPayments','floors','settings']);
 /* Acciones disponibles por pantalla: [destino, texto visible]. */
 const PWA_ACTIONS = {
-  splash:[['loading','Continuar a Loading Screen'],['landing','Ir a Landing (Estudiante)'],['adminLogin','Ir a Login Administrador']],
+  splash:[['loading','Continuar a Loading Screen'],['landing','Ir a Home / Inicio (Estudiante)'],['adminLogin','Ir a Login Administrador']],
   landing:[['studentLogin','Iniciar sesión'],['reserve','Explorar habitaciones'],['roomDetail','Habitación destacada'],['aboutSoftware','Acerca del software'],['aboutTeam','Acerca del equipo']],
-  studentLogin:[['loading','Entrar al panel'],['forgotPassword','¿Olvidaste tu contraseña?'],['lockAccount','3 intentos fallidos → Bloqueo'],['register','Crear una cuenta nueva']],
-  forgotPassword:[['studentLogin','Enviar enlace (Estudiante)'],['adminLogin','Enviar enlace (Administrador)'],['unlockAccount','Tengo código de verificación']],
-  lockAccount:[['unlockAccount','Solicitar código de desbloqueo'],['forgotPassword','Recuperar contraseña por correo']],
-  unlockAccount:[['loading','Validar código y entrar'],['studentLogin','Volver a Login Estudiante'],['adminLogin','Volver a Login Admin']],
+  studentLogin:[['loading','Entrar al panel'],['forgotPassword','¿Olvidaste tu contraseña?'],['register','Crear una cuenta nueva']],
+  forgotPassword:[['studentLogin','Enviar enlace (Estudiante)'],['adminLogin','Enviar enlace (Administrador)']],
 
   register:[['verifyEmail','Registrarse'],['studentLogin','¿Ya tienes cuenta? Iniciar sesión']],
   verifyEmail:[['loading','Verificar código'],['register','Reenviar código']],
-  loading:[['landing','Terminar carga → Landing'],['adminLogin','Terminar carga → Login Admin'],['home','Ir a Inicio (Estudiante)'],['reservations','Ir a Reservaciones (Admin)']],
+  loading:[['landing','Terminar carga → Home / Inicio'],['adminLogin','Terminar carga → Login Admin'],['home','Ir a Panel del residente'],['reservations','Ir a Reservaciones (Admin)']],
   home:[['reserve','Tarjeta Reservar'],['requestStatus','Tarjeta Estado de mi petición'],['payments','Tarjeta Próximo pago'],['roomDetail','Habitación destacada'],['rateService','Evaluar el servicio'],['profile','Barra lateral: Cuenta']],
   reserve:[['roomDetail','Ver detalle de habitación'],['requestStatus','Confirmar reservación'],['payments','Barra lateral: Pagos'],['profile','Barra lateral: Cuenta']],
   roomDetail:[['requestStatus','Solicitar esta habitación'],['reserve','Volver al catálogo']],
@@ -86,7 +82,7 @@ const PWA_ACTIONS = {
   profile:[['aboutSoftware','Acerca del software'],['aboutTeam','Acerca del equipo / empresa'],['rateService','Evaluar el servicio'],['studentLogin','Cerrar sesión'],['home','Barra lateral: Inicio'],['reserve','Barra lateral: Reservar'],['payments','Barra lateral: Pagos']],
   aboutSoftware:[['aboutTeam','Ver equipo desarrollador'],['profile','Volver a Cuenta (Estudiante)'],['settings','Volver a Configuración (Admin)'],['splash','Pantalla inicial (Splash)']],
   aboutTeam:[['aboutSoftware','Acerca del software'],['profile','Volver a Cuenta (Estudiante)'],['settings','Volver a Configuración (Admin)']],
-  adminLogin:[['loading','Entrar al panel administrativo'],['forgotPassword','¿Olvidaste tu contraseña?'],['lockAccount','3 intentos fallidos → Bloqueo']],
+  adminLogin:[['loading','Entrar al panel administrativo'],['forgotPassword','¿Olvidaste tu contraseña?']],
 
   reservations:[['assignRoom','Seleccionar solicitud'],['pendingPayments','Panel superior: Pagos'],['floors','Panel superior: Pisos'],['settings','Panel superior: Configuración']],
   assignRoom:[['reservations','Asignar / Rechazar']],
@@ -155,7 +151,7 @@ function pwaLanding() {
   return `${pwaTopnav('student')}<div class="pwa-landing"><div class="pwa-landing-copy"><span class="pwa-eyebrow">VIVIENDA UNIVERSITARIA · 2025</span><h1 class="pwa-display">Encuentra tu espacio ideal para vivir y estudiar</h1><p class="pwa-lead">Una residencia segura, cómoda y cerca de tu campus. Gestiona reservaciones y pagos desde un solo panel web.</p><div class="pwa-cta-row"><button class="pwa-button pwa-primary" data-pwa-go="roomDetail">Explorar habitaciones →</button><button class="pwa-button pwa-secondary" data-pwa-go="studentLogin">Iniciar sesión</button></div><div class="pwa-feature-row"><article class="pwa-feature" data-pwa-go="aboutSoftware"><strong>Acerca de SICPES</strong><small>FICHA TÉCNICA</small></article><article class="pwa-feature" data-pwa-go="aboutTeam"><strong>Equipo / Empresa</strong><small>CRÉDITOS UTXJ</small></article><article class="pwa-feature" data-pwa-go="reserve"><strong>Pagos en línea</strong><small>SIN TRÁMITES</small></article></div></div><div class="pwa-landing-art"><div class="pwa-image-placeholder"><span>[ IMAGEN PRINCIPAL · 560 × 220 px ]</span></div><div class="pwa-art-note">Vista previa del panel de residente</div></div></div>`;
 }
 function pwaStudentLogin() {
-  return pwaAuthShell(`<div class="pwa-auth-art"><span class="pwa-eyebrow">PORTAL DEL RESIDENTE</span><h2 class="pwa-auth-title">Gestiona tu residencia desde el navegador</h2><p class="pwa-lead">Consulta tu habitación, tus pagos y avisos en un panel pensado para escritorio.</p><div class="pwa-image-placeholder pwa-tall"><span>[ IMAGEN · 640 × 280 px ]</span></div></div><div class="pwa-auth-card"><span class="pwa-eyebrow">INICIAR SESIÓN</span><h2 class="pwa-card-title">Qué gusto verte de nuevo.</h2>${pwaField('CORREO ELECTRÓNICO','nombre@correo.com','email')}${pwaField('CONTRASEÑA','••••••••','password')}<button class="pwa-button pwa-primary pwa-block" data-pwa-action="student-login">Entrar</button><button class="pwa-button pwa-secondary pwa-block" style="margin-top:8px" data-pwa-go="lockAccount">Simular bloqueo (3 intentos fallidos)</button><div class="pwa-divider">O CONTINÚA CON</div><div class="pwa-social"><button data-pwa-action="social">Google</button><button data-pwa-action="social">Facebook</button><button data-pwa-action="social">LinkedIn</button></div><p class="pwa-inline-link"><button data-pwa-go="forgotPassword">¿Olvidaste tu contraseña?</button></p><p class="pwa-inline-link">¿No tienes cuenta? <button data-pwa-go="register">Regístrate</button></p></div>`);
+  return pwaAuthShell(`<div class="pwa-auth-art"><span class="pwa-eyebrow">PORTAL DEL RESIDENTE</span><h2 class="pwa-auth-title">Gestiona tu residencia desde el navegador</h2><p class="pwa-lead">Consulta tu habitación, tus pagos y avisos en un panel pensado para escritorio.</p><div class="pwa-image-placeholder pwa-tall"><span>[ IMAGEN · 640 × 280 px ]</span></div></div><div class="pwa-auth-card"><span class="pwa-eyebrow">INICIAR SESIÓN</span><h2 class="pwa-card-title">Qué gusto verte de nuevo.</h2>${pwaField('CORREO ELECTRÓNICO','nombre@correo.com','email')}${pwaField('CONTRASEÑA','••••••••','password')}<button class="pwa-button pwa-primary pwa-block" data-pwa-action="student-login">Entrar</button><div class="pwa-divider">O CONTINÚA CON</div><div class="pwa-social"><button data-pwa-action="social">Google</button><button data-pwa-action="social">GitHub</button><button data-pwa-action="social">Discord</button></div><p class="pwa-inline-link"><button data-pwa-go="forgotPassword">¿Olvidaste tu contraseña?</button></p><p class="pwa-inline-link">¿No tienes cuenta? <button data-pwa-go="register">Regístrate</button></p></div>`);
 }
 function pwaRegister() {
   return pwaAuthShell(`<div class="pwa-auth-art"><span class="pwa-eyebrow">NUEVO RESIDENTE</span><h2 class="pwa-auth-title">Crea tu cuenta en minutos</h2><p class="pwa-lead">Registra tus datos una sola vez y administra tu estancia desde la web.</p><ul class="pwa-checklist"><li>Reserva tu habitación</li><li>Sube comprobantes de pago</li><li>Recibe avisos del residencial</li></ul></div><div class="pwa-auth-card"><span class="pwa-eyebrow">CREAR CUENTA</span><h2 class="pwa-card-title">Datos del residente</h2><div class="pwa-form-grid">${pwaField('NOMBRE COMPLETO','Nombre y apellidos')}${pwaField('CORREO ELECTRÓNICO','nombre@correo.com','email')}${pwaField('CONTRASEÑA','Mínimo 8 caracteres','password')}${pwaField('CONFIRMAR CONTRASEÑA','Repite tu contraseña','password')}</div><label class="pwa-checkline"><input type="checkbox"> Acepto los términos y condiciones y el aviso de privacidad.</label><button class="pwa-button pwa-primary pwa-block" data-pwa-action="register">Registrarse</button><p class="pwa-inline-link">¿Ya tienes cuenta? <button data-pwa-go="studentLogin">Iniciar sesión</button></p></div>`);
@@ -185,7 +181,7 @@ function pwaProfile() {
 
 /* --- Pantallas · Rol administrador --- */
 function pwaAdminLogin() {
-  return pwaAuthShell(`<div class="pwa-auth-art pwa-admin-art"><span class="pwa-eyebrow">SICPES · ACCESO RESTRINGIDO</span><h2 class="pwa-auth-title">Panel administrativo</h2><p class="pwa-lead">Gestiona reservaciones, cobros e inventario desde un escritorio.</p><div class="pwa-image-placeholder pwa-tall"><span>[ IMAGEN · 640 × 280 px ]</span></div></div><div class="pwa-auth-card"><span class="pwa-eyebrow">INICIAR SESIÓN</span><h2 class="pwa-card-title">Acceso administrador</h2>${pwaField('CORREO ADMINISTRADOR','admin@sicpes.mx','email')}${pwaField('CONTRASEÑA','••••••••','password')}<button class="pwa-button pwa-primary pwa-block" data-pwa-action="admin-login">Entrar</button><button class="pwa-button pwa-secondary pwa-block" style="margin-top:8px" data-pwa-go="lockAccount">Simular bloqueo (3 intentos fallidos)</button><p class="pwa-inline-link"><button data-pwa-go="forgotPassword">¿Olvidaste tu contraseña?</button></p><p class="pwa-form-note">Acceso exclusivo para personal autorizado.</p></div>`);
+  return pwaAuthShell(`<div class="pwa-auth-art pwa-admin-art"><span class="pwa-eyebrow">SICPES · ACCESO RESTRINGIDO</span><h2 class="pwa-auth-title">Panel administrativo</h2><p class="pwa-lead">Gestiona reservaciones, cobros e inventario desde un escritorio.</p><div class="pwa-image-placeholder pwa-tall"><span>[ IMAGEN · 640 × 280 px ]</span></div></div><div class="pwa-auth-card"><span class="pwa-eyebrow">INICIAR SESIÓN</span><h2 class="pwa-card-title">Acceso administrador</h2>${pwaField('CORREO ADMINISTRADOR','admin@sicpes.mx','email')}${pwaField('CONTRASEÑA','••••••••','password')}<button class="pwa-button pwa-primary pwa-block" data-pwa-action="admin-login">Entrar</button><p class="pwa-inline-link"><button data-pwa-go="forgotPassword">¿Olvidaste tu contraseña?</button></p><p class="pwa-form-note">Acceso exclusivo para personal autorizado.</p></div>`);
 }
 function pwaFilterTabs(values, active, key) {
   return `<div class="pwa-tabs">${values.map(v => `<button class="pwa-filter-tab ${v===active?'active':''}" data-pwa-filter="${pwaEsc(v)}" data-pwa-filter-key="${key}">${pwaEsc(v)}</button>`).join('')}</div>`;
@@ -218,13 +214,7 @@ function pwaVerifyEmail() {
   return pwaAuthShell(`<div class="pwa-auth-art"><span class="pwa-eyebrow">CONFIRMA TU CUENTA</span><h2 class="pwa-auth-title">Verifica tu correo</h2><p class="pwa-lead">Enviamos un código de 6 dígitos a ${pwaEsc(PWA_MOCK.student.email)}. Ingrésalo para activar tu cuenta.</p></div><div class="pwa-auth-card"><span class="pwa-eyebrow">CÓDIGO DE VERIFICACIÓN</span><h2 class="pwa-card-title">Ingresa el código</h2><div class="pwa-code-row" role="group" aria-label="Código de verificación de 6 dígitos">${Array.from({length:6}).map((_,i)=>`<input type="text" inputmode="numeric" maxlength="1" aria-label="Dígito ${i+1}" value="${i===0?'2':i===1?'0':i===2?'4':''}">`).join('')}</div><button class="pwa-button pwa-primary pwa-block" data-pwa-action="verify-email">Verificar código</button><p class="pwa-inline-link">¿No recibiste el código? <button data-pwa-action="resend-code">Reenviar código</button></p></div>`);
 }
 function pwaForgotPassword() {
-  return pwaAuthShell(`<div class="pwa-auth-art"><span class="pwa-eyebrow">RECUPERAR ACCESO · PANTALLA COMÚN</span><h2 class="pwa-auth-title">Recupera tu contraseña</h2><p class="pwa-lead">Te enviaremos un enlace o código a tu correo registrado (residente o administrador) para restablecer el acceso.</p></div><div class="pwa-auth-card"><span class="pwa-eyebrow">RECUPERAR</span><h2 class="pwa-card-title">Recuperar contraseña</h2>${pwaField('CORREO ELECTRÓNICO','usuario@sicpes.mx','email')}<button class="pwa-button pwa-primary pwa-block" data-pwa-action="forgot-send">Enviar enlace de recuperación</button><button class="pwa-button pwa-secondary pwa-block" style="margin-top:8px" data-pwa-go="unlockAccount">Ya tengo un código de desbloqueo</button><p class="pwa-inline-link">¿Recordaste tu contraseña? <button data-pwa-go="${pwaState.role==='admin'?'adminLogin':'studentLogin'}">Iniciar sesión</button></p></div>`);
-}
-function pwaLockAccount() {
-  return pwaAuthShell(`<div class="pwa-auth-art"><span class="pwa-eyebrow">SEGURIDAD · PANTALLA COMÚN</span><h2 class="pwa-auth-title">Protección contra accesos no autorizados</h2><p class="pwa-lead">SICPES bloquea temporalmente la sesión tras 3 intentos fallidos consecutivos en cualquiera de los roles.</p><div class="pwa-image-placeholder"><span>[ ALERTA · 640 × 200 px ]</span></div></div><div class="pwa-auth-card"><span class="pwa-eyebrow">CUENTA BLOQUEADA</span><h2 class="pwa-card-title">Acceso restringido por 15:00 min</h2><p class="pwa-muted">Se registraron 3 intentos fallidos de inicio de sesión. Solicita un código de verificación de 6 dígitos para desbloquear tu cuenta inmediatamente.</p><button class="pwa-button pwa-primary pwa-block" data-pwa-go="unlockAccount">Solicitar código de desbloqueo →</button><button class="pwa-button pwa-secondary pwa-block" style="margin-top:8px" data-pwa-go="forgotPassword">Recuperar contraseña por correo</button></div>`);
-}
-function pwaUnlockAccount() {
-  return pwaAuthShell(`<div class="pwa-auth-art"><span class="pwa-eyebrow">VERIFICACIÓN · PANTALLA COMÚN</span><h2 class="pwa-auth-title">Desbloquea tu cuenta con código</h2><p class="pwa-lead">Ingresa los 6 dígitos enviados a tu correo electrónico para reactivar tu sesión.</p></div><div class="pwa-auth-card"><span class="pwa-eyebrow">CÓDIGO DE DESBLOQUEO</span><h2 class="pwa-card-title">Ingresa el código de 6 dígitos</h2><div class="pwa-code-row" role="group" aria-label="Código de desbloqueo de 6 dígitos">${Array.from({length:6}).map((_,i)=>`<input type="text" inputmode="numeric" maxlength="1" aria-label="Dígito ${i+1}" value="${['8','4','1','9','0','2'][i]||''}">`).join('')}</div><button class="pwa-button pwa-primary pwa-block" data-pwa-action="unlock-code">Validar y desbloquear cuenta</button><p class="pwa-inline-link">¿No llegó el código? <button data-pwa-action="resend-code">Reenviar código</button> · <button data-pwa-go="${pwaState.role==='admin'?'adminLogin':'studentLogin'}">Volver al login</button></p></div>`);
+  return pwaAuthShell(`<div class="pwa-auth-art"><span class="pwa-eyebrow">RECUPERAR ACCESO · PANTALLA COMÚN</span><h2 class="pwa-auth-title">Recupera tu contraseña</h2><p class="pwa-lead">Te enviaremos un enlace o código a tu correo registrado (residente o administrador) para restablecer el acceso.</p></div><div class="pwa-auth-card"><span class="pwa-eyebrow">RECUPERAR</span><h2 class="pwa-card-title">Recuperar contraseña</h2>${pwaField('CORREO ELECTRÓNICO','usuario@sicpes.mx','email')}<button class="pwa-button pwa-primary pwa-block" data-pwa-action="forgot-send">Enviar enlace de recuperación</button><p class="pwa-inline-link">¿Recordaste tu contraseña? <button data-pwa-go="${pwaState.role==='admin'?'adminLogin':'studentLogin'}">Iniciar sesión</button></p></div>`);
 }
 function pwaAboutSoftware() {
   const role = pwaState.role === 'admin' ? 'admin' : 'student';
@@ -283,7 +273,7 @@ function pwaDebts() {
   return pwaShell('admin','pendingPayments',content);
 }
 
-const PWA_RENDERERS = { splash:pwaSplash, landing:pwaLanding, studentLogin:pwaStudentLogin, forgotPassword:pwaForgotPassword, lockAccount:pwaLockAccount, unlockAccount:pwaUnlockAccount, register:pwaRegister, verifyEmail:pwaVerifyEmail, loading:pwaLoading, home:pwaHome, reserve:pwaReserve, roomDetail:pwaRoomDetail, requestStatus:pwaRequestStatus, payments:pwaPayments, paymentDetail:pwaPaymentDetail, rateService:pwaRateService, rateConfirm:pwaRateConfirm, profile:pwaProfile, aboutSoftware:pwaAboutSoftware, aboutTeam:pwaAboutTeam, adminLogin:pwaAdminLogin, reservations:pwaReservations, assignRoom:pwaAssignRoom, pendingPayments:pwaPendingPayments, validatePayment:pwaValidatePayment, debts:pwaDebts, floors:pwaFloors, settings:pwaSettings };
+const PWA_RENDERERS = { splash:pwaSplash, landing:pwaLanding, studentLogin:pwaStudentLogin, forgotPassword:pwaForgotPassword, register:pwaRegister, verifyEmail:pwaVerifyEmail, loading:pwaLoading, home:pwaHome, reserve:pwaReserve, roomDetail:pwaRoomDetail, requestStatus:pwaRequestStatus, payments:pwaPayments, paymentDetail:pwaPaymentDetail, rateService:pwaRateService, rateConfirm:pwaRateConfirm, profile:pwaProfile, aboutSoftware:pwaAboutSoftware, aboutTeam:pwaAboutTeam, adminLogin:pwaAdminLogin, reservations:pwaReservations, assignRoom:pwaAssignRoom, pendingPayments:pwaPendingPayments, validatePayment:pwaValidatePayment, debts:pwaDebts, floors:pwaFloors, settings:pwaSettings };
 
 function pwaRender() {
   if (pwaState.screen !== 'loading') clearInterval(pwaState.loadingTimer);
@@ -334,29 +324,26 @@ const PWA_DG={TW:120,TH:96,GX:110,GY:72,LX:150,TOPY:56,LANEGAP:110,CORRIDORPITCH
 const PWA_MAP={
   shared:{
     title:'PANTALLAS EN COMÚN · ESTUDIANTE Y ADMINISTRADOR · WEB',
-    note:'7 pantallas compartidas por ambos roles en la PWA: C1 Splash Screen, E6 Pantalla de carga, E3 Recuperar contraseña, C2 Cuenta bloqueada, C3 Código de desbloqueo, C4 Acerca del software y C5 Acerca del equipo.',
+    note:'5 pantallas compartidas por ambos roles en la PWA: C1 Splash Screen, E6 Loading Screen, E3 Recuperar contraseña, C4 Acerca del software y C5 Acerca del equipo.',
     marker:'pwaArrowShared',
     lanes:[
       {label:'INICIO Y ACERCA DE',rows:[['splash','loading','aboutSoftware','aboutTeam']]},
-      {label:'SEGURIDAD CUENTA',rows:[['forgotPassword','lockAccount','unlockAccount']]}
+      {label:'ACCESO Y SEGURIDAD',rows:[['forgotPassword']]}
     ],
     links:[
-      {from:'splash',to:'loading',kind:'h',label:'Autenticar'},
+      {from:'splash',to:'loading',kind:'h',label:'Cargar app'},
       {from:'loading',to:'aboutSoftware',kind:'h',label:'Info sistema'},
       {from:'aboutSoftware',to:'aboutTeam',kind:'h',label:'Ver equipo'},
       {from:'aboutTeam',to:'aboutSoftware',kind:'hr',label:'Software'},
-      {from:'forgotPassword',to:'lockAccount',kind:'h',label:'Intentos'},
-      {from:'lockAccount',to:'unlockAccount',kind:'h',label:'Código 6 díg.'},
-      {from:'lockAccount',to:'forgotPassword',kind:'hr',label:'Recuperar'},
-      {from:'unlockAccount',to:'loading',kind:'cross',label:'Desbloquear'}
+      {from:'forgotPassword',to:'loading',kind:'cross',label:'Restablecer'}
     ]
   },
   student:{
     title:'ROL ESTUDIANTE · WEB',marker:'pwaArrowStudent',
     lanes:[
       {label:'ACCESO',rows:[
-        ['splash','landing','studentLogin','loading'],
-        ['forgotPassword','lockAccount','unlockAccount','register','verifyEmail']
+        ['splash','loading','landing','studentLogin'],
+        ['forgotPassword','register','verifyEmail']
       ]},
       {label:'RESERVACIÓN',rows:[
         ['home','reserve',null,'requestStatus'],
@@ -368,13 +355,11 @@ const PWA_MAP={
       ]}
     ],
     links:[
-      {from:'splash',to:'landing',kind:'h',label:'Iniciar web'},
+      {from:'splash',to:'loading',kind:'h',label:'Cargar app'},
+      {from:'loading',to:'landing',kind:'h',label:'Iniciar web'},
       {from:'landing',to:'studentLogin',kind:'h',label:'Iniciar sesión'},
-      {from:'studentLogin',to:'lockAccount',kind:'ct',label:'3 intentos'},
-      {from:'lockAccount',to:'unlockAccount',kind:'h',label:'Código'},
-      {from:'unlockAccount',to:'loading',kind:'ct',label:'Desbloquear'},
-      {from:'studentLogin',to:'loading',kind:'h',label:'Entrar'},
-      {from:'studentLogin',to:'register',kind:'v',label:'Regístrate',off:18},
+      {from:'studentLogin',to:'home',kind:'cross',label:'Entrar'},
+      {from:'studentLogin',to:'register',kind:'ct',label:'Regístrate'},
       {from:'register',to:'verifyEmail',kind:'h',label:'Registrarse'},
       {from:'verifyEmail',to:'loading',kind:'ct',label:'Verificar'},
       {from:'studentLogin',to:'forgotPassword',kind:'ct',label:'¿Olvidaste?'},
@@ -396,20 +381,18 @@ const PWA_MAP={
     ]
   },
   admin:{
-    title:'ROL ADMINISTRADOR · WEB',note:'Comparte C1, E6, E3, C2, C3, C4 y C5 con el rol Estudiante',marker:'pwaArrowAdmin',
+    title:'ROL ADMINISTRADOR · WEB',note:'Comparte C1, E6, E3, C4 y C5 con el rol Estudiante',marker:'pwaArrowAdmin',
     lanes:[
-      {label:'ACCESO',rows:[['splash','adminLogin','loading','reservations','assignRoom'],[null,'forgotPassword','lockAccount','unlockAccount',null]]},
+      {label:'ACCESO',rows:[['splash','loading','adminLogin','reservations','assignRoom'],[null,null,'forgotPassword',null,null]]},
       {label:'PAGOS',rows:[['pendingPayments','validatePayment','debts']]},
       {label:'INVENTARIO',rows:[['floors','settings','aboutSoftware','aboutTeam']]}
     ],
     links:[
-      {from:'splash',to:'adminLogin',kind:'h',label:'Acceso admin'},
-      {from:'adminLogin',to:'loading',kind:'h',label:'Entrar'},
+      {from:'splash',to:'loading',kind:'h',label:'Cargar app'},
+      {from:'loading',to:'adminLogin',kind:'h',label:'Acceso admin'},
+      {from:'adminLogin',to:'reservations',kind:'h',label:'Entrar'},
       {from:'adminLogin',to:'forgotPassword',kind:'v',label:'¿Olvidaste?'},
-      {from:'adminLogin',to:'lockAccount',kind:'ct',label:'3 intentos'},
-      {from:'lockAccount',to:'unlockAccount',kind:'h',label:'Código'},
-      {from:'unlockAccount',to:'loading',kind:'ct',label:'Desbloquear'},
-      {from:'loading',to:'reservations',kind:'h',label:'Cargar'},
+      {from:'loading',to:'reservations',kind:'ct',label:'Sincronizar'},
       {from:'reservations',to:'assignRoom',kind:'h',label:'Seleccionar'},
       {from:'assignRoom',to:'reservations',kind:'hr',label:'Confirmar'},
       {from:'reservations',to:'pendingPayments',kind:'cross',label:'Pagos'},
@@ -611,7 +594,6 @@ document.addEventListener('click', e => {
   if (target.dataset.pwaAction === 'verify-email') { pwaToast('Código verificado.'); setTimeout(() => pwaGo('home'), 600); return; }
   if (target.dataset.pwaAction === 'resend-code') { pwaToast('Código reenviado a tu correo.'); return; }
   if (target.dataset.pwaAction === 'forgot-send') { pwaToast('Enlace de recuperación enviado.'); pwaGo(pwaState.role === 'admin' ? 'adminLogin' : 'studentLogin'); return; }
-  if (target.dataset.pwaAction === 'unlock-code') { pwaToast('Código verificado. Cuenta desbloqueada.'); pwaGo('loading'); return; }
   if (target.dataset.pwaAction === 'room-request') { pwaToast('Solicitud enviada.'); setTimeout(() => pwaGo('requestStatus'), 600); return; }
   if (target.dataset.pwaAction === 'send-rating') { pwaGo('rateConfirm'); return; }
   if (target.dataset.pwaAction === 'assign-room') { pwaToast('Habitación asignada.'); return; }

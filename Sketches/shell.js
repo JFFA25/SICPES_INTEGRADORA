@@ -195,8 +195,6 @@
         splash: [{ id: 'splash', title: 'Splash Screen' }],
         adminLogin: [{ id: 'adminLogin', title: 'Acceso admin' }],
         forgotPassword: [{ id: 'adminLogin', title: 'Acceso admin' }, { id: 'forgotPassword', title: 'Recuperar contraseña' }],
-        lockAccount: [{ id: 'adminLogin', title: 'Acceso admin' }, { id: 'lockAccount', title: 'Cuenta bloqueada' }],
-        unlockAccount: [{ id: 'adminLogin', title: 'Acceso admin' }, { id: 'lockAccount', title: 'Bloqueo' }, { id: 'unlockAccount', title: 'Código de desbloqueo' }],
         reservations: [{ id: 'reservations', title: 'Reservaciones' }],
         assignRoom: [{ id: 'reservations', title: 'Reservaciones' }, { id: 'assignRoom', title: 'Asignar habitación' }],
         pendingPayments: [{ id: 'pendingPayments', title: 'Pagos pendientes' }],
@@ -213,23 +211,21 @@
 
     const studentPaths = {
       splash: [{ id: 'splash', title: 'Splash Screen' }],
-      landing: [{ id: 'landing', title: 'Landing' }],
-      studentLogin: [{ id: 'landing', title: 'Landing' }, { id: 'studentLogin', title: 'Iniciar sesión' }],
+      landing: [{ id: 'landing', title: 'Home / Inicio' }],
+      studentLogin: [{ id: 'landing', title: 'Home / Inicio' }, { id: 'studentLogin', title: 'Iniciar sesión' }],
       forgotPassword: [{ id: 'studentLogin', title: 'Iniciar sesión' }, { id: 'forgotPassword', title: 'Recuperar contraseña' }],
-      lockAccount: [{ id: 'studentLogin', title: 'Iniciar sesión' }, { id: 'lockAccount', title: 'Cuenta bloqueada' }],
-      unlockAccount: [{ id: 'studentLogin', title: 'Iniciar sesión' }, { id: 'lockAccount', title: 'Bloqueo' }, { id: 'unlockAccount', title: 'Código de desbloqueo' }],
       register: [{ id: 'studentLogin', title: 'Iniciar sesión' }, { id: 'register', title: 'Crear cuenta' }],
       verifyEmail: [{ id: 'register', title: 'Crear cuenta' }, { id: 'verifyEmail', title: 'Verificar correo' }],
       loading: [{ id: 'splash', title: 'Splash Screen' }, { id: 'loading', title: 'Loading Screen' }],
-      home: [{ id: 'home', title: 'Inicio' }],
-      reserve: [{ id: 'home', title: 'Inicio' }, { id: 'reserve', title: 'Reservar habitación' }],
-      roomDetail: [{ id: 'home', title: 'Inicio' }, { id: 'reserve', title: 'Reservar' }, { id: 'roomDetail', title: 'Detalle de habitación' }],
-      requestStatus: [{ id: 'home', title: 'Inicio' }, { id: 'requestStatus', title: 'Estado de mi petición' }],
-      payments: [{ id: 'home', title: 'Inicio' }, { id: 'payments', title: 'Gestión de pagos' }],
-      paymentDetail: [{ id: 'home', title: 'Inicio' }, { id: 'payments', title: 'Pagos' }, { id: 'paymentDetail', title: 'Detalle de pago' }],
-      rateService: [{ id: 'home', title: 'Inicio' }, { id: 'profile', title: 'Cuenta' }, { id: 'rateService', title: 'Evaluar el servicio' }],
-      rateConfirm: [{ id: 'home', title: 'Inicio' }, { id: 'rateService', title: 'Evaluar' }, { id: 'rateConfirm', title: 'Confirmación' }],
-      profile: [{ id: 'home', title: 'Inicio' }, { id: 'profile', title: 'Cuenta / Perfil' }],
+      home: [{ id: 'home', title: 'Panel del residente' }],
+      reserve: [{ id: 'home', title: 'Panel' }, { id: 'reserve', title: 'Reservar habitación' }],
+      roomDetail: [{ id: 'home', title: 'Panel' }, { id: 'reserve', title: 'Reservar' }, { id: 'roomDetail', title: 'Detalle de habitación' }],
+      requestStatus: [{ id: 'home', title: 'Panel' }, { id: 'requestStatus', title: 'Estado de mi petición' }],
+      payments: [{ id: 'home', title: 'Panel' }, { id: 'payments', title: 'Gestión de pagos' }],
+      paymentDetail: [{ id: 'home', title: 'Panel' }, { id: 'payments', title: 'Pagos' }, { id: 'paymentDetail', title: 'Detalle de pago' }],
+      rateService: [{ id: 'home', title: 'Panel' }, { id: 'profile', title: 'Cuenta' }, { id: 'rateService', title: 'Evaluar el servicio' }],
+      rateConfirm: [{ id: 'home', title: 'Panel' }, { id: 'rateService', title: 'Evaluar' }, { id: 'rateConfirm', title: 'Confirmación' }],
+      profile: [{ id: 'home', title: 'Panel' }, { id: 'profile', title: 'Cuenta / Perfil' }],
       aboutSoftware: [{ id: 'profile', title: 'Cuenta' }, { id: 'aboutSoftware', title: 'Acerca del software' }],
       aboutTeam: [{ id: 'profile', title: 'Cuenta' }, { id: 'aboutSoftware', title: 'Software' }, { id: 'aboutTeam', title: 'Acerca del equipo' }]
     };
@@ -284,15 +280,15 @@
     } else {
       const stageHeaders = state.role === 'admin'
         ? {
-            splash: '1. Arranque y Acceso (1–6)',
-            reservations: '2. Reservaciones y Cobros (7–11)',
-            floors: '3. Inventario, Ajustes e Info (12–15)'
+            splash: '1. Arranque y Acceso (1–4)',
+            reservations: '2. Reservaciones y Cobros (5–9)',
+            floors: '3. Inventario, Ajustes e Info (10–13)'
           }
         : {
-            splash: '1. Arranque y Acceso (1–9)',
-            home: '2. Inicio y Reservaciones (10–13)',
-            payments: '3. Pagos y Evaluación (14–17)',
-            profile: '4. Cuenta e Información (18–20)'
+            splash: '1. Arranque y Acceso (1–7)',
+            home: '2. Panel y Reservaciones (8–11)',
+            payments: '3. Pagos y Evaluación (12–15)',
+            profile: '4. Cuenta e Información (16–18)'
           };
 
       screens.forEach((id, idx) => {
@@ -432,9 +428,10 @@
     const count = byId('shellScreenCount');
     if (!count) return;
     const D = data();
-    const sharedLen = (D && D.shared && D.shared.length) || 7;
+    const sharedLen = (D && D.shared && D.shared.length) || 5;
+    const totalAll = (D && D.screens) ? Object.keys(D.screens).length : 26;
     if (state.role === 'shared') {
-      count.textContent = sharedLen + ' pantallas en común · Estudiante y Administrador (28 totales)';
+      count.textContent = sharedLen + ' pantallas en común · Estudiante y Administrador (' + totalAll + ' totales)';
     } else {
       const total = screensForRole(state.role).length;
       const excl = total - sharedLen;
