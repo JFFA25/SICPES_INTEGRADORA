@@ -32,8 +32,7 @@
 ## ¿Qué hay en esta carpeta?
 
 Aquí se guardan las **plantillas de trabajo de SICPES**: los documentos formales que el equipo usa
-para planear, probar, presentar y cerrar el proyecto ante el **cliente** (el arrendador o dueño de la
-pensión).
+para planear, probar, presentar y cerrar el proyecto ante el **cliente**, el **M.T.I. Marco Antonio R.**
 
 Cada plantilla tiene su propia subcarpeta con:
 
@@ -42,7 +41,8 @@ Cada plantilla tiene su propia subcarpeta con:
 
 Todas usan la identidad visual de SICPES: sus logotipos, tipografía Arial, la paleta oficial
 (`#2F8A5C` · `#4CAF50` · `#81C784` · `#C7CCB9` · `#FDFBF7`) y un pie de página con el número de página.
-Al final de cada documento firman el **equipo de desarrollo** (elaboró) y el **cliente** (aprobó).
+Al final de cada documento firman el **equipo de desarrollo** (elaboró) y el **cliente**, M.T.I. Marco
+Antonio R. (aprobó), igual que en el Project Charter.
 
 ## Orden de las plantillas
 
@@ -73,7 +73,7 @@ Charter (1) se conserva tal como se firmó, y los presupuestos (6 y 7) ya estaba
 
 | Antes (versión 1.0) | Ahora (versión 2.0) |
 | :--- | :--- |
-| Firma y datos del **docente**. | Firma y datos del **cliente** (arrendador o dueño de la pensión). Todas las plantillas cierran con "Elaboró: equipo de desarrollo SICPES" y "Aprobó: cliente". |
+| Firma y datos del **docente**. | El **M.T.I. Marco Antonio R. firma como cliente**, igual que en el Project Charter. Todas las plantillas cierran con "Elaboró: equipo de desarrollo SICPES" y "Aprobó: M.T.I. Marco Antonio R., cliente". |
 | Equipo de **5 integrantes**, con Brisa Nallely García Gregorio a cargo de las pruebas. | Equipo de **4 integrantes**, como en el README desde octubre de 2026. Las pruebas manuales las hicieron José Flores y Giovany Pazos. |
 | Código de verificación **por WhatsApp (2FA)**. | Código de 6 dígitos **por correo** (Mailtrap), como indica la arquitectura; WhatsApp (Twilio) solo envía avisos. |
 | Textos sin terminar: "8 nov 2026", "por confirmar", "falta validarlos con el equipo" y "definir presupuesto real". | Fecha del 3 de diciembre de 2026, datos completos y presupuesto real (versión 2.0) ya aprobado. |
@@ -185,7 +185,7 @@ aprueba el cliente.
 | Edgar Cabrera · Backend | 6 | 11 |
 | Edwin Hernández · Base de datos | 9 | 2 |
 | Giovany Pazos · Frontend | 9 | 6 |
-| Cliente · Arrendador | 0 | 3 |
+| Cliente · M.T.I. Marco Antonio R. | 0 | 3 |
 | Estudiante · Usuario final | 3 | 0 |
 
 <p align="center">
@@ -200,7 +200,8 @@ aprueba el cliente.
 ## 6 · Presupuesto del proyecto
 
 Presupuesto **versión 2.0**. Sustituye a la versión 1.0, que tenía todos los montos "por definir".
-Lo elabora el equipo de desarrollo y lo **aprueba el cliente** (firma al final del documento).
+Lo elabora el equipo de desarrollo y lo **aprueba el cliente**, M.T.I. Marco Antonio R. (firma al final
+del documento).
 
 <p align="center">
   <a href="presupuesto-proyecto/pdf/Presupuesto_Proyecto_SICPES.pdf">
@@ -316,7 +317,7 @@ Resultado de la ejecución del **2 de noviembre de 2026** en GitHub Actions (com
 
 Formaliza el cierre del periodo **septiembre a diciembre de 2026**: **6 de 6 entregables cumplidos**
 (incluida la aplicación móvil en Flutter), resultados frente al plan, lecciones aprendidas y
-recomendaciones para la operación. La firman los 4 integrantes del equipo y el **cliente**, que acepta
+recomendaciones para la operación. La firman los 4 integrantes del equipo y el **cliente**, M.T.I. Marco Antonio R., que acepta
 el cierre.
 
 <p align="center">

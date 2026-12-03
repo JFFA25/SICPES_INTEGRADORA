@@ -250,7 +250,7 @@ La matriz RACI de SICPES, estructurada con el agente de IA **Archify**, formaliz
 
 ### Plantillas del proyecto
 
-Los documentos formales de SICPES están en PDF y siguen el ciclo de vida del proyecto: acta de constitución (Project Charter), requerimientos de software, casos de uso, EDT, matriz RACI, presupuestos del proyecto y de la empresa, plan de pruebas, casos de prueba, informe de ejecución de pruebas y acta de cierre. Al final de cada uno firman el equipo de desarrollo y el cliente.
+Los documentos formales de SICPES están en PDF y siguen el ciclo de vida del proyecto: acta de constitución (Project Charter), requerimientos de software, casos de uso, EDT, matriz RACI, presupuestos del proyecto y de la empresa, plan de pruebas, casos de prueba, informe de ejecución de pruebas y acta de cierre. Al final de cada uno firman el equipo de desarrollo y el cliente, M.T.I. Marco Antonio R.
 
 - Orden, vista previa de cada página y correcciones de la versión 2.0: [README de las plantillas](plantillas/README.md)
 
