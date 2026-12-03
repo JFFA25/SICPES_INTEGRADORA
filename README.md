@@ -125,16 +125,6 @@ SICPES se apoya en servicios de terceros para capacidades que no conviene constr
 | **PDFmonkey API** | Genera contratos de arrendamiento, recibos y reportes en PDF. | Backend |
 | **OSRM API** | Calcula la ruta a pie y la distancia exacta hasta la pensión. | API complementaria |
 
-## Diagramas del Proyecto / Modelos
-
-| Entregable | Descripción | Documentación |
-| :--- | :--- | :--- |
-| **Business Model Canvas** | Los nueve bloques del modelo de negocio. | [Ver en línea](https://jffa25.github.io/SICPES_INTEGRADORA/ModeloCanvas/index.html) |
-| **Diagrama de Roles de Usuario** | Roles, responsabilidades y matriz de permisos. | [README](RolesDeUsuario/README.md) · [Ver en línea](https://jffa25.github.io/SICPES_INTEGRADORA/RolesDeUsuario/diagrama-roles-usuario-sicpes.html) |
-| **Sketches, Wireframes, Mockups y Prototipo** | 28 pantallas (Móvil Flutter y PWA React/Vite), apartado de 7 pantallas en común, cotas en px y diagrama de navegación interactivo. | [README](Sketches/README.md) · [Ver en línea](https://jffa25.github.io/SICPES_INTEGRADORA/Sketches/index.html) |
-| **Diagrama de Arquitectura** | Capas, tecnologías, bases de datos, servicios externos y despliegue, de forma interactiva. | [README](DiagramaDeArquitectura/README.md) · [Ver en línea](https://jffa25.github.io/SICPES_INTEGRADORA/DiagramaDeArquitectura/arquitectura.html) |
-| **Matriz RACI del Proyecto** | Asignación formal de roles y responsabilidades (R, A, C, I), balance de cargas por integrante y verificación de la regla de oro, desarrollada con el agente Archify. | [README](MatrizRACI/README.md) · [Ver en línea](https://jffa25.github.io/SICPES_INTEGRADORA/MatrizRACI/index.html) |
-| **Workflow de reserva de habitación** | Simulación animada de 10 etapas del flujo de reserva: app del estudiante (Flutter/PWA), API REST con MySQL y panel web del administrador (React), con camino alterno de rechazo. | [README](workflow/README.md) · [Ver en línea](https://jffa25.github.io/SICPES_INTEGRADORA/workflow/reserva-habitacion.html) |
 
 ### Diagrama de Arquitectura
 
@@ -243,10 +233,14 @@ El diagrama de Gantt organiza las actividades del proyecto en el tiempo: qué ta
 
 ### Matriz de Asignación de Responsabilidades (RACI)
 
+
+![Matriz - RACI](/images/Matriz.png)
+
 La matriz RACI de SICPES, estructurada con el agente de IA **Archify**, formaliza las responsabilidades de 30 actividades técnicas a lo largo de 6 fases del ciclo de vida del software. Cumple estrictamente la regla de un único responsable final (*Accountable*) por actividad y garantiza un balance equitativo de trabajo entre los desarrolladores y los stakeholders del negocio.
 
-- Documentación y análisis completo: [README de la Matriz RACI](MatrizRACI/README.md)
-- Herramienta web interactiva con filtros, búsqueda y métricas: [Ver en línea](https://jffa25.github.io/SICPES_INTEGRADORA/MatrizRACI/index.html)
+Documentación y análisis completo: [README.md](MatrizRACI/README.md)
+
+Vizualizar en  [Git Pages](https://jffa25.github.io/SICPES_INTEGRADORA/MatrizRACI/index.html)
 
 ### Plantillas del proyecto
 
