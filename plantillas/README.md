@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Sistema Integral de Control de Pensión de Estudiantes</strong><br>
-  <em>Documentos base de SICPES: formatos editables y su versión en PDF</em>
+  <em>Documentos formales de SICPES en PDF, en el orden del ciclo del proyecto</em>
 </p>
 
 <p align="center">
@@ -13,38 +13,162 @@
 ## Contenido
 
 1. [¿Qué hay en esta carpeta?](#qué-hay-en-esta-carpeta)
-2. [Plantillas disponibles](#plantillas-disponibles)
-3. [Presupuesto del proyecto](#presupuesto-del-proyecto)
-4. [Presupuesto de la empresa](#presupuesto-de-la-empresa)
-5. [Estructura de la carpeta](#estructura-de-la-carpeta)
-6. [Cómo agregar una plantilla nueva](#cómo-agregar-una-plantilla-nueva)
+2. [Orden de las plantillas](#orden-de-las-plantillas)
+3. [Correcciones de la versión 2.0](#correcciones-de-la-versión-20)
+4. [1 · Requerimientos de software](#1--requerimientos-de-software)
+5. [2 · Casos de uso](#2--casos-de-uso)
+6. [3 · Estructura de desglose del trabajo (EDT)](#3--estructura-de-desglose-del-trabajo-edt)
+7. [4 · Matriz RACI](#4--matriz-raci)
+8. [5 · Presupuesto del proyecto](#5--presupuesto-del-proyecto)
+9. [6 · Presupuesto de la empresa](#6--presupuesto-de-la-empresa)
+10. [7 · Plan de pruebas](#7--plan-de-pruebas)
+11. [8 · Casos de prueba](#8--casos-de-prueba)
+12. [9 · Informe de ejecución de pruebas](#9--informe-de-ejecución-de-pruebas)
+13. [10 · Acta de cierre](#10--acta-de-cierre)
+14. [Estructura de la carpeta](#estructura-de-la-carpeta)
+15. [Cómo agregar una plantilla nueva](#cómo-agregar-una-plantilla-nueva)
 
 ## ¿Qué hay en esta carpeta?
 
 Aquí se guardan las **plantillas de trabajo de SICPES**: los documentos formales que el equipo usa
-para planear, presentar y dar seguimiento al proyecto y a la empresa (presupuestos, actas, reportes, etc.).
+para planear, probar, presentar y cerrar el proyecto ante el **cliente** (el arrendador o dueño de la
+pensión).
 
 Cada plantilla tiene su propia subcarpeta con:
 
-- el archivo **editable** (`.docx`), para actualizarlo cuando cambien los datos;
-- una subcarpeta **`pdf/`** con la versión lista para entregar o imprimir;
+- una subcarpeta **`pdf/`** con el documento listo para entregar, imprimir y firmar;
 - una subcarpeta **`imagenes/`** con las páginas del PDF, para verlas aquí sin descargar nada.
 
-Todas usan la identidad visual de SICPES: sus logotipos, tipografía Arial y la paleta oficial
-(`#2F8A5C` · `#4CAF50` · `#81C784` · `#C7CCB9` · `#FDFBF7`).
+Todas usan la identidad visual de SICPES: sus logotipos, tipografía Arial, la paleta oficial
+(`#2F8A5C` · `#4CAF50` · `#81C784` · `#C7CCB9` · `#FDFBF7`) y un pie de página con el número de página.
+Al final de cada documento firman el **equipo de desarrollo** (elaboró) y el **cliente** (aprobó).
 
-## Plantillas disponibles
+## Orden de las plantillas
 
-| Plantilla | ¿Para qué sirve? | Editable | PDF |
-| :--- | :--- | :--- | :--- |
-| **Presupuesto del proyecto** | Lo que cuesta desarrollar y poner en operación la plataforma SICPES; se presenta al cliente para su aprobación. | [Presupuesto_Proyecto_SICPES.docx](presupuesto-proyecto/Presupuesto_Proyecto_SICPES.docx) | [Presupuesto_Proyecto_SICPES.pdf](presupuesto-proyecto/pdf/Presupuesto_Proyecto_SICPES.pdf) |
-| **Presupuesto de la empresa** | Lo que cuesta operar durante un año la empresa que desarrolla y mantiene SICPES. | [Presupuesto_Empresa_SICPES.docx](presupuesto-empresa/Presupuesto_Empresa_SICPES.docx) | [Presupuesto_Empresa_SICPES.pdf](presupuesto-empresa/pdf/Presupuesto_Empresa_SICPES.pdf) |
+Las plantillas siguen el ciclo de vida del proyecto: primero se define **qué** se va a construir,
+después se **planea** el trabajo, luego se **prueba** y al final se **cierra** el proyecto con el cliente.
 
-Todos los precios son **reales**: se consultaron en noviembre de 2026 en las páginas oficiales de cada
-servicio o en tiendas y fuentes públicas, y se convirtieron a pesos con el tipo de cambio FIX de Banxico
-(US$1 = $19.16 · €1 = $20.85). Cada documento incluye sus supuestos y los enlaces a sus fuentes.
+| # | Plantilla | Etapa | ¿Para qué sirve? | PDF |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | **Requerimientos de software** | Análisis | Qué debe hacer el sistema, con qué calidad y con qué límites. | [Requerimientos_de_Software_SICPES.pdf](requerimientos-de-software/pdf/Requerimientos_de_Software_SICPES.pdf) |
+| 2 | **Casos de uso** | Análisis | Cómo usan el sistema el estudiante y el administrador, paso a paso. | [Casos_de_Uso_SICPES.pdf](casos-de-uso/pdf/Casos_de_Uso_SICPES.pdf) |
+| 3 | **EDT** | Planeación | En qué paquetes y entregables se divide el trabajo, y quién responde por cada uno. | [EDT_SICPES.pdf](edt/pdf/EDT_SICPES.pdf) |
+| 4 | **Matriz RACI** | Planeación | Quién ejecuta, aprueba, opina o se entera de cada actividad. | [Matriz_RACI_SICPES.pdf](matriz-raci/pdf/Matriz_RACI_SICPES.pdf) |
+| 5 | **Presupuesto del proyecto** | Planeación | Lo que cuesta desarrollar y operar la plataforma; lo aprueba el cliente. | [Presupuesto_Proyecto_SICPES.pdf](presupuesto-proyecto/pdf/Presupuesto_Proyecto_SICPES.pdf) |
+| 6 | **Presupuesto de la empresa** | Planeación | Lo que cuesta operar durante un año la empresa que desarrolla SICPES. | [Presupuesto_Empresa_SICPES.pdf](presupuesto-empresa/pdf/Presupuesto_Empresa_SICPES.pdf) |
+| 7 | **Plan de pruebas** | Pruebas | Qué se prueba, cómo, dónde, quién lo hace y cuándo se da por bueno. | [Plan_de_Pruebas_SICPES.pdf](plan-de-pruebas/pdf/Plan_de_Pruebas_SICPES.pdf) |
+| 8 | **Casos de prueba** | Pruebas | Cada prueba con su entrada, resultado esperado y estado. | [Casos_de_Prueba_SICPES.pdf](casos-de-prueba/pdf/Casos_de_Prueba_SICPES.pdf) |
+| 9 | **Informe de ejecución de pruebas** | Pruebas | Resultados reales de las pruebas, incidencias y conclusión. | [Informe_de_Ejecucion_de_Pruebas_SICPES.pdf](informe-de-ejecucion-de-pruebas/pdf/Informe_de_Ejecucion_de_Pruebas_SICPES.pdf) |
+| 10 | **Acta de cierre** | Cierre | Entregables cumplidos, lecciones aprendidas, recomendaciones y firmas de cierre. | [Acta_de_Cierre_SICPES.pdf](acta-de-cierre/pdf/Acta_de_Cierre_SICPES.pdf) |
 
-## Presupuesto del proyecto
+## Correcciones de la versión 2.0
+
+Las plantillas 1 a 4 y 7 a 10 sustituyen a su versión 1.0 del 8 de noviembre de 2026, que estaba
+incompleta o no coincidía con el resto del proyecto. Se corrigieron con la información de este
+repositorio (README, Matriz RACI, roles de usuario, sketches, arquitectura y workflow):
+
+| Antes (versión 1.0) | Ahora (versión 2.0) |
+| :--- | :--- |
+| Firma y datos del **docente**. | Firma y datos del **cliente** (arrendador o dueño de la pensión). Todas las plantillas cierran con "Elaboró: equipo de desarrollo SICPES" y "Aprobó: cliente". |
+| Equipo de **5 integrantes**, con Brisa Nallely García Gregorio a cargo de las pruebas. | Equipo de **4 integrantes**, como en el README desde octubre de 2026. Las pruebas manuales las hicieron José Flores y Giovany Pazos. |
+| Código de verificación **por WhatsApp (2FA)**. | Código de 6 dígitos **por correo** (Mailtrap), como indica la arquitectura; WhatsApp (Twilio) solo envía avisos. |
+| Textos sin terminar: "8 nov 2026", "por confirmar", "falta validarlos con el equipo" y "definir presupuesto real". | Fecha del 3 de diciembre de 2026, datos completos y presupuesto real (versión 2.0) ya aprobado. |
+| Requerimientos y casos de uso sin bloqueo de cuenta, comprobantes, adeudos, pisos ni evaluación del servicio. | 15 requerimientos funcionales y 12 casos de uso que cubren las 28 pantallas de los sketches. |
+| EDT con 7 paquetes sin numerar ni responsables. | EDT con 8 paquetes numerados, 29 entregables, responsables y diccionario. |
+| Matriz RACI de 8 actividades con el líder como aprobador de todas. | Las 30 actividades de la Matriz RACI del proyecto, con un solo aprobador (A) por actividad. |
+| Casos de prueba, incidencia de ESLint y app móvil como **pendientes**, **abiertos** o **en desarrollo**. | Todo **completado**: 12 de 12 casos de prueba aprobados, incidencias INC-01 e INC-02 resueltas y 6 de 6 entregables cumplidos. |
+| Diseño sencillo, sin pie de página. | Mismo diseño que el presupuesto: logotipos, paleta verde, secciones numeradas y "Página X de Y". |
+
+## 1 · Requerimientos de software
+
+Define **qué debe hacer SICPES**: 15 requerimientos funcionales ligados a las pantallas de los
+sketches (registro, inicio de sesión, bloqueo y desbloqueo, reservas, pagos, adeudos, pisos y tarifas,
+evaluación del servicio, contratos en PDF, mapa y avisos), 7 requerimientos no funcionales (seguridad,
+disponibilidad, rendimiento, usabilidad, portabilidad, mantenibilidad y privacidad) y las
+restricciones de tecnología, tiempo y costo.
+
+<p align="center">
+  <a href="requerimientos-de-software/pdf/Requerimientos_de_Software_SICPES.pdf">
+    <img src="./requerimientos-de-software/imagenes/requerimientos-de-software-pagina-1.png" alt="Requerimientos de software, página 1" width="32%"/>
+  </a>
+  <a href="requerimientos-de-software/pdf/Requerimientos_de_Software_SICPES.pdf">
+    <img src="./requerimientos-de-software/imagenes/requerimientos-de-software-pagina-2.png" alt="Requerimientos de software, página 2" width="32%"/>
+  </a>
+  <a href="requerimientos-de-software/pdf/Requerimientos_de_Software_SICPES.pdf">
+    <img src="./requerimientos-de-software/imagenes/requerimientos-de-software-pagina-3.png" alt="Requerimientos de software, página 3" width="32%"/>
+  </a>
+</p>
+
+## 2 · Casos de uso
+
+Lista los **12 casos de uso** con su actor, sus pantallas y el requerimiento que cubren, y detalla los
+dos más importantes:
+
+- **CU-05 · Reservar una habitación:** el mismo flujo del [workflow de reserva](../workflow/README.md)
+  (pendiente → en revisión → aceptada o rechazada), con sus caminos alternos.
+- **CU-10 · Evaluar el servicio:** calificación de 1 a 5 y comentario opcional, según la historia
+  de usuario [HU-SIC-05](../RolesDeUsuario/HU-Evaluacion-Servicio.md).
+
+<p align="center">
+  <a href="casos-de-uso/pdf/Casos_de_Uso_SICPES.pdf">
+    <img src="./casos-de-uso/imagenes/casos-de-uso-pagina-1.png" alt="Casos de uso, página 1" width="49%"/>
+  </a>
+  <a href="casos-de-uso/pdf/Casos_de_Uso_SICPES.pdf">
+    <img src="./casos-de-uso/imagenes/casos-de-uso-pagina-2.png" alt="Casos de uso, página 2" width="49%"/>
+  </a>
+</p>
+
+## 3 · Estructura de desglose del trabajo (EDT)
+
+Divide el proyecto en **8 paquetes de trabajo y 29 entregables**. Cada paquete tiene un responsable,
+que es quien aprueba la mayoría de sus actividades en la [Matriz RACI](../MatrizRACI/README.md).
+
+| Código | Paquete de trabajo | Responsable |
+| :---: | :--- | :--- |
+| 1 | Gestión del proyecto | José Flores |
+| 2 | Análisis y diseño | Edgar Cabrera y Giovany Pazos |
+| 3 | Base de datos | Edwin Hernández |
+| 4 | Backend y API | Edgar Cabrera |
+| 5 | Frontend y PWA | Giovany Pazos |
+| 6 | Aplicación móvil | Giovany Pazos |
+| 7 | Pruebas y despliegue | Edgar Cabrera y José Flores |
+| 8 | Documentación | José Flores |
+
+<p align="center">
+  <a href="edt/pdf/EDT_SICPES.pdf">
+    <img src="./edt/imagenes/edt-pagina-1.png" alt="EDT, página 1" width="49%"/>
+  </a>
+  <a href="edt/pdf/EDT_SICPES.pdf">
+    <img src="./edt/imagenes/edt-pagina-2.png" alt="EDT, página 2" width="49%"/>
+  </a>
+</p>
+
+## 4 · Matriz RACI
+
+Resume en PDF las **30 actividades en 6 fases** de la [Matriz RACI interactiva](../MatrizRACI/README.md),
+con los 4 integrantes del equipo, el cliente y el estudiante (usuario final). Cumple la regla de oro:
+cada actividad tiene **un solo aprobador (A)**. La actividad ACT-28 es la entrega final, que
+aprueba el cliente.
+
+| Rol | R | A |
+| :--- | :---: | :---: |
+| José Flores · Líder | 6 | 8 |
+| Edgar Cabrera · Backend | 6 | 11 |
+| Edwin Hernández · Base de datos | 9 | 2 |
+| Giovany Pazos · Frontend | 9 | 6 |
+| Cliente · Arrendador | 0 | 3 |
+| Estudiante · Usuario final | 3 | 0 |
+
+<p align="center">
+  <a href="matriz-raci/pdf/Matriz_RACI_SICPES.pdf">
+    <img src="./matriz-raci/imagenes/matriz-raci-pagina-1.png" alt="Matriz RACI, página 1" width="49%"/>
+  </a>
+  <a href="matriz-raci/pdf/Matriz_RACI_SICPES.pdf">
+    <img src="./matriz-raci/imagenes/matriz-raci-pagina-2.png" alt="Matriz RACI, página 2" width="49%"/>
+  </a>
+</p>
+
+## 5 · Presupuesto del proyecto
 
 Presupuesto **versión 2.0**. Sustituye a la versión 1.0, que tenía todos los montos "por definir".
 Lo elabora el equipo de desarrollo y lo **aprueba el cliente** (firma al final del documento).
@@ -72,7 +196,7 @@ Lo elabora el equipo de desarrollo y lo **aprueba el cliente** (firma al final d
 Twilio WhatsApp (≈300 avisos, $77.60) y PDFmonkey Starter ($104.25). TiDB Cloud Starter, MongoDB
 Atlas M0, Mailtrap, Google Maps Embed y OSRM se quedan en sus planes gratuitos.
 
-## Presupuesto de la empresa
+## 6 · Presupuesto de la empresa
 
 Presupuesto anual del **ejercicio 2027** de la empresa SICPES, constituida como S.A.S., con 4
 colaboradores en nómina y trabajo remoto. Lo elabora el equipo y lo **autoriza la dirección general**.
@@ -102,29 +226,114 @@ colaboradores en nómina y trabajo remoto. Lo elabora el equipo y lo **autoriza 
 
 **Costo mensual de operación: $101,835.97.**
 
+Los precios de los dos presupuestos son **reales**: se consultaron en noviembre de 2026 en las páginas
+oficiales de cada servicio o en tiendas y fuentes públicas, y se convirtieron a pesos con el tipo de
+cambio FIX de Banxico (US$1 = $19.16 · €1 = $20.85). Cada documento incluye sus supuestos y los
+enlaces a sus fuentes.
+
+## 7 · Plan de pruebas
+
+Explica cómo se prueba la **PWA SICPES v1.0.0** antes de entregarla al cliente: 6 tipos de prueba
+con responsable y frecuencia (unitarias con Vitest, seguridad del repositorio, ESLint, verificación
+posterior al despliegue, pruebas manuales y aceptación del cliente), los entornos (local, GitHub
+Actions y Render), los criterios de entrada, salida y suspensión, y los riesgos con su mitigación.
+
+<p align="center">
+  <a href="plan-de-pruebas/pdf/Plan_de_Pruebas_SICPES.pdf">
+    <img src="./plan-de-pruebas/imagenes/plan-de-pruebas-pagina-1.png" alt="Plan de pruebas, página 1" width="49%"/>
+  </a>
+  <a href="plan-de-pruebas/pdf/Plan_de_Pruebas_SICPES.pdf">
+    <img src="./plan-de-pruebas/imagenes/plan-de-pruebas-pagina-2.png" alt="Plan de pruebas, página 2" width="49%"/>
+  </a>
+</p>
+
+## 8 · Casos de prueba
+
+**12 casos de prueba** de la PWA, **todos aprobados**: 8 automáticos (7 con Vitest y 1 con
+`verify.sh`) y 4 manuales (inicio de sesión de estudiante y de administrador, ruta privada sin sesión
+y reserva de una habitación ocupada), ejecutados antes de la entrega.
+
+<p align="center">
+  <a href="casos-de-prueba/pdf/Casos_de_Prueba_SICPES.pdf">
+    <img src="./casos-de-prueba/imagenes/casos-de-prueba-pagina-1.png" alt="Casos de prueba, página 1" width="49%"/>
+  </a>
+  <a href="casos-de-prueba/pdf/Casos_de_Prueba_SICPES.pdf">
+    <img src="./casos-de-prueba/imagenes/casos-de-prueba-pagina-2.png" alt="Casos de prueba, página 2" width="49%"/>
+  </a>
+</p>
+
+## 9 · Informe de ejecución de pruebas
+
+Resultado de la ejecución del **2 de noviembre de 2026** en GitHub Actions (commit `efe8c89`):
+
+| Indicador | Resultado |
+| :--- | :--- |
+| Pruebas automatizadas (Vitest) | 7 de 7 aprobadas |
+| Duración del pipeline | 2 min 22 s |
+| Análisis ESLint | 25 errores corregidos (INC-02) |
+| Incidencias | INC-01 e INC-02 resueltas |
+| Pruebas manuales | 4 de 4 aprobadas |
+
+<p align="center">
+  <a href="informe-de-ejecucion-de-pruebas/pdf/Informe_de_Ejecucion_de_Pruebas_SICPES.pdf">
+    <img src="./informe-de-ejecucion-de-pruebas/imagenes/informe-de-ejecucion-de-pruebas-pagina-1.png" alt="Informe de ejecución de pruebas, página 1" width="49%"/>
+  </a>
+  <a href="informe-de-ejecucion-de-pruebas/pdf/Informe_de_Ejecucion_de_Pruebas_SICPES.pdf">
+    <img src="./informe-de-ejecucion-de-pruebas/imagenes/informe-de-ejecucion-de-pruebas-pagina-2.png" alt="Informe de ejecución de pruebas, página 2" width="49%"/>
+  </a>
+</p>
+
+## 10 · Acta de cierre
+
+Formaliza el cierre del periodo **septiembre a diciembre de 2026**: **6 de 6 entregables cumplidos**
+(incluida la aplicación móvil en Flutter), resultados frente al plan, lecciones aprendidas y
+recomendaciones para la operación. La firman los 4 integrantes del equipo y el **cliente**, que acepta
+el cierre.
+
+<p align="center">
+  <a href="acta-de-cierre/pdf/Acta_de_Cierre_SICPES.pdf">
+    <img src="./acta-de-cierre/imagenes/acta-de-cierre-pagina-1.png" alt="Acta de cierre, página 1" width="49%"/>
+  </a>
+  <a href="acta-de-cierre/pdf/Acta_de_Cierre_SICPES.pdf">
+    <img src="./acta-de-cierre/imagenes/acta-de-cierre-pagina-2.png" alt="Acta de cierre, página 2" width="49%"/>
+  </a>
+</p>
+
 ## Estructura de la carpeta
 
 ```text
 plantillas/
-├── README.md                                   # este documento
-├── presupuesto-proyecto/
-│   ├── Presupuesto_Proyecto_SICPES.docx        # editable
-│   ├── pdf/
-│   │   └── Presupuesto_Proyecto_SICPES.pdf     # versión para entregar
-│   └── imagenes/                               # páginas del PDF (2)
-└── presupuesto-empresa/
-    ├── Presupuesto_Empresa_SICPES.docx         # editable
-    ├── pdf/
-    │   └── Presupuesto_Empresa_SICPES.pdf      # versión para entregar
-    └── imagenes/                               # páginas del PDF (3)
+├── README.md                              # este documento
+├── requerimientos-de-software/            # 1 · pdf/ + imagenes/ (3 páginas)
+├── casos-de-uso/                          # 2 · pdf/ + imagenes/ (2 páginas)
+├── edt/                                   # 3 · pdf/ + imagenes/ (2 páginas)
+├── matriz-raci/                           # 4 · pdf/ + imagenes/ (2 páginas)
+├── presupuesto-proyecto/                  # 5 · pdf/ + imagenes/ (2 páginas)
+├── presupuesto-empresa/                   # 6 · pdf/ + imagenes/ (3 páginas)
+├── plan-de-pruebas/                       # 7 · pdf/ + imagenes/ (2 páginas)
+├── casos-de-prueba/                       # 8 · pdf/ + imagenes/ (2 páginas)
+├── informe-de-ejecucion-de-pruebas/       # 9 · pdf/ + imagenes/ (2 páginas)
+└── acta-de-cierre/                        # 10 · pdf/ + imagenes/ (2 páginas)
+```
+
+Cada subcarpeta tiene la misma forma, por ejemplo:
+
+```text
+acta-de-cierre/
+├── pdf/
+│   └── Acta_de_Cierre_SICPES.pdf          # documento para entregar y firmar
+└── imagenes/
+    ├── acta-de-cierre-pagina-1.png        # páginas del PDF para este README
+    └── acta-de-cierre-pagina-2.png
 ```
 
 ## Cómo agregar una plantilla nueva
 
 1. Crea una subcarpeta con el nombre de la plantilla (por ejemplo, `plantillas/acta-de-reunion/`).
-2. Guarda ahí el `.docx` editable y exporta el PDF en `pdf/`.
-3. Agrega las páginas del PDF como imágenes en `imagenes/`.
-4. Añade una fila en la tabla de [plantillas disponibles](#plantillas-disponibles) y una sección con sus imágenes.
+2. Guarda el PDF en `pdf/`.
+3. Agrega las páginas del PDF como imágenes en `imagenes/` (`acta-de-reunion-pagina-1.png`, …).
+4. Añade una fila en la tabla de [orden de las plantillas](#orden-de-las-plantillas), en la etapa que
+   le corresponde, y una sección con sus imágenes.
 
 ---
 

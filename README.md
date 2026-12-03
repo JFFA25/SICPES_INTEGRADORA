@@ -233,6 +233,12 @@ La matriz RACI de SICPES, estructurada con el agente de IA **Archify**, formaliz
 - Documentación y análisis completo: [README de la Matriz RACI](MatrizRACI/README.md)
 - Herramienta web interactiva con filtros, búsqueda y métricas: [Ver en línea](https://jffa25.github.io/SICPES_INTEGRADORA/MatrizRACI/index.html)
 
+### Plantillas del proyecto
+
+Los documentos formales de SICPES están en PDF y siguen el ciclo de vida del proyecto: requerimientos de software, casos de uso, EDT, matriz RACI, presupuestos del proyecto y de la empresa, plan de pruebas, casos de prueba, informe de ejecución de pruebas y acta de cierre. Al final de cada uno firman el equipo de desarrollo y el cliente (el arrendador o dueño de la pensión).
+
+- Orden, vista previa de cada página y correcciones de la versión 2.0: [README de las plantillas](plantillas/README.md)
+
 ## Nuestro Equipo
 
 | Desarrollador | Rol | Responsabilidad | GitHub |
