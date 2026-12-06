@@ -28,8 +28,9 @@
 14. [10 · Informe de ejecución de pruebas](#10--informe-de-ejecución-de-pruebas)
 15. [11 · Acta de cierre](#11--acta-de-cierre)
 16. [12 · Evaluación interna](#12--evaluación-interna)
-17. [Estructura de la carpeta](#estructura-de-la-carpeta)
-18. [Cómo agregar una plantilla nueva](#cómo-agregar-una-plantilla-nueva)
+17. [13 · Historias de usuario](#13--historias-de-usuario)
+18. [Estructura de la carpeta](#estructura-de-la-carpeta)
+19. [Cómo agregar una plantilla nueva](#cómo-agregar-una-plantilla-nueva)
 
 ## ¿Qué hay en esta carpeta?
 
@@ -68,6 +69,7 @@ define **qué** se va a construir, después se **planea** el trabajo, se **prueb
 | 10 | **Informe de ejecución de pruebas** | Pruebas | Resultados reales de las pruebas, incidencias y conclusión. | [Informe_de_Ejecucion_de_Pruebas_SICPES.pdf](informe-de-ejecucion-de-pruebas/pdf/Informe_de_Ejecucion_de_Pruebas_SICPES.pdf) |
 | 11 | **Acta de cierre** | Cierre | Entregables cumplidos, lecciones aprendidas, recomendaciones y firmas de cierre. | [Acta_de_Cierre_SICPES.pdf](acta-de-cierre/pdf/Acta_de_Cierre_SICPES.pdf) |
 | 12 | **Evaluación interna** | Cierre | Coevaluación del desempeño del equipo, aportaciones por entregable y concentrado final. | [SICPES_Evaluacion_Interna.pdf](evaluacion-interna/pdf/SICPES_Evaluacion_Interna.pdf) |
+| 13 | **Historias de usuario** | Análisis | 25 historias verificables con criterios Dado / Cuando / Entonces y prioridades. | [SICPES_Historias_de_Usuario.pdf](historias-de-usuario/pdf/SICPES_Historias_de_Usuario.pdf) |
 
 ## Correcciones de la versión 2.0
 
@@ -375,6 +377,35 @@ aspectos a mejorar de cada integrante, y el promedio final de la evaluación int
   </a>
 </p>
 
+## 13 · Historias de usuario
+
+Documento de análisis que describe **25 historias de usuario** en 6 módulos: registro y acceso,
+inmuebles y reservas, pagos y adeudos, contratos y recibos, reportes, plataforma y calidad.
+Cada historia sigue el formato “Como [actor], quiero [funcionalidad] para [beneficio]” y sus
+criterios de aceptación se pueden verificar con escenarios Dado / Cuando / Entonces.
+
+Las historias incluyen prioridad Alta o Media y cubren a los estudiantes, administradores y al
+equipo de desarrollo. También definen cuándo una historia está terminada: criterios aprobados,
+pruebas realizadas, documentación Swagger actualizada y revisión aceptada.
+
+<p align="center">
+  <a href="historias-de-usuario/pdf/SICPES_Historias_de_Usuario.pdf">
+    <img src="./historias-de-usuario/imagenes/historias-de-usuario-pagina-1.png" alt="Historias de usuario, página 1" width="49%"/>
+  </a>
+  <a href="historias-de-usuario/pdf/SICPES_Historias_de_Usuario.pdf">
+    <img src="./historias-de-usuario/imagenes/historias-de-usuario-pagina-2.png" alt="Historias de usuario, página 2" width="49%"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="historias-de-usuario/pdf/SICPES_Historias_de_Usuario.pdf">
+    <img src="./historias-de-usuario/imagenes/historias-de-usuario-pagina-3.png" alt="Historias de usuario, página 3" width="49%"/>
+  </a>
+  <a href="historias-de-usuario/pdf/SICPES_Historias_de_Usuario.pdf">
+    <img src="./historias-de-usuario/imagenes/historias-de-usuario-pagina-4.png" alt="Historias de usuario, página 4" width="49%"/>
+  </a>
+</p>
+
 ## Estructura de la carpeta
 
 ```text
@@ -391,7 +422,8 @@ plantillas/
 ├── casos-de-prueba/                       # 9 · pdf/ + imagenes/ (2 páginas)
 ├── informe-de-ejecucion-de-pruebas/       # 10 · pdf/ + imagenes/ (2 páginas)
 ├── acta-de-cierre/                        # 11 · pdf/ + imagenes/ (2 páginas)
-└── evaluacion-interna/                    # 12 · pdf/ + imagenes/ (3 páginas)
+├── evaluacion-interna/                    # 12 · pdf/ + imagenes/ (3 páginas)
+└── historias-de-usuario/                  # 13 · pdf/ + imagenes/ (4 páginas)
 ```
 
 Cada subcarpeta tiene la misma forma, por ejemplo:
