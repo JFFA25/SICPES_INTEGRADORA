@@ -29,8 +29,9 @@
 15. [11 · Acta de cierre](#11--acta-de-cierre)
 16. [12 · Evaluación interna](#12--evaluación-interna)
 17. [13 · Historias de usuario](#13--historias-de-usuario)
-18. [Estructura de la carpeta](#estructura-de-la-carpeta)
-19. [Cómo agregar una plantilla nueva](#cómo-agregar-una-plantilla-nueva)
+18. [14 · Estructura de desglose del trabajo](#14--estructura-de-desglose-del-trabajo)
+19. [Estructura de la carpeta](#estructura-de-la-carpeta)
+20. [Cómo agregar una plantilla nueva](#cómo-agregar-una-plantilla-nueva)
 
 ## ¿Qué hay en esta carpeta?
 
@@ -70,6 +71,7 @@ define **qué** se va a construir, después se **planea** el trabajo, se **prueb
 | 11 | **Acta de cierre** | Cierre | Entregables cumplidos, lecciones aprendidas, recomendaciones y firmas de cierre. | [Acta_de_Cierre_SICPES.pdf](acta-de-cierre/pdf/Acta_de_Cierre_SICPES.pdf) |
 | 12 | **Evaluación interna** | Cierre | Coevaluación del desempeño del equipo, aportaciones por entregable y concentrado final. | [SICPES_Evaluacion_Interna.pdf](evaluacion-interna/pdf/SICPES_Evaluacion_Interna.pdf) |
 | 13 | **Historias de usuario** | Análisis | 25 historias verificables con criterios Dado / Cuando / Entonces y prioridades. | [SICPES_Historias_de_Usuario.pdf](historias-de-usuario/pdf/SICPES_Historias_de_Usuario.pdf) |
+| 14 | **Estructura de desglose del trabajo** | Planeación | Trabajo dividido en fases, entregables y paquetes con responsables asignados. | [SICPES_EDT.pdf](estructura-de-desglose-de-trabajo/pdf/SICPES_EDT.pdf) |
 
 ## Correcciones de la versión 2.0
 
@@ -406,6 +408,28 @@ pruebas realizadas, documentación Swagger actualizada y revisión aceptada.
   </a>
 </p>
 
+## 14 · Estructura de desglose del trabajo
+
+Divide el alcance de SICPES en **4 fases**, entregables y paquetes de trabajo con un código
+jerárquico y un responsable. Las fases son gestión del proyecto, análisis y diseño,
+desarrollo y liberación, y cierre.
+
+La EDT sirve como base para asignar responsables, estimar esfuerzos, elaborar el presupuesto,
+definir la Matriz RACI y dar seguimiento al avance. Incluye el backend, las bases de datos,
+la PWA, la aplicación móvil, los servicios externos, el pipeline CI/CD y la documentación final.
+
+<p align="center">
+  <a href="estructura-de-desglose-de-trabajo/pdf/SICPES_EDT.pdf">
+    <img src="./estructura-de-desglose-de-trabajo/imagenes/estructura-de-desglose-de-trabajo-pagina-1.png" alt="EDT, página 1" width="32%"/>
+  </a>
+  <a href="estructura-de-desglose-de-trabajo/pdf/SICPES_EDT.pdf">
+    <img src="./estructura-de-desglose-de-trabajo/imagenes/estructura-de-desglose-de-trabajo-pagina-2.png" alt="EDT, página 2" width="32%"/>
+  </a>
+  <a href="estructura-de-desglose-de-trabajo/pdf/SICPES_EDT.pdf">
+    <img src="./estructura-de-desglose-de-trabajo/imagenes/estructura-de-desglose-de-trabajo-pagina-3.png" alt="EDT, página 3" width="32%"/>
+  </a>
+</p>
+
 ## Estructura de la carpeta
 
 ```text
@@ -423,7 +447,8 @@ plantillas/
 ├── informe-de-ejecucion-de-pruebas/       # 10 · pdf/ + imagenes/ (2 páginas)
 ├── acta-de-cierre/                        # 11 · pdf/ + imagenes/ (2 páginas)
 ├── evaluacion-interna/                    # 12 · pdf/ + imagenes/ (3 páginas)
-└── historias-de-usuario/                  # 13 · pdf/ + imagenes/ (4 páginas)
+├── historias-de-usuario/                  # 13 · pdf/ + imagenes/ (4 páginas)
+└── estructura-de-desglose-de-trabajo/     # 14 · pdf/ + imagenes/ (3 páginas)
 ```
 
 Cada subcarpeta tiene la misma forma, por ejemplo:
