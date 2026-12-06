@@ -30,8 +30,9 @@
 16. [12 · Evaluación interna](#12--evaluación-interna)
 17. [13 · Historias de usuario](#13--historias-de-usuario)
 18. [14 · Estructura de desglose del trabajo](#14--estructura-de-desglose-del-trabajo)
-19. [Estructura de la carpeta](#estructura-de-la-carpeta)
-20. [Cómo agregar una plantilla nueva](#cómo-agregar-una-plantilla-nueva)
+19. [15 · Registros de decisión de arquitectura](#15--registros-de-decisión-de-arquitectura)
+20. [Estructura de la carpeta](#estructura-de-la-carpeta)
+21. [Cómo agregar una plantilla nueva](#cómo-agregar-una-plantilla-nueva)
 
 ## ¿Qué hay en esta carpeta?
 
@@ -72,6 +73,7 @@ define **qué** se va a construir, después se **planea** el trabajo, se **prueb
 | 12 | **Evaluación interna** | Cierre | Coevaluación del desempeño del equipo, aportaciones por entregable y concentrado final. | [SICPES_Evaluacion_Interna.pdf](evaluacion-interna/pdf/SICPES_Evaluacion_Interna.pdf) |
 | 13 | **Historias de usuario** | Análisis | 25 historias verificables con criterios Dado / Cuando / Entonces y prioridades. | [SICPES_Historias_de_Usuario.pdf](historias-de-usuario/pdf/SICPES_Historias_de_Usuario.pdf) |
 | 14 | **Estructura de desglose del trabajo** | Planeación | Trabajo dividido en fases, entregables y paquetes con responsables asignados. | [SICPES_EDT.pdf](estructura-de-desglose-de-trabajo/pdf/SICPES_EDT.pdf) |
+| 15 | **Registros de decisión de arquitectura** | Diseño | 10 decisiones técnicas aceptadas: plataformas, lenguajes, datos y despliegue. | [SICPES_ADR.pdf](registros-de-decision-de-arquitectura/pdf/SICPES_ADR.pdf) |
 
 ## Correcciones de la versión 2.0
 
@@ -430,6 +432,34 @@ la PWA, la aplicación móvil, los servicios externos, el pipeline CI/CD y la do
   </a>
 </p>
 
+## 15 · Registros de decisión de arquitectura
+
+Recopila **10 registros de decisión de arquitectura** vigentes para SICPES 1.0.0. Cada ADR
+explica el problema que originó la decisión, la alternativa elegida, las opciones descartadas
+y las consecuencias positivas y negativas.
+
+Las decisiones cubren la PWA, React y TypeScript, Node.js y Express, FastAPI, MySQL con TiDB
+Serverless y MongoDB, Docker y Render, Flutter, los servicios externos, la exclusión de una
+pasarela de cobro con tarjeta y el pipeline CI/CD con detección de llaves expuestas.
+
+<p align="center">
+  <a href="registros-de-decision-de-arquitectura/pdf/SICPES_ADR.pdf">
+    <img src="./registros-de-decision-de-arquitectura/imagenes/registros-de-decision-de-arquitectura-pagina-1.png" alt="ADR, página 1" width="49%"/>
+  </a>
+  <a href="registros-de-decision-de-arquitectura/pdf/SICPES_ADR.pdf">
+    <img src="./registros-de-decision-de-arquitectura/imagenes/registros-de-decision-de-arquitectura-pagina-2.png" alt="ADR, página 2" width="49%"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="registros-de-decision-de-arquitectura/pdf/SICPES_ADR.pdf">
+    <img src="./registros-de-decision-de-arquitectura/imagenes/registros-de-decision-de-arquitectura-pagina-3.png" alt="ADR, página 3" width="49%"/>
+  </a>
+  <a href="registros-de-decision-de-arquitectura/pdf/SICPES_ADR.pdf">
+    <img src="./registros-de-decision-de-arquitectura/imagenes/registros-de-decision-de-arquitectura-pagina-4.png" alt="ADR, página 4" width="49%"/>
+  </a>
+</p>
+
 ## Estructura de la carpeta
 
 ```text
@@ -448,7 +478,8 @@ plantillas/
 ├── acta-de-cierre/                        # 11 · pdf/ + imagenes/ (2 páginas)
 ├── evaluacion-interna/                    # 12 · pdf/ + imagenes/ (3 páginas)
 ├── historias-de-usuario/                  # 13 · pdf/ + imagenes/ (4 páginas)
-└── estructura-de-desglose-de-trabajo/     # 14 · pdf/ + imagenes/ (3 páginas)
+├── estructura-de-desglose-de-trabajo/     # 14 · pdf/ + imagenes/ (3 páginas)
+└── registros-de-decision-de-arquitectura/ # 15 · pdf/ + imagenes/ (4 páginas)
 ```
 
 Cada subcarpeta tiene la misma forma, por ejemplo:
