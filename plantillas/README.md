@@ -15,19 +15,20 @@
 1. [¿Qué hay en esta carpeta?](#qué-hay-en-esta-carpeta)
 2. [Orden de las plantillas](#orden-de-las-plantillas)
 3. [Correcciones de la versión 2.0](#correcciones-de-la-versión-20)
-4. [1 · Acta de constitución (Project Charter)](#1--acta-de-constitución-project-charter)
-5. [2 · Requerimientos de software](#2--requerimientos-de-software)
-6. [3 · Casos de uso](#3--casos-de-uso)
-7. [4 · Estructura de desglose del trabajo (EDT)](#4--estructura-de-desglose-del-trabajo-edt)
-8. [5 · Matriz RACI](#5--matriz-raci)
-9. [6 · Presupuesto del proyecto](#6--presupuesto-del-proyecto)
-10. [7 · Presupuesto de la empresa](#7--presupuesto-de-la-empresa)
-11. [8 · Plan de pruebas](#8--plan-de-pruebas)
-12. [9 · Casos de prueba](#9--casos-de-prueba)
-13. [10 · Informe de ejecución de pruebas](#10--informe-de-ejecución-de-pruebas)
-14. [11 · Acta de cierre](#11--acta-de-cierre)
-15. [Estructura de la carpeta](#estructura-de-la-carpeta)
-16. [Cómo agregar una plantilla nueva](#cómo-agregar-una-plantilla-nueva)
+4. [Corrección: sin logo de la universidad](#corrección-sin-logo-de-la-universidad)
+5. [1 · Acta de constitución (Project Charter)](#1--acta-de-constitución-project-charter)
+6. [2 · Requerimientos de software](#2--requerimientos-de-software)
+7. [3 · Casos de uso](#3--casos-de-uso)
+8. [4 · Estructura de desglose del trabajo (EDT)](#4--estructura-de-desglose-del-trabajo-edt)
+9. [5 · Matriz RACI](#5--matriz-raci)
+10. [6 · Presupuesto del proyecto](#6--presupuesto-del-proyecto)
+11. [7 · Presupuesto de la empresa](#7--presupuesto-de-la-empresa)
+12. [8 · Plan de pruebas](#8--plan-de-pruebas)
+13. [9 · Casos de prueba](#9--casos-de-prueba)
+14. [10 · Informe de ejecución de pruebas](#10--informe-de-ejecución-de-pruebas)
+15. [11 · Acta de cierre](#11--acta-de-cierre)
+16. [Estructura de la carpeta](#estructura-de-la-carpeta)
+17. [Cómo agregar una plantilla nueva](#cómo-agregar-una-plantilla-nueva)
 
 ## ¿Qué hay en esta carpeta?
 
@@ -39,8 +40,10 @@ Cada plantilla tiene su propia subcarpeta con:
 - una subcarpeta **`pdf/`** con el documento listo para entregar, imprimir y firmar;
 - una subcarpeta **`imagenes/`** con las páginas del PDF, para verlas aquí sin descargar nada.
 
-Todas usan la identidad visual de SICPES: sus logotipos, tipografía Arial, la paleta oficial
-(`#2F8A5C` · `#4CAF50` · `#81C784` · `#C7CCB9` · `#FDFBF7`) y un pie de página con el número de página.
+Todas usan la identidad visual de SICPES: el logo de la empresa a la izquierda y el del producto a la
+derecha del encabezado (sin logotipos de la universidad), tipografía Arial, la paleta oficial
+(`#2F8A5C` · `#4CAF50` · `#81C784` · `#C7CCB9` · `#FDFBF7`) y el pie de página
+"SICPES · *documento* · Página X de Y".
 Al final de cada documento firman el **equipo de desarrollo** (elaboró) y el **cliente**, M.T.I. Marco
 Antonio R. (aprobó), igual que en el Project Charter.
 
@@ -82,6 +85,25 @@ Charter (1) se conserva tal como se firmó, y los presupuestos (6 y 7) ya estaba
 | Matriz RACI de 8 actividades con el líder como aprobador de todas. | Las 30 actividades de la Matriz RACI del proyecto, con un solo aprobador (A) por actividad. |
 | Casos de prueba, incidencia de ESLint y app móvil como **pendientes**, **abiertos** o **en desarrollo**. | Todo **completado**: 12 de 12 casos de prueba aprobados, incidencias INC-01 e INC-02 resueltas y 6 de 6 entregables cumplidos. |
 | Diseño sencillo, sin pie de página. | Mismo diseño que el presupuesto: logotipos, paleta verde, secciones numeradas y "Página X de Y". |
+
+## Corrección: sin logo de la universidad
+
+**6 de diciembre de 2026.** Las plantillas son documentos de la empresa SICPES, así que ya no llevan
+el logo ni las siglas de la Universidad Tecnológica de Xicotepec de Juárez (UTXJ). Se corrigieron los
+mismos PDF sin tocar su contenido: textos, tablas, fechas, versión y firmas siguen iguales. La imagen
+del logo se eliminó del archivo, así que tampoco queda oculta dentro del PDF.
+
+| Antes | Ahora |
+| :--- | :--- |
+| Logo de la UTXJ en la esquina superior izquierda del encabezado. | Logo de la **empresa SICPES** a la izquierda y logo del **producto** a la derecha, igual que en el Presupuesto de la empresa. |
+| Pie de página "SICPES · *documento* · UTXJ · Página X de Y". | Pie de página "SICPES · *documento* · Página X de Y", centrado. |
+| Texto alternativo "UTXJ" en el logo (lo leen los lectores de pantalla). | "Logo de la empresa SICPES" y "Logo del producto SICPES". |
+
+| # | Plantilla | ¿Cambió? |
+| :---: | :--- | :--- |
+| 1 | Acta de constitución (Project Charter) | No. Es el escaneo firmado y solo lleva el logo de SICPES. |
+| 2 a 6 y 8 a 11 | Requerimientos de software, casos de uso, EDT, Matriz RACI, presupuesto del proyecto, plan de pruebas, casos de prueba, informe de ejecución de pruebas y acta de cierre | Sí: encabezado, pie de página y vistas previas de `imagenes/`. |
+| 7 | Presupuesto de la empresa | No. Ya usaba solo los logotipos de SICPES. |
 
 ## 1 · Acta de constitución (Project Charter)
 
@@ -361,11 +383,13 @@ acta-de-cierre/
 ## Cómo agregar una plantilla nueva
 
 1. Crea una subcarpeta con el nombre de la plantilla (por ejemplo, `plantillas/acta-de-reunion/`).
-2. Guarda el PDF en `pdf/`.
+2. Guarda el PDF en `pdf/`. Usa solo los logotipos de SICPES (empresa a la izquierda y producto a la
+   derecha) y el pie "SICPES · *documento* · Página X de Y"; no incluyas el logo ni las siglas de la
+   universidad.
 3. Agrega las páginas del PDF como imágenes en `imagenes/` (`acta-de-reunion-pagina-1.png`, …).
 4. Añade una fila en la tabla de [orden de las plantillas](#orden-de-las-plantillas), en la etapa que
    le corresponde, y una sección con sus imágenes.
 
 ---
 
-<p align="center"><sub>SICPES · Plantillas de trabajo · UTXJ</sub></p>
+<p align="center"><sub>SICPES · Plantillas de trabajo</sub></p>

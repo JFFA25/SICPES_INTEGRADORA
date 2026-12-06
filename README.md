@@ -244,9 +244,9 @@ Vizualizar en  [Git Pages](https://jffa25.github.io/SICPES_INTEGRADORA/MatrizRAC
 
 ### Plantillas del proyecto
 
-Los documentos formales de SICPES están en PDF y siguen el ciclo de vida del proyecto: acta de constitución (Project Charter), requerimientos de software, casos de uso, EDT, matriz RACI, presupuestos del proyecto y de la empresa, plan de pruebas, casos de prueba, informe de ejecución de pruebas y acta de cierre. Al final de cada uno firman el equipo de desarrollo y el cliente, M.T.I. Marco Antonio R.
+Los documentos formales de SICPES están en PDF y siguen el ciclo de vida del proyecto: acta de constitución (Project Charter), requerimientos de software, casos de uso, EDT, matriz RACI, presupuestos del proyecto y de la empresa, plan de pruebas, casos de prueba, informe de ejecución de pruebas y acta de cierre. Al final de cada uno firman el equipo de desarrollo y el cliente, M.T.I. Marco Antonio R. Todos llevan solo los logotipos de SICPES (empresa y producto), sin el logo de la universidad.
 
-- Orden, vista previa de cada página y correcciones de la versión 2.0: [README de las plantillas](plantillas/README.md)
+- Orden, vista previa de cada página, correcciones de la versión 2.0 y retiro del logo de la universidad: [README de las plantillas](plantillas/README.md)
 
 ## Nuestro Equipo
 
