@@ -27,8 +27,9 @@
 13. [9 · Casos de prueba](#9--casos-de-prueba)
 14. [10 · Informe de ejecución de pruebas](#10--informe-de-ejecución-de-pruebas)
 15. [11 · Acta de cierre](#11--acta-de-cierre)
-16. [Estructura de la carpeta](#estructura-de-la-carpeta)
-17. [Cómo agregar una plantilla nueva](#cómo-agregar-una-plantilla-nueva)
+16. [12 · Evaluación interna](#12--evaluación-interna)
+17. [Estructura de la carpeta](#estructura-de-la-carpeta)
+18. [Cómo agregar una plantilla nueva](#cómo-agregar-una-plantilla-nueva)
 
 ## ¿Qué hay en esta carpeta?
 
@@ -66,6 +67,7 @@ define **qué** se va a construir, después se **planea** el trabajo, se **prueb
 | 9 | **Casos de prueba** | Pruebas | Cada prueba con su entrada, resultado esperado y estado. | [Casos_de_Prueba_SICPES.pdf](casos-de-prueba/pdf/Casos_de_Prueba_SICPES.pdf) |
 | 10 | **Informe de ejecución de pruebas** | Pruebas | Resultados reales de las pruebas, incidencias y conclusión. | [Informe_de_Ejecucion_de_Pruebas_SICPES.pdf](informe-de-ejecucion-de-pruebas/pdf/Informe_de_Ejecucion_de_Pruebas_SICPES.pdf) |
 | 11 | **Acta de cierre** | Cierre | Entregables cumplidos, lecciones aprendidas, recomendaciones y firmas de cierre. | [Acta_de_Cierre_SICPES.pdf](acta-de-cierre/pdf/Acta_de_Cierre_SICPES.pdf) |
+| 12 | **Evaluación interna** | Cierre | Coevaluación del desempeño del equipo, aportaciones por entregable y concentrado final. | [SICPES_Evaluacion_Interna.pdf](evaluacion-interna/pdf/SICPES_Evaluacion_Interna.pdf) |
 
 ## Correcciones de la versión 2.0
 
@@ -351,6 +353,28 @@ el cierre.
   </a>
 </p>
 
+## 12 · Evaluación interna
+
+Documento confidencial de coevaluación del equipo en el periodo de inicio a entrega final de
+diciembre de 2026. Los cuatro integrantes evalúan el cumplimiento de tareas, la calidad técnica,
+la responsabilidad, la comunicación, el trabajo colaborativo, la iniciativa, la apertura a la
+retroalimentación y la documentación y las pruebas.
+
+También registra la aportación principal o de apoyo en los entregables, las fortalezas y los
+aspectos a mejorar de cada integrante, y el promedio final de la evaluación interna.
+
+<p align="center">
+  <a href="evaluacion-interna/pdf/SICPES_Evaluacion_Interna.pdf">
+    <img src="./evaluacion-interna/imagenes/evaluacion-interna-pagina-1.png" alt="Evaluación interna, página 1" width="32%"/>
+  </a>
+  <a href="evaluacion-interna/pdf/SICPES_Evaluacion_Interna.pdf">
+    <img src="./evaluacion-interna/imagenes/evaluacion-interna-pagina-2.png" alt="Evaluación interna, página 2" width="32%"/>
+  </a>
+  <a href="evaluacion-interna/pdf/SICPES_Evaluacion_Interna.pdf">
+    <img src="./evaluacion-interna/imagenes/evaluacion-interna-pagina-3.png" alt="Evaluación interna, página 3" width="32%"/>
+  </a>
+</p>
+
 ## Estructura de la carpeta
 
 ```text
@@ -366,7 +390,8 @@ plantillas/
 ├── plan-de-pruebas/                       # 8 · pdf/ + imagenes/ (2 páginas)
 ├── casos-de-prueba/                       # 9 · pdf/ + imagenes/ (2 páginas)
 ├── informe-de-ejecucion-de-pruebas/       # 10 · pdf/ + imagenes/ (2 páginas)
-└── acta-de-cierre/                        # 11 · pdf/ + imagenes/ (2 páginas)
+├── acta-de-cierre/                        # 11 · pdf/ + imagenes/ (2 páginas)
+└── evaluacion-interna/                    # 12 · pdf/ + imagenes/ (3 páginas)
 ```
 
 Cada subcarpeta tiene la misma forma, por ejemplo:
