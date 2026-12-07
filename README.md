@@ -32,18 +32,30 @@
 ## Contenido
 
 1. [Resumen Ejecutivo](#resumen-ejecutivo)
-2. [Problemática vs Solución](#problemática-vs-solución)
-3. [Alcance del sistema](#alcance-del-sistema)
-4. [Tecnologías](#tecnologías)
-5. [Web services y APIs externas](#web-services-y-apis-externas)
-6. [Diagramas del Proyecto / Modelos](#diagramas-del-proyecto--modelos)
-7. [Panel de navegación](#panel-de-navegación)
-8. [Ver en línea (GitHub Pages)](#ver-en-línea-github-pages)
-9. [Identidad Visual](#identidad-visual)
-10. [Gestión del Proyecto](#gestión-del-proyecto)
-11. [Nuestro Equipo](#nuestro-equipo)
-12. [Docente](#docente)
+2. [Descarga de la Aplicación Móvil (SICPES)](#-descarga-de-la-aplicación-móvil-sicpes)
+3. [Problemática vs Solución](#problemática-vs-solución)
+4. [Alcance del sistema](#alcance-del-sistema)
+5. [Tecnologías](#tecnologías)
+6. [Web services y APIs externas](#web-services-y-apis-externas)
+7. [Diagramas del Proyecto / Modelos](#diagramas-del-proyecto--modelos)
+8. [Panel de navegación](#panel-de-navegación)
+9. [Ver en línea (GitHub Pages)](#ver-en-línea-github-pages)
+10. [Identidad Visual](#identidad-visual)
+11. [Gestión del Proyecto](#gestión-del-proyecto)
+12. [Nuestro Equipo](#nuestro-equipo)
+13. [Docente](#docente)
 
+
+## Descarga de la Aplicación Móvil (SICPES)
+
+Descarga directamente los instaladores compilados de SICPES correspondientes a la versión `v1.0.0`.
+
+| Plataforma | Archivo | Descarga | Nota de instalación |
+| :--- | :--- | :--- | :--- |
+| ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) | `SICPES_Android.apk` · 56.8 MB | [![Descargar APK](https://img.shields.io/badge/Descargar-APK-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/JFFA25/SICPES_INTEGRADORA/releases/download/v1.0.0/SICPES_Android.apk) | Habilitar *"Instalar aplicaciones de orígenes desconocidos"*. |
+| ![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white) | `SICPES_iOS.ipa` · 21.0 MB | [![Descargar IPA](https://img.shields.io/badge/Descargar-IPA-0A84FF?style=flat-square&logo=apple&logoColor=white)](https://github.com/JFFA25/SICPES_INTEGRADORA/releases/download/v1.0.0/SICPES_iOS.ipa) | Paquete sin firma (`--no-codesign`). Instalar con **Sideloadly** o **AltStore**. |
+
+[![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-2E6B55?style=flat-square&logo=github&logoColor=white)](https://github.com/JFFA25/SICPES_INTEGRADORA/releases/tag/v1.0.0) Consulta todos los archivos e información de esta versión en la página del release.
 
 ## Resumen Ejecutivo
 
@@ -80,51 +92,28 @@ Hoy, encontrar y administrar una pensión estudiantil depende de procesos inform
 | Administración manual en libretas propensa a errores y pérdida de datos. | Una libreta se pierde, se daña o se llena de tachaduras; los cobros y fechas se pueden registrar mal. | Administrador digital que estandariza cobros y automatiza registros, con historial consultable. |
 | Dificultad para validar pagos y empalme de reservaciones. | Puede asignarse el mismo cuarto a dos personas o darse por pagado algo que no lo está. | Sistema de validación en tiempo real y dashboards administrativos claros, con revisión del administrador antes de confirmar. |
 
-## Alcance del sistema
-
-### Módulos
-
-| Módulo | ¿Qué hace? |
-| :--- | :--- |
-| **Cuenta y acceso** | Registro, verificación de correo, inicio de sesión y recuperación de contraseña. |
-| **Cuartos y reservas** | Consulta de habitaciones, detalle de cada una, solicitud de reservación y seguimiento del estado de la petición. Para el administrador: revisar solicitudes y asignar habitación. |
-| **Pagos** | Registro de pagos, consulta del estado de cuenta, validación de pagos pendientes y control de adeudos. |
-| **Evaluación del servicio** | El estudiante califica su estancia (1 a 5) y deja comentarios; la administración consulta los resultados. |
-
-### Roles de usuario
-
-| Rol | Tipo | Responsabilidad principal |
-| :--- | :--- | :--- |
-| **Estudiante / Usuario** | Externo, actor principal | Registra su cuenta, pide un cuarto, realiza pagos y evalúa el servicio. |
-| **Administrador** | Interno, actor secundario | Asigna cuartos, valida pagos, revisa adeudos y consulta resultados de las evaluaciones. |
-| **Sistema SICPES** | Actor de sistema | Autentica, valida datos, registra reservaciones y pagos, y protege la información. |
-| **Propietario / Dueño de la pensión** *(propuesta por validar)* | Interno | Agrega y mantiene la información de su casa o pensión (habitaciones, cupos, precios y reglas) y consulta adeudos y reportes. |
-
-> El detalle completo de cada rol, con lo que puede y no puede hacer, está en el [Diagrama de Roles de Usuario](RolesDeUsuario/README.md).
-
 ## Tecnologías
 
-| Capa | Herramientas | ¿Para qué se usa en SICPES? |
+| Capa | Herramientas | Uso en SICPES |
 | :--- | :--- | :--- |
-| **Frontend** | React, TypeScript, TailwindCSS ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) | **React** construye la interfaz por pantallas reutilizables; **TypeScript** añade tipos para detectar errores antes de ejecutar; **TailwindCSS** da estilos consistentes y diseño adaptable a celular y escritorio. |
-| **Backend** | Node.js, Express, FastAPI (Python) ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-009688.svg?style=for-the-badge&logo=fastapi&logoColor=white) | **Node.js + Express** exponen la API REST con la lógica de negocio (cuentas, reservas, pagos) y la autenticación, y manejan **WebSockets** para la comunicación en tiempo real; **FastAPI** aporta servicios en Python con documentación automática de sus endpoints. |
-| **Bases de Datos** | MySQL, MongoDB ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) | **MySQL** guarda la información estructurada: usuarios, habitaciones, reservas, pagos y adeudos. **MongoDB** se contempla para datos más flexibles que no encajan en tablas. |
-| **Infraestructura** | Docker, Render, TiDB Serverless ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) | **Docker** empaqueta frontend, backend y API en contenedores; **Render** los despliega con HTTPS automático; **TiDB Serverless** aloja la base de datos MySQL con conexión cifrada. |
-| **Documentación** | Swagger/OpenAPI, Markdown ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) | **Swagger/OpenAPI** describe cada endpoint de la API para probarlo y entenderlo; **Markdown** documenta el proyecto en este repositorio. |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white) | Interfaz por pantallas reutilizables, código tipado y diseño adaptable a celular y escritorio. |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) | API REST con la lógica de negocio, autenticación y WebSockets (Node + Express); servicios en Python con documentación automática (FastAPI). |
+| **Bases de datos** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white) | MySQL para datos estructurados (usuarios, reservas, pagos, adeudos); MongoDB contemplado para datos flexibles. |
+| **Infraestructura** | ![Docker](https://img.shields.io/badge/Docker-0DB7ED?style=flat-square&logo=docker&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white) ![TiDB](https://img.shields.io/badge/TiDB_Serverless-5C5C5C?style=flat-square) | Contenedores con Docker, despliegue con HTTPS en Render y base MySQL cifrada en TiDB Serverless. |
+| **Documentación** | ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black) ![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white) | Swagger/OpenAPI describe y permite probar cada endpoint; Markdown documenta el repositorio. |
 
 ## Web services y APIs externas
 
-SICPES se apoya en servicios de terceros para capacidades que no conviene construir desde cero. Cada uno se muestra en el [Diagrama de Arquitectura](DiagramaDeArquitectura/README.md), con quién lo llama.
+SICPES se apoya en servicios de terceros para capacidades que no conviene construir desde cero. Cada uno se muestra en el [Diagrama de Arquitectura](https://jffa25.github.io/SICPES_INTEGRADORA/DiagramaDeArquitectura/arquitectura.html), con quién lo llama.
 
-| Servicio | ¿Para qué se usa en SICPES? | Lo llama |
+| Servicio | Uso en SICPES | Lo llama |
 | :--- | :--- | :--- |
-| **Geolocation API (HTML5)** | Obtiene la ubicación del dispositivo, solo con consentimiento del usuario. | Web |
-| **Google Maps Embed** | Muestra la ubicación de la pensión en un mapa interactivo. | Web |
-| **Mailtrap API** | Envía correos transaccionales: confirmación de cuenta y código de verificación en dos pasos por correo. | Backend |
-| **Twilio API** | Servicio adicional para enviar mensajes y notificaciones por WhatsApp. | Backend |
-| **PDFmonkey API** | Genera contratos de arrendamiento, recibos y reportes en PDF. | Backend |
-| **OSRM API** | Calcula la ruta a pie y la distancia exacta hasta la pensión. | API complementaria |
-
+| ![HTML5](https://img.shields.io/badge/Geolocation_API-E34F26?style=flat-square&logo=html5&logoColor=white) | Ubicación del dispositivo, solo con consentimiento del usuario. | ![Web](https://img.shields.io/badge/Web-2E6B55?style=flat-square) |
+| ![Google Maps](https://img.shields.io/badge/Google_Maps_Embed-4285F4?style=flat-square&logo=googlemaps&logoColor=white) | Mapa interactivo con la ubicación de la pensión. | ![Web](https://img.shields.io/badge/Web-2E6B55?style=flat-square) |
+| ![Mailtrap](https://img.shields.io/badge/Mailtrap_API-22D172?style=flat-square&logo=mailtrap&logoColor=white) | Correos transaccionales: confirmación de cuenta y código de verificación en dos pasos. | ![Backend](https://img.shields.io/badge/Backend-1F4739?style=flat-square) |
+| ![Twilio](https://img.shields.io/badge/Twilio_API-F22F46?style=flat-square&logo=twilio&logoColor=white) | Mensajes y notificaciones por WhatsApp. | ![Backend](https://img.shields.io/badge/Backend-1F4739?style=flat-square) |
+| ![PDFmonkey](https://img.shields.io/badge/PDFmonkey_API-FF6B35?style=flat-square&logo=adobeacrobatreader&logoColor=white) | Contratos de arrendamiento, recibos y reportes en PDF. | ![Backend](https://img.shields.io/badge/Backend-1F4739?style=flat-square) |
+| ![OSRM](https://img.shields.io/badge/OSRM_API-3B7DD8?style=flat-square&logo=openstreetmap&logoColor=white) | Ruta a pie y distancia exacta hasta la pensión. | ![API](https://img.shields.io/badge/API_complementaria-5C5C5C?style=flat-square) |
 
 ### Diagrama de Arquitectura
 
@@ -139,17 +128,6 @@ SICPES sigue una **arquitectura cliente-servidor en capas**: clientes (Web React
 El diagrama es interactivo: al hacer clic en cada componente se abre su detalle, hay flujos animados (registro, búsqueda de pensión y generación de contrato) y se distingue lo existente de lo planeado. Más información en el [README del diagrama](DiagramaDeArquitectura/README.md).
 
 
-### Workflow de reserva de habitación
-
-El workflow muestra el flujo de **una función de la app**: cómo un estudiante reserva una habitación y cómo el administrador la revisa y la asigna. Un paquete de datos animado recorre la app del estudiante, la API REST con MySQL y el panel web del administrador en 10 etapas, con el endpoint, la tabla afectada y el estado de la solicitud en cada paso.
-
-<p align="center">
-  <a href="https://jffa25.github.io/SICPES_INTEGRADORA/workflow/reserva-habitacion.html">
-    <img src="./workflow/capturas/paso-06.png" alt="Workflow de reserva de habitación de SICPES" width="900"/>
-  </a>
-</p>
-
-Más información en el [README del workflow](workflow/README.md).
 
 # SICPES - Panel de Navegacion
 
@@ -199,9 +177,6 @@ Se eligieron tonos verdes porque transmiten confianza, calma y hogar, y hacen qu
   <img src="images/colors_sicpes.png" alt="Colores" width="600"/>
 </p>
 
-<p align="center">
-  <img src="images/colors_admin.png" alt="Colores" width="600"/>
-</p>
 
 ## Gestión del Proyecto
 
@@ -218,7 +193,7 @@ El Project Charter autoriza formalmente el inicio de SICPES: define el equipo y 
   </a>
 </p>
 
-Documento completo: [project_charter.pdf](plantillas/project-charter/pdf/project_charter.pdf) · Más plantillas en el [README de plantillas](plantillas/README.md).
+Documento completo: [Project Character.pdf](plantillas/project-charter/pdf/project_charter.pdf) · Más plantillas en el [README.md de plantillas](plantillas/README.md).
 
 ### Estructura Organizacional
 
@@ -232,16 +207,7 @@ El diagrama de Gantt organiza las actividades del proyecto en el tiempo: qué ta
 
 ![Gantt](images/Diagrama_Gantt_SICPES.jpeg)
 
-### Matriz de Asignación de Responsabilidades (RACI)
 
-
-![Matriz - RACI](/images/Matriz.png)
-
-La matriz RACI de SICPES, estructurada con el agente de IA **Archify**, formaliza las responsabilidades de 30 actividades técnicas a lo largo de 6 fases del ciclo de vida del software. Cumple estrictamente la regla de un único responsable final (*Accountable*) por actividad y garantiza un balance equitativo de trabajo entre los desarrolladores y los stakeholders del negocio.
-
-Documentación y análisis completo: [README.md](MatrizRACI/README.md)
-
-Vizualizar en  [Git Pages](https://jffa25.github.io/SICPES_INTEGRADORA/MatrizRACI/index.html)
 
 ### Plantillas del proyecto
 
@@ -251,12 +217,12 @@ Los documentos formales de SICPES están en PDF y siguen el ciclo de vida del pr
 
 ## Nuestro Equipo
 
-| Desarrollador | Rol | Responsabilidad | GitHub |
-| :--- | :--- | :--- | :--- |
-| **Jose Francisco Flores Amador** | Líder de Proyecto / Fullstack / Documentación | Coordina al equipo, desarrolla frontend y backend y mantiene la documentación. | [@JFFA25](https://github.com/JFFA25) |
-| **Edgar Cabrera Velázquez** | Backend / Lógica del sistema | Construye la API y las reglas de negocio (cuentas, reservas, pagos). | [@Edgar-Cbr](https://github.com/Edgar-Cbr) |
-| **Edwin Hernández Campos** | Base de datos / Estructura | Diseña y mantiene las tablas y la estructura de datos. | [@Edwinhdzcm](https://github.com/Edwinhdzcm) |
-| **Giovany Raul Pazos Cruz** | Frontend / Interfaz | Diseña e implementa las pantallas y la experiencia de usuario. | [@giova0412](https://github.com/giova0412) |
+| Desarrollador | Rol | GitHub |
+| :--- | :--- | :--- |
+| **Jose Francisco Flores Amador** | Líder de Proyecto / Fullstack / Documentación | [@JFFA25](https://github.com/JFFA25) |
+| **Edgar Cabrera Velázquez** | Backend / Lógica del sistema | [@Edgar-Cbr](https://github.com/Edgar-Cbr) |
+| **Edwin Hernández Campos** | Base de datos / Estructura | [@Edwinhdzcm](https://github.com/Edwinhdzcm) |
+| **Giovany Raul Pazos Cruz** | Frontend / Interfaz | [@giova0412](https://github.com/giova0412) |
 
 ## Docente
 
