@@ -208,7 +208,7 @@ El diagrama de Gantt organiza las actividades del proyecto en el tiempo y permit
 
 <p align="center">
   <a href="https://jffa25.github.io/SICPES_INTEGRADORA/gantt/gantt.html">
-    <img src="images/Diagrama_Gantt_SICPES.jpeg" alt="Vista previa del cronograma Gantt de SICPES. Abrir el diagrama interactivo publicado en GitHub Pages." width="900"/>
+    <img src="images/Gantt.png" alt="Vista previa del cronograma Gantt de SICPES. Abrir el diagrama interactivo publicado en GitHub Pages." width="900"/>
   </a>
 </p>
 
