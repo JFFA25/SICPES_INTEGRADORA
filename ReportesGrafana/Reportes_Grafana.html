@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Práctica: Reportes de Grafana, Loki y Prometheus - SICPES</title>
+  <meta name="description" content="Reporte técnico de monitoreo del sistema SICPES con Grafana Cloud, Prometheus y Grafana Loki." />
+  <link rel="icon" type="image/png" href="../images/SICPES_Producto.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bosque: '#0B1914',
+            tarjeta: '#122921',
+            borde: '#1F4739',
+            bordehover: '#2E6B55',
+            texto2: '#9CB8AD',
+            menta: '#6EE7B7',
+            mentaSuave: '#52B788',
+            codigo: '#08120E',
+            codigotxt: '#86EFAC'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background-color: #0B1914; }
+    .card {
+      background-color: #122921;
+      border: 1px solid #1F4739;
+      transition: border-color .25s ease, box-shadow .25s ease, transform .25s ease;
+    }
+    .card:hover {
+      border-color: #2E6B55;
+      box-shadow: 0 0 0 1px rgba(46,107,85,.5), 0 10px 30px -12px rgba(82,183,136,.25);
+      transform: translateY(-2px);
+    }
+    .code-block {
+      background-color: #08120E;
+      border: 1px solid #1F4739;
+      color: #86EFAC;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: .8rem;
+      line-height: 1.5;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+  </style>
+</head>
+<body class="text-texto2 antialiased min-h-screen flex flex-col">
+
+  <!-- ===================== ENCABEZADO ===================== -->
+  <header class="border-b border-borde bg-gradient-to-b from-[#0D1F18] to-bosque">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <a href="../index.html"
+         class="inline-flex items-center gap-2 text-sm font-medium text-menta hover:text-white transition-colors">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        Volver al inicio
+      </a>
+
+      <div class="mt-8 flex flex-col md:flex-row md:items-center gap-6">
+        <img src="../images/SICPES_Producto.png" alt="Logotipo de SICPES - Sistema Integral de Control para Pensión de Estudiantes"
+             class="w-28 h-28 md:w-32 md:h-32 rounded-full border border-borde shadow-lg shadow-black/40 object-cover flex-shrink-0" />
+        <div>
+          <p class="text-xs uppercase tracking-[0.2em] text-menta font-semibold">Reporte técnico de observabilidad</p>
+          <h1 class="mt-2 text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight">
+            Práctica: Reportes de Grafana, Loki y Prometheus - SICPES
+          </h1>
+          <p class="mt-3 text-base sm:text-lg text-texto2">
+            Herramientas utilizadas:
+            <span class="text-menta font-semibold">Grafana Cloud</span>,
+            <span class="text-menta font-semibold">Prometheus</span> y
+            <span class="text-menta font-semibold">Grafana Loki</span>
+          </p>
+          <p class="mt-1 text-sm text-texto2">Sistema Integral de Control de Pensión de Estudiantes</p>
+        </div>
+      </div>
+
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="https://ivorycoconut1703.grafana.net/public-dashboards/764f6b8128094e31b9b0f474bd4a29b7" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-mentaSuave text-[#0B1914] font-semibold hover:bg-menta transition-colors">
+          Ver dashboard en vivo
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
+
+      <!-- ===================== VISTA GENERAL ===================== -->
+      <section id="vista-general">
+        <p class="text-xs uppercase tracking-[0.2em] text-menta font-semibold">Sección 1</p>
+        <h2 class="mt-1 text-2xl sm:text-3xl font-bold text-white">Vista general del dashboard</h2>
+        <p class="mt-3 max-w-3xl">
+          Tablero "SICPES - Monitoreo" construido en Grafana Cloud. Reúne ocho paneles que combinan métricas de
+          Prometheus (tráfico, latencia, carga del servidor y autenticación) con los logs del backend consultados en Loki.
+        </p>
+
+        <figure class="mt-6 rounded-2xl border border-borde bg-[#0a0e12] p-3 sm:p-5 shadow-2xl shadow-black/50">
+          <div class="flex items-center gap-2 mb-3 px-1">
+            <span class="w-3 h-3 rounded-full bg-red-400/80"></span>
+            <span class="w-3 h-3 rounded-full bg-yellow-400/80"></span>
+            <span class="w-3 h-3 rounded-full bg-green-400/80"></span>
+            <span class="ml-3 text-xs text-gray-500 truncate">SICPES - Monitoreo · Grafana Cloud · Últimos 60 minutos</span>
+          </div>
+          <img src="captura-dashboard.png"
+               alt="Captura del dashboard SICPES - Monitoreo en Grafana con paneles de solicitudes HTTP, latencia, event loop, inicios de sesión y logs"
+               class="w-full h-auto rounded-lg border border-gray-800" loading="lazy" />
+          <figcaption class="mt-4 text-sm text-texto2 px-1">
+            <span class="text-menta font-semibold">Figura 1.</span>
+            Dashboard de monitoreo de SICPES con la ventana de tiempo "Last 1 hour": tráfico HTTP, latencia promedio y p95,
+            utilización del event loop de Node.js, inicios de sesión por método y logs del backend.
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- ===================== GRÁFICOS ANIMADOS ===================== -->
+      <section id="graficos">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p class="text-xs uppercase tracking-[0.2em] text-menta font-semibold">Sección 2</p>
+            <h2 class="mt-1 text-2xl sm:text-3xl font-bold text-white">Gráficos animados del dashboard</h2>
+            <p class="mt-3 max-w-3xl">
+              Réplica interactiva de los ocho paneles de Grafana. Los valores reproducen lo observado en la captura
+              (ventana de 00:26 a 01:25); para datos en tiempo real consulta el dashboard público.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <button id="btn-replay" type="button"
+                    class="inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-borde bg-tarjeta text-white text-sm font-semibold hover:border-bordehover transition-colors">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 4v6h6M3.5 15a9 9 0 1 0 2.1-9.4L1 10"/></svg>
+              Reproducir animación
+            </button>
+            <a href="https://ivorycoconut1703.grafana.net/public-dashboards/764f6b8128094e31b9b0f474bd4a29b7" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-mentaSuave text-[#0B1914] text-sm font-semibold hover:bg-menta transition-colors">
+              Abrir en Grafana
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="mt-8 grid gap-5 md:grid-cols-2" id="anim-grid">
+
+          <div class="card rounded-xl p-4">
+            <h3 class="text-sm font-semibold text-white">Total de solicitudes HTTP (últimos 5 minutos)</h3>
+            <div class="relative h-56 mt-3"><canvas id="c-requests" aria-label="Serie temporal de solicitudes HTTP" role="img"></canvas></div>
+          </div>
+
+          <div class="card rounded-xl p-4">
+            <h3 class="text-sm font-semibold text-white">Tiempo de respuesta promedio (ms)</h3>
+            <div class="relative h-56 mt-3"><canvas id="c-avg" aria-label="Serie temporal del tiempo de respuesta promedio" role="img"></canvas></div>
+          </div>
+
+          <div class="card rounded-xl p-4">
+            <h3 class="text-sm font-semibold text-white">Tiempo de respuesta p95 (s)</h3>
+            <div class="relative h-56 mt-3"><canvas id="c-p95" aria-label="Serie temporal del percentil 95" role="img"></canvas></div>
+          </div>
+
+          <div class="card rounded-xl p-4">
+            <h3 class="text-sm font-semibold text-white">Tiempo de respuesta promedio (ms)</h3>
+            <div class="mt-3 h-56 flex flex-col">
+              <p id="bar-value" class="text-center text-2xl font-semibold" style="color:#F2495C">0</p>
+              <div class="relative flex-1 mt-2 rounded-md bg-[#202226] overflow-hidden">
+                <div id="bar-fill" class="absolute bottom-0 left-0 right-0"
+                     style="height:0%;background:linear-gradient(to top,#73BF69,#B8A66A 55%,#F2495C);transition:height 1.8s cubic-bezier(.22,1,.36,1)"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card rounded-xl p-4">
+            <h3 class="text-sm font-semibold text-white">Carga del servidor (event loop)</h3>
+            <div class="mt-3 h-56 flex items-center justify-center">
+              <div class="relative w-52 h-52">
+                <svg viewBox="0 0 200 200" class="w-full h-full" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="g-ring" x1="0" y1="1" x2="1" y2="0">
+                      <stop offset="0" stop-color="#5794F2"/>
+                      <stop offset=".5" stop-color="#FADE2A"/>
+                      <stop offset="1" stop-color="#F2495C"/>
+                    </linearGradient>
+                    <linearGradient id="g-fill" x1="0" y1="1" x2="1" y2="0">
+                      <stop offset="0" stop-color="#3274D9"/>
+                      <stop offset="1" stop-color="#8AB8FF"/>
+                    </linearGradient>
+                  </defs>
+                  <circle cx="100" cy="100" r="86" fill="none" stroke="url(#g-ring)" stroke-width="3"
+                          stroke-dasharray="361.4 540.4" transform="rotate(135 100 100)" opacity=".85"/>
+                  <circle cx="100" cy="100" r="72" fill="none" stroke="#202226" stroke-width="16" stroke-linecap="butt"
+                          stroke-dasharray="339.3 452.4" transform="rotate(135 100 100)"/>
+                  <circle id="gauge-fill" cx="100" cy="100" r="72" fill="none" stroke="url(#g-fill)" stroke-width="16"
+                          stroke-dasharray="0 452.4" transform="rotate(135 100 100)"
+                          style="transition:stroke-dasharray 1.8s cubic-bezier(.22,1,.36,1)"/>
+                </svg>
+                <div class="absolute inset-0 flex items-center justify-center">
+                  <span id="gauge-value" class="text-3xl font-light text-gray-200">0.0000</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card rounded-xl p-4">
+            <h3 class="text-sm font-semibold text-white">Tiempo de respuesta p95 (s)</h3>
+            <div class="relative h-56 mt-3 overflow-hidden rounded-md">
+              <div class="absolute inset-x-0 bottom-0 h-28"><canvas id="c-spark" aria-hidden="true"></canvas></div>
+              <div class="absolute inset-0 flex items-center justify-center pb-6">
+                <span id="stat-value" class="text-6xl sm:text-7xl font-medium" style="color:#73BF69">0.000</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card rounded-xl p-4">
+            <h3 class="text-sm font-semibold text-white">Inicios de sesión por método</h3>
+            <div class="relative h-56 mt-3"><canvas id="c-login" aria-label="Serie temporal de inicios de sesión por método" role="img"></canvas></div>
+          </div>
+
+          <div class="card rounded-xl p-4">
+            <h3 class="text-sm font-semibold text-white">Logs del backend</h3>
+            <div id="log-box" class="h-56 mt-3 rounded-md bg-[#0a0e12] border border-gray-800 p-3 overflow-y-auto font-mono text-xs leading-relaxed space-y-2">
+              <div class="log-line flex gap-2 opacity-0 transition-opacity duration-500">
+                <span class="shrink-0 w-10 font-semibold text-[#73BF69]">info</span>
+                <span class="text-gray-300">Admin 'Jose Francisco' ya existe. Ignorando... <span class="text-gray-500">scope_name=sicpes-backend</span></span>
+              </div>
+              <div class="log-line flex gap-2 opacity-0 transition-opacity duration-500">
+                <span class="shrink-0 w-10 font-semibold text-[#73BF69]">info</span>
+                <span class="text-gray-300">Usuario Regular 'Luis Angel' ya existe. Ignorando... <span class="text-gray-500">scope_name=sicpes-backend</span></span>
+              </div>
+              <div class="log-line flex gap-2 opacity-0 transition-opacity duration-500">
+                <span class="shrink-0 w-10 font-semibold text-[#73BF69]">info</span>
+                <span class="text-gray-300">Conectado a MySQL correctamente <span class="text-gray-500">scope_name=sicpes-backend</span></span>
+              </div>
+              <div class="log-line flex gap-2 opacity-0 transition-opacity duration-500">
+                <span class="shrink-0 w-10 font-semibold text-[#73BF69]">info</span>
+                <span class="text-gray-300">Servidor corriendo en http://localhost:3000 <span class="text-gray-500">scope_name=sicpes-backend</span></span>
+              </div>
+              <div class="log-line flex gap-2 opacity-0 transition-opacity duration-500">
+                <span class="shrink-0 w-10 font-semibold text-[#FADE2A]">warn</span>
+                <span class="text-gray-300">Warning: connect.session() MemoryStore is not designed for a production environment, as it will leak memory, and will not scale past a single process. <span class="text-gray-500">scope_name=sicpes-backend</span></span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ===================== DESGLOSE TÉCNICO ===================== -->
+      <section id="desglose">
+        <p class="text-xs uppercase tracking-[0.2em] text-menta font-semibold">Sección 3</p>
+        <h2 class="mt-1 text-2xl sm:text-3xl font-bold text-white">Desglose técnico de métricas y logs</h2>
+        <p class="mt-3 max-w-3xl">
+          Detalle de los 8 paneles definidos en el JSON del dashboard: fuente de datos, consulta utilizada y el
+          comportamiento que permite detectar.
+        </p>
+
+        <div class="mt-8 grid gap-6 md:grid-cols-2">
+
+          <!-- Panel 1 -->
+          <article class="card rounded-2xl p-6">
+            <div class="flex items-start justify-between gap-3">
+              <h3 class="text-lg font-bold text-white">1. Total de solicitudes HTTP (últimos 5 minutos)</h3>
+              <span class="shrink-0 text-xs px-2 py-1 rounded-full border border-borde text-menta">Serie temporal</span>
+            </div>
+            <p class="mt-2 text-sm"><span class="text-menta font-semibold">Fuente:</span> Prometheus (<code>grafanacloud-prom</code>)</p>
+            <p class="mt-3 text-xs uppercase tracking-wider text-mentaSuave font-semibold">Consulta PromQL</p>
+            <pre class="code-block mt-1 rounded-lg p-3"><code>sum(increase(http_server_request_duration_seconds_count[5m]))</code></pre>
+            <p class="mt-3 text-sm">
+              <span class="text-menta font-semibold">Qué permite detectar:</span>
+              el volumen de tráfico que recibe el backend. Sirve para identificar picos de demanda, caídas abruptas de
+              peticiones (posible indisponibilidad o clientes que dejaron de conectarse) y periodos de inactividad.
+            </p>
+          </article>
+
+          <!-- Panel 2 -->
+          <article class="card rounded-2xl p-6">
+            <div class="flex items-start justify-between gap-3">
+              <h3 class="text-lg font-bold text-white">2. Tiempo de respuesta promedio (ms)</h3>
+              <span class="shrink-0 text-xs px-2 py-1 rounded-full border border-borde text-menta">Serie temporal</span>
+            </div>
+            <p class="mt-2 text-sm"><span class="text-menta font-semibold">Fuente:</span> Prometheus (<code>grafanacloud-prom</code>)</p>
+            <p class="mt-3 text-xs uppercase tracking-wider text-mentaSuave font-semibold">Consulta PromQL</p>
+            <pre class="code-block mt-1 rounded-lg p-3"><code>1000 * sum(rate(http_server_request_duration_seconds_sum[5m]))
+/ sum(rate(http_server_request_duration_seconds_count[5m]))</code></pre>
+            <p class="mt-3 text-sm">
+              <span class="text-menta font-semibold">Qué permite detectar:</span>
+              la evolución de la latencia media en milisegundos. Útil para observar degradaciones graduales del
+              rendimiento y relacionarlas con aumentos de carga.
+            </p>
+          </article>
+
+          <!-- Panel 3 -->
+          <article class="card rounded-2xl p-6">
+            <div class="flex items-start justify-between gap-3">
+              <h3 class="text-lg font-bold text-white">3. Tiempo de respuesta p95 (s)</h3>
+              <span class="shrink-0 text-xs px-2 py-1 rounded-full border border-borde text-menta">Serie temporal</span>
+            </div>
+            <p class="mt-2 text-sm"><span class="text-menta font-semibold">Fuente:</span> Prometheus (<code>grafanacloud-prom</code>)</p>
+            <p class="mt-3 text-xs uppercase tracking-wider text-mentaSuave font-semibold">Consulta PromQL</p>
+            <pre class="code-block mt-1 rounded-lg p-3"><code>histogram_quantile(0.95, sum by (le) (rate(http_server_request_duration_seconds_bucket[5m])))</code></pre>
+            <p class="mt-3 text-sm">
+              <span class="text-menta font-semibold">Qué permite detectar:</span>
+              la latencia que experimenta el 5&nbsp;% de las peticiones más lentas. Revela cuellos de botella y
+              peticiones atípicas que el promedio oculta.
+            </p>
+          </article>
+
+          <!-- Panel 4 -->
+          <article class="card rounded-2xl p-6">
+            <div class="flex items-start justify-between gap-3">
+              <h3 class="text-lg font-bold text-white">4. Tiempo de respuesta promedio (ms)</h3>
+              <span class="shrink-0 text-xs px-2 py-1 rounded-full border border-borde text-menta">Bar gauge</span>
+            </div>
+            <p class="mt-2 text-sm"><span class="text-menta font-semibold">Fuente:</span> Prometheus (<code>grafanacloud-prom</code>)</p>
+            <p class="mt-3 text-xs uppercase tracking-wider text-mentaSuave font-semibold">Consulta PromQL</p>
+            <pre class="code-block mt-1 rounded-lg p-3"><code>1000 * sum(rate(http_server_request_duration_seconds_sum[5m]))
+/ sum(rate(http_server_request_duration_seconds_count[5m]))</code></pre>
+            <p class="mt-3 text-sm">
+              <span class="text-menta font-semibold">Qué permite detectar:</span>
+              el valor más reciente de la latencia media en formato de lectura rápida, con umbrales de color
+              (verde por debajo de 80&nbsp;ms, rojo a partir de ese valor) para evaluar el estado de un vistazo.
+            </p>
+          </article>
+
+          <!-- Panel 5 -->
+          <article class="card rounded-2xl p-6">
+            <div class="flex items-start justify-between gap-3">
+              <h3 class="text-lg font-bold text-white">5. Carga del servidor (event loop)</h3>
+              <span class="shrink-0 text-xs px-2 py-1 rounded-full border border-borde text-menta">Gauge</span>
+            </div>
+            <p class="mt-2 text-sm"><span class="text-menta font-semibold">Fuente:</span> Prometheus (<code>grafanacloud-prom</code>)</p>
+            <p class="mt-3 text-xs uppercase tracking-wider text-mentaSuave font-semibold">Consulta PromQL</p>
+            <pre class="code-block mt-1 rounded-lg p-3"><code>nodejs_eventloop_utilization_ratio</code></pre>
+            <p class="mt-3 text-sm">
+              <span class="text-menta font-semibold">Qué permite detectar:</span>
+              qué proporción del tiempo permanece ocupado el event loop de Node.js. Valores cercanos a 1 indican
+              saturación del proceso (operaciones bloqueantes o exceso de carga); valores bajos indican holgura.
+            </p>
+          </article>
+
+          <!-- Panel 6 -->
+          <article class="card rounded-2xl p-6">
+            <div class="flex items-start justify-between gap-3">
+              <h3 class="text-lg font-bold text-white">6. Tiempo de respuesta p95 (s)</h3>
+              <span class="shrink-0 text-xs px-2 py-1 rounded-full border border-borde text-menta">Stat</span>
+            </div>
+            <p class="mt-2 text-sm"><span class="text-menta font-semibold">Fuente:</span> Prometheus (<code>grafanacloud-prom</code>)</p>
+            <p class="mt-3 text-xs uppercase tracking-wider text-mentaSuave font-semibold">Consulta PromQL</p>
+            <pre class="code-block mt-1 rounded-lg p-3"><code>histogram_quantile(0.95, sum by (le) (rate(http_server_request_duration_seconds_bucket[5m])))</code></pre>
+            <p class="mt-3 text-sm">
+              <span class="text-menta font-semibold">Qué permite detectar:</span>
+              el último valor del percentil 95 como indicador destacado con minigráfica, ideal para vigilar
+              el cumplimiento de un objetivo de nivel de servicio (SLO) de latencia.
+            </p>
+          </article>
+
+          <!-- Panel 7 -->
+          <article class="card rounded-2xl p-6">
+            <div class="flex items-start justify-between gap-3">
+              <h3 class="text-lg font-bold text-white">7. Inicios de sesión por método</h3>
+              <span class="shrink-0 text-xs px-2 py-1 rounded-full border border-borde text-menta">Serie temporal</span>
+            </div>
+            <p class="mt-2 text-sm"><span class="text-menta font-semibold">Fuente:</span> Prometheus (<code>grafanacloud-prom</code>)</p>
+            <p class="mt-3 text-xs uppercase tracking-wider text-mentaSuave font-semibold">Consulta PromQL</p>
+            <pre class="code-block mt-1 rounded-lg p-3"><code>sum by (metodo) (sicpes_login_count_total)</code></pre>
+            <p class="mt-3 text-sm">
+              <span class="text-menta font-semibold">Qué permite detectar:</span>
+              el uso acumulado de cada método de autenticación (métrica personalizada de SICPES). Ayuda a conocer
+              qué mecanismos de acceso usan los usuarios y a notar cambios anómalos en los accesos.
+            </p>
+          </article>
+
+          <!-- Panel 8 -->
+          <article class="card rounded-2xl p-6">
+            <div class="flex items-start justify-between gap-3">
+              <h3 class="text-lg font-bold text-white">8. Logs del backend</h3>
+              <span class="shrink-0 text-xs px-2 py-1 rounded-full border border-borde text-menta">Logs</span>
+            </div>
+            <p class="mt-2 text-sm"><span class="text-menta font-semibold">Fuente:</span> Grafana Loki (<code>grafanacloud-logs</code>)</p>
+            <p class="mt-3 text-xs uppercase tracking-wider text-mentaSuave font-semibold">Consulta LogQL</p>
+            <pre class="code-block mt-1 rounded-lg p-3"><code>{service_name="sicpes-backend"}</code></pre>
+            <p class="mt-3 text-sm">
+              <span class="text-menta font-semibold">Qué permite detectar:</span>
+              errores, advertencias y eventos del servicio <code>sicpes-backend</code> para diagnosticar la causa de
+              fallos o comportamientos inusuales detectados en las métricas.
+            </p>
+            <p class="mt-3 text-xs rounded-lg border border-borde bg-codigo p-3 text-texto2">
+              <span class="text-menta font-semibold">Hallazgo:</span> los logs confirman un arranque correcto
+              (conexión a MySQL y servidor en el puerto 3000) y una advertencia de <code>MemoryStore</code> en
+              <code>connect.session()</code>: el almacén de sesiones en memoria no está pensado para producción,
+              pues puede filtrar memoria y no escala más allá de un solo proceso.
+            </p>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- ===================== CONCLUSIÓN ===================== -->
+      <section id="conclusion">
+        <p class="text-xs uppercase tracking-[0.2em] text-menta font-semibold">Sección 4</p>
+        <h2 class="mt-1 text-2xl sm:text-3xl font-bold text-white">Conclusión / Resumen de estado</h2>
+
+        <div class="card rounded-2xl p-6 sm:p-8 mt-6">
+          <p>
+            Con base en la captura, el backend de SICPES muestra un estado <span class="text-menta font-semibold">saludable y con holgura de recursos</span>:
+            el procesamiento de peticiones no presenta señales de saturación y la latencia se mantiene en niveles aceptables
+            para una API de este tipo.
+          </p>
+
+          <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="rounded-xl border border-borde bg-codigo p-4">
+              <p class="text-xs uppercase tracking-wider text-mentaSuave font-semibold">Event loop</p>
+              <p class="mt-1 text-3xl font-extrabold text-white">~0.0153</p>
+              <p class="mt-1 text-xs">Utilización muy baja: el servidor está prácticamente ocioso.</p>
+            </div>
+            <div class="rounded-xl border border-borde bg-codigo p-4">
+              <p class="text-xs uppercase tracking-wider text-mentaSuave font-semibold">Latencia p95</p>
+              <p class="mt-1 text-3xl font-extrabold text-white">0.392 s</p>
+              <p class="mt-1 text-xs">El 95&nbsp;% de las peticiones responde en menos de 400&nbsp;ms.</p>
+            </div>
+            <div class="rounded-xl border border-borde bg-codigo p-4">
+              <p class="text-xs uppercase tracking-wider text-mentaSuave font-semibold">Tiempo promedio</p>
+              <p class="mt-1 text-3xl font-extrabold text-white">147 ms</p>
+              <p class="mt-1 text-xs">Marcado en rojo porque el umbral configurado es de 80&nbsp;ms.</p>
+            </div>
+            <div class="rounded-xl border border-borde bg-codigo p-4">
+              <p class="text-xs uppercase tracking-wider text-mentaSuave font-semibold">Inicios de sesión</p>
+              <p class="mt-1 text-3xl font-extrabold text-white">5</p>
+              <p class="mt-1 text-xs">Todos con el método <span class="text-menta">password</span>.</p>
+            </div>
+          </div>
+
+          <ul class="mt-6 space-y-2 text-sm list-disc pl-5 marker:text-mentaSuave">
+            <li>El tráfico alcanzó un pico cercano a 100 solicitudes por ventana de 5 minutos y después cayó a cero, lo que corresponde a una sesión de pruebas y no a una falla.</li>
+            <li>El color rojo en la latencia promedio refleja un umbral por defecto (80&nbsp;ms); conviene ajustarlo a un objetivo realista para SICPES.</li>
+            <li>Los logs del backend en Loki confirman el arranque correcto: usuarios iniciales ya existentes, conexión a MySQL establecida y servidor escuchando en el puerto 3000.</li>
+            <li>Recomendación: la advertencia de <code>MemoryStore</code> indica que las sesiones se guardan en memoria; para producción conviene migrarlas a un almacén persistente (por ejemplo, Redis o MySQL).</li>
+          </ul>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="border-t border-borde bg-[#0D1F18]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="flex flex-col md:flex-row md:justify-between gap-8">
+        <div class="flex items-center gap-4">
+          <img src="../images/SICPES_Producto.png" alt="Logotipo alternativo de SICPES"
+               class="w-14 h-14 rounded-full border border-borde object-cover" />
+          <div>
+            <p class="text-white font-bold">SICPES</p>
+            <p class="text-sm">Sistema Integral de Control de Pensión de Estudiantes</p>
+          </div>
+        </div>
+        <div>
+          <h3 class="text-xs uppercase tracking-[0.2em] text-menta font-semibold">Equipo</h3>
+          <ul class="mt-3 space-y-1 text-sm">
+            <li class="text-white">Jose Francisco Flores Amador</li>
+            <li class="text-white">Edgar Cabrera Velázquez</li>
+            <li class="text-white">Edwin Hernández Campos</li>
+            <li class="text-white">Giovany Raul Pazos Cruz</li>
+          </ul>
+        </div>
+      </div>
+      <p class="mt-8 pt-6 border-t border-borde text-xs text-center">
+        Práctica de observabilidad · Grafana Cloud, Prometheus y Grafana Loki · © 2026 Equipo SICPES
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script>
+    (function () {
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const GREEN = '#73BF69';
+
+      // Etiquetas de tiempo: 00:26 a 01:25 (ventana de la captura)
+      const labels = [];
+      for (let m = 26; m < 86; m++) {
+        labels.push(String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0'));
+      }
+
+      // Datos aproximados leídos de la captura (un punto por minuto desde 00:26)
+      const requests = [17, 15, 13, 14, 25, 30, 40, 97, 92, 67, 67, 30].concat(new Array(13).fill(0)); // hasta 00:50
+      const avgMs    = [158, 160, 160, 109, 109, 102, 125, 130, 132, 132, 140, 147];
+      const p95      = [0.365, 0.36, 0.355, 0.25, 0.245, 0.243, 0.335, 0.345, 0.375, 0.376, 0.392];
+      const logins   = [2, 2, 2, 3, 3, 3, 5].concat(new Array(19).fill(5)); // hasta 00:52
+
+      function progressive(perPoint) {
+        if (reduced) return false;
+        const prevY = (ctx) => ctx.index === 0
+          ? ctx.chart.scales.y.getPixelForValue(ctx.chart.scales.y.min)
+          : ctx.chart.getDatasetMeta(ctx.datasetIndex).data[ctx.index - 1].getProps(['y'], true).y;
+        return {
+          x: { type: 'number', easing: 'linear', duration: perPoint, from: NaN,
+               delay(ctx) { if (ctx.type !== 'data' || ctx.xStarted) return 0; ctx.xStarted = true; return ctx.index * perPoint; } },
+          y: { type: 'number', easing: 'linear', duration: perPoint, from: prevY,
+               delay(ctx) { if (ctx.type !== 'data' || ctx.yStarted) return 0; ctx.yStarted = true; return ctx.index * perPoint; } }
+        };
+      }
+
+      const axisCommon = {
+        grid: { color: 'rgba(255,255,255,0.06)' },
+        border: { display: false },
+        ticks: { color: '#9CB8AD', font: { size: 11 } }
+      };
+
+      function lineConfig(data, opts) {
+        const fill = opts.fill || 0;
+        return {
+          type: 'line',
+          data: {
+            labels,
+            datasets: [{
+              label: opts.label,
+              data,
+              borderColor: GREEN,
+              backgroundColor: 'rgba(115,191,105,' + (fill ? 0.18 : 0) + ')',
+              fill: !!fill,
+              borderWidth: 1.5,
+              pointRadius: 0,
+              pointHoverRadius: 4,
+              tension: 0
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            animation: progressive(opts.perPoint || 70),
+            interaction: { mode: 'index', intersect: false },
+            plugins: {
+              legend: { display: true, position: 'bottom',
+                        labels: { color: '#9CB8AD', boxWidth: 14, boxHeight: 3, font: { size: 11 } } },
+              tooltip: { backgroundColor: '#0B1914', borderColor: '#1F4739', borderWidth: 1 }
+            },
+            scales: {
+              x: Object.assign({}, axisCommon, {
+                grid: { color: 'rgba(255,255,255,0.06)' },
+                ticks: { color: '#9CB8AD', font: { size: 11 }, autoSkip: false, maxRotation: 0,
+                         callback(value) { const l = this.getLabelForValue(value); return l.endsWith('0') ? l : ''; } }
+              }),
+              y: Object.assign({}, axisCommon, opts.y || {})
+            }
+          }
+        };
+      }
+
+      let charts = [];
+      const rafs = [];
+      const timers = [];
+
+      function countUp(el, to, decimals, ms) {
+        if (reduced) { el.textContent = to.toFixed(decimals); return; }
+        const t0 = performance.now();
+        (function step(t) {
+          const k = Math.min(1, (t - t0) / ms);
+          const e = 1 - Math.pow(1 - k, 3);
+          el.textContent = (to * e).toFixed(decimals);
+          if (k < 1) rafs.push(requestAnimationFrame(step));
+        })(t0);
+      }
+
+      function build() {
+        charts.forEach(c => c.destroy());
+        charts = [];
+        rafs.splice(0).forEach(cancelAnimationFrame);
+
+        charts.push(new Chart(document.getElementById('c-requests'),
+          lineConfig(requests, { label: 'Value', y: { min: 0, max: 100 } })));
+
+        charts.push(new Chart(document.getElementById('c-avg'),
+          lineConfig(avgMs, { label: '1000 * sum(rate(...sum[5m])) / sum(rate(...count[5m]))', fill: 1, perPoint: 160, y: { min: 100, max: 160 } })));
+
+        charts.push(new Chart(document.getElementById('c-p95'),
+          lineConfig(p95, { label: 'histogram_quantile(0.95, ...)', perPoint: 160, y: { min: 0.2, max: 0.4 } })));
+
+        charts.push(new Chart(document.getElementById('c-login'),
+          lineConfig(logins, { label: 'password', fill: 1, perPoint: 70, y: { min: 2, max: 5 } })));
+
+        // Minigráfica del panel Stat
+        const spark = new Chart(document.getElementById('c-spark'), {
+          type: 'line',
+          data: { labels: p95.map((_, i) => i), datasets: [{
+            data: p95, borderColor: GREEN, backgroundColor: 'rgba(115,191,105,0.2)',
+            fill: true, borderWidth: 1, pointRadius: 0, tension: 0 }] },
+          options: {
+            responsive: true, maintainAspectRatio: false,
+            animation: progressive(160),
+            plugins: { legend: { display: false }, tooltip: { enabled: false } },
+            scales: { x: { display: false }, y: { display: false, min: 0.2, max: 0.4 } }
+          }
+        });
+        charts.push(spark);
+
+        // Bar gauge, gauge y stat
+        const bar = document.getElementById('bar-fill');
+        bar.style.transition = 'none'; bar.style.height = '0%';
+        void bar.offsetWidth;
+        bar.style.transition = reduced ? 'none' : '';
+        bar.style.height = '72%';
+        countUp(document.getElementById('bar-value'), 147, 0, 1800);
+
+        const g = document.getElementById('gauge-fill');
+        g.style.transition = 'none'; g.setAttribute('stroke-dasharray', '0 452.4');
+        void g.getBoundingClientRect();
+        g.style.transition = reduced ? 'none' : '';
+        g.setAttribute('stroke-dasharray', '27 452.4');
+        countUp(document.getElementById('gauge-value'), 0.0153, 4, 1800);
+
+        countUp(document.getElementById('stat-value'), 0.392, 3, 1800);
+
+        // Logs: aparecen línea por línea
+        timers.splice(0).forEach(clearTimeout);
+        document.querySelectorAll('.log-line').forEach((el, i) => {
+          el.style.opacity = '0';
+          timers.push(setTimeout(() => { el.style.opacity = '1'; }, reduced ? 0 : 400 + i * 450));
+        });
+      }
+
+      // Inicia la animación cuando la sección entra en pantalla
+      let started = false;
+      const target = document.getElementById('graficos');
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver((entries, obs) => {
+          if (entries[0].isIntersecting && !started) { started = true; build(); obs.disconnect(); }
+        }, { threshold: 0.15 }).observe(target);
+      } else { build(); }
+
+      document.getElementById('btn-replay').addEventListener('click', () => { started = true; build(); });
+    })();
+  </script>
+
+</body>
+</html>

@@ -167,6 +167,7 @@ Más información en el [README del workflow](workflow/README.md).
 - [Diagrama de Arquitectura](https://jffa25.github.io/SICPES_INTEGRADORA/DiagramaDeArquitectura/arquitectura.html)
 - [Matriz RACI del Proyecto](https://jffa25.github.io/SICPES_INTEGRADORA/MatrizRACI/index.html)
 - [Workflow de reserva de habitación](https://jffa25.github.io/SICPES_INTEGRADORA/workflow/reserva-habitacion.html)
+- [Reportes de Grafana, Loki y Prometheus](https://jffa25.github.io/SICPES_INTEGRADORA/ReportesGrafana/Reportes_Grafana.html)
 
 ## Identidad Visual
 
