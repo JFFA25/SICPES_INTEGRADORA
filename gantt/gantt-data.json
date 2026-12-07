@@ -1,6 +1,6 @@
 {
   "repositoryUrl": "https://github.com/JFFA25/SICPES_INTEGRADORA",
-  "commits": 83,
+  "commits": 85,
   "groups": [
     {
       "id": "autor:jffa25",
@@ -329,6 +329,20 @@
           "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/bc84e5e41ff71c02ab1389fcefbdb847ed994025"
         },
         {
+          "hash": "4974825f6b5e61d93ccc728c1a06aca1ae655b0e",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-12-06",
+          "message": "Diagrama de Gantt Interactivo",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/4974825f6b5e61d93ccc728c1a06aca1ae655b0e"
+        },
+        {
+          "hash": "fc86d513506fb04989bb0404f40f323b73b6b1b5",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-12-06",
+          "message": "Diagrama de Gantt Interactivo",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/fc86d513506fb04989bb0404f40f323b73b6b1b5"
+        },
+        {
           "hash": "28b4acbfcd6d068efb96b70fe0ba4d056a4223ce",
           "author": "Jose Francisco Flres Amador",
           "date": "2026-12-06",
@@ -355,7 +369,7 @@
       ],
       "start": "2026-10-12",
       "end": "2026-12-06",
-      "count": 46
+      "count": 48
     },
     {
       "id": "alcance:sketches",

@@ -216,10 +216,11 @@ El diagrama interactivo se actualiza automáticamente en cada push a `main`. Par
 
 ```powershell
 node gantt/scripts/generar-gantt.js
-py -m http.server 8000 --directory gantt
+py -m http.server 8000 --bind 127.0.0.1 --directory gantt
 ```
 
-Después abre `http://localhost:8000/gantt.html` en el navegador.
+Mantén la terminal abierta y abre este enlace en el navegador:
+[http://127.0.0.1:8000/gantt.html](http://127.0.0.1:8000/gantt.html).
 
 
 
