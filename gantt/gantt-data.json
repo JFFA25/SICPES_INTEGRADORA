@@ -1,0 +1,743 @@
+{
+  "repositoryUrl": "https://github.com/JFFA25/SICPES_INTEGRADORA",
+  "commits": 83,
+  "groups": [
+    {
+      "id": "autor:jffa25",
+      "name": "JFFA25",
+      "groupType": "autor",
+      "commits": [
+        {
+          "hash": "72c4642bf1e4dba70b9ed00abeecc0a930fbe3e9",
+          "author": "JFFA25",
+          "date": "2026-10-12",
+          "message": "Initial commit",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/72c4642bf1e4dba70b9ed00abeecc0a930fbe3e9"
+        }
+      ],
+      "authors": [
+        "JFFA25"
+      ],
+      "start": "2026-10-12",
+      "end": "2026-10-12",
+      "count": 1
+    },
+    {
+      "id": "autor:jose francisco flres amador",
+      "name": "Jose Francisco Flres Amador",
+      "groupType": "autor",
+      "commits": [
+        {
+          "hash": "3c4b609ffd20e5585490e0f12a88a4078f0baf55",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-12",
+          "message": "README.md",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/3c4b609ffd20e5585490e0f12a88a4078f0baf55"
+        },
+        {
+          "hash": "076ea9310e5f36cc6d610a74488af550baddedbc",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-12",
+          "message": "README.md",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/076ea9310e5f36cc6d610a74488af550baddedbc"
+        },
+        {
+          "hash": "b1ea0e02eb6387196ac7bea3740c81900a1c409e",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-12",
+          "message": "Sketches como carpeta normal (corrige error de submódulo)",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/b1ea0e02eb6387196ac7bea3740c81900a1c409e"
+        },
+        {
+          "hash": "99d083f7ec1a72ce625be1577453b3fd82377128",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-12",
+          "message": "README.md",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/99d083f7ec1a72ce625be1577453b3fd82377128"
+        },
+        {
+          "hash": "ac45cf8a29f2e9e5441b2ec4e451ecf266109ad7",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-12",
+          "message": "Fusion de Ramal",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/ac45cf8a29f2e9e5441b2ec4e451ecf266109ad7"
+        },
+        {
+          "hash": "598644128151da1dcc19ef588a406d829367089f",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-12",
+          "message": "SKETCHES",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/598644128151da1dcc19ef588a406d829367089f"
+        },
+        {
+          "hash": "347f6fe3f7d4873a367067d79f6992d3432c5e90",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-12",
+          "message": "Fusion de Ramal",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/347f6fe3f7d4873a367067d79f6992d3432c5e90"
+        },
+        {
+          "hash": "a39083dd9c62f1bb94e918e52f7b56a4b8304ac5",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-12",
+          "message": "RolesDeUsuario",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/a39083dd9c62f1bb94e918e52f7b56a4b8304ac5"
+        },
+        {
+          "hash": "0d132c1e6135786cfda8ab7daf66aefc5722e0a1",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-12",
+          "message": "RolesDeUsuario",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/0d132c1e6135786cfda8ab7daf66aefc5722e0a1"
+        },
+        {
+          "hash": "21cc57555c9006e58c844a7ad48559e76271dd6d",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-12",
+          "message": "RolesDeUsuario",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/21cc57555c9006e58c844a7ad48559e76271dd6d"
+        },
+        {
+          "hash": "eaef7858544b68542508f296ed5cc0365317804f",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-12",
+          "message": "README.md",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/eaef7858544b68542508f296ed5cc0365317804f"
+        },
+        {
+          "hash": "a45adb35459bfcbcdd249f717681fcdf4dea9515",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-12",
+          "message": "README.md",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/a45adb35459bfcbcdd249f717681fcdf4dea9515"
+        },
+        {
+          "hash": "4c417fa770aa985e78a22cac791d20708c72aafa",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-12",
+          "message": "README.md",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/4c417fa770aa985e78a22cac791d20708c72aafa"
+        },
+        {
+          "hash": "ded2e9691931af40c7f09d7109291575d365a880",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-12",
+          "message": "Fusion de Ramal",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/ded2e9691931af40c7f09d7109291575d365a880"
+        },
+        {
+          "hash": "2e97fbba1c56adffcef1575d8100389f60c5a686",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-12",
+          "message": "ModeloCanvas",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/2e97fbba1c56adffcef1575d8100389f60c5a686"
+        },
+        {
+          "hash": "8578f76b038adcf5c9e06bdacf2f2e9cdc0c5b36",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-12",
+          "message": "ModeloCanvas",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/8578f76b038adcf5c9e06bdacf2f2e9cdc0c5b36"
+        },
+        {
+          "hash": "1c698fe628ab2da9014c2d5a4d4c1a3f37e4d2c5",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-12",
+          "message": "ModeloCanvas",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/1c698fe628ab2da9014c2d5a4d4c1a3f37e4d2c5"
+        },
+        {
+          "hash": "90ed711e466a6bfa402b303119d7a6af054c15c7",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-14",
+          "message": "index: miniatura Practica 07 con ruta relativa y cache-bust (v=2)",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/90ed711e466a6bfa402b303119d7a6af054c15c7"
+        },
+        {
+          "hash": "b727fe449f1e73a3c6e17ed332e92f2324329607",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-14",
+          "message": "README.md",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/b727fe449f1e73a3c6e17ed332e92f2324329607"
+        },
+        {
+          "hash": "18a73235c262e809783b504efef8cabf15ebd91a",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-14",
+          "message": "README.md",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/18a73235c262e809783b504efef8cabf15ebd91a"
+        },
+        {
+          "hash": "1bd16c626325a3048520be036218fc9651a467d3",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-14",
+          "message": "README.md",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/1bd16c626325a3048520be036218fc9651a467d3"
+        },
+        {
+          "hash": "369aead1da77ae4f3c7ea20b6bc3bf2c2bb8f077",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-14",
+          "message": "README.md",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/369aead1da77ae4f3c7ea20b6bc3bf2c2bb8f077"
+        },
+        {
+          "hash": "da970543fe923172e3c78a21c44e26c60517a776",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-14",
+          "message": "README.md",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/da970543fe923172e3c78a21c44e26c60517a776"
+        },
+        {
+          "hash": "0d4495fe7649470b292067929b685a0318923007",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-14",
+          "message": "README.md",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/0d4495fe7649470b292067929b685a0318923007"
+        },
+        {
+          "hash": "43c8914074a6dda71f2e5dda7ed5f3dfac2c3894",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-16",
+          "message": "Diagrama",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/43c8914074a6dda71f2e5dda7ed5f3dfac2c3894"
+        },
+        {
+          "hash": "56038f5c9344a283d97da26a5ab990ec3eade93b",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-17",
+          "message": "Diagrama",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/56038f5c9344a283d97da26a5ab990ec3eade93b"
+        },
+        {
+          "hash": "e86019794e43a91f089ab78dd513cc4a02277de4",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-18",
+          "message": "README.md",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/e86019794e43a91f089ab78dd513cc4a02277de4"
+        },
+        {
+          "hash": "bece403bbd2a57787b91ba08b89155493f40e15b",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-18",
+          "message": "Fusion de Ramal",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/bece403bbd2a57787b91ba08b89155493f40e15b"
+        },
+        {
+          "hash": "2b7ef169c8810c733d293e1057f63f90e1f7b543",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-18",
+          "message": "Diagrama",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/2b7ef169c8810c733d293e1057f63f90e1f7b543"
+        },
+        {
+          "hash": "7a438d1143d4fb42afdf8699f0b2e347a7685df7",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-18",
+          "message": "Diagrama",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/7a438d1143d4fb42afdf8699f0b2e347a7685df7"
+        },
+        {
+          "hash": "3b4a897637c1ed0c79652beeff1d195360a2b1cb",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-18",
+          "message": "Diagrama",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/3b4a897637c1ed0c79652beeff1d195360a2b1cb"
+        },
+        {
+          "hash": "dc02e11de717148d824044514bfe23149c7c7f9c",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-21",
+          "message": "README.md",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/dc02e11de717148d824044514bfe23149c7c7f9c"
+        },
+        {
+          "hash": "de0f227d964964be83a042e2661e02ff5ac723dd",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-25",
+          "message": "Sketches",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/de0f227d964964be83a042e2661e02ff5ac723dd"
+        },
+        {
+          "hash": "be69b0dde9ab9dcda93af24f840ec938449a4688",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-25",
+          "message": "WireFrames",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/be69b0dde9ab9dcda93af24f840ec938449a4688"
+        },
+        {
+          "hash": "3463297207dc6d362d4fb3be8104eae0a64b5d11",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-26",
+          "message": "Fusion de Ramal",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/3463297207dc6d362d4fb3be8104eae0a64b5d11"
+        },
+        {
+          "hash": "02a31e93ea9f82b8922492794405d7d73f3731c8",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-26",
+          "message": "WireFrames",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/02a31e93ea9f82b8922492794405d7d73f3731c8"
+        },
+        {
+          "hash": "bc71f7c2f12b15ef1e9ac89f0a1b14fcd3e79b9c",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-26",
+          "message": "WireFrames",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/bc71f7c2f12b15ef1e9ac89f0a1b14fcd3e79b9c"
+        },
+        {
+          "hash": "777a6114ffa69a3f830c116caf989d7edfc8f5ad",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-29",
+          "message": "Fusion de Ramal con cambios de Edgar",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/777a6114ffa69a3f830c116caf989d7edfc8f5ad"
+        },
+        {
+          "hash": "97dc0f5c99932d66d31eba4c541f9888a264e891",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-10-29",
+          "message": "Fusion de Ramal",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/97dc0f5c99932d66d31eba4c541f9888a264e891"
+        },
+        {
+          "hash": "7c9bf4598f162f8701346f0e568d71e364c8a427",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-11-05",
+          "message": "README.md",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/7c9bf4598f162f8701346f0e568d71e364c8a427"
+        },
+        {
+          "hash": "f676af408cd398abdc64b7cb02168ee2f753b9dc",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-12-03",
+          "message": "Plantillas",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/f676af408cd398abdc64b7cb02168ee2f753b9dc"
+        },
+        {
+          "hash": "077ac3ee3e75b3b44397bf11c8bed359db2608fa",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-12-03",
+          "message": "README.md",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/077ac3ee3e75b3b44397bf11c8bed359db2608fa"
+        },
+        {
+          "hash": "bc84e5e41ff71c02ab1389fcefbdb847ed994025",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-12-03",
+          "message": "Fusion de Ramal",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/bc84e5e41ff71c02ab1389fcefbdb847ed994025"
+        },
+        {
+          "hash": "28b4acbfcd6d068efb96b70fe0ba4d056a4223ce",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-12-06",
+          "message": "READEME.md",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/28b4acbfcd6d068efb96b70fe0ba4d056a4223ce"
+        },
+        {
+          "hash": "5b478e9dd93adda3493ea3915e7d82caf687279b",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-12-06",
+          "message": "Grafana",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/5b478e9dd93adda3493ea3915e7d82caf687279b"
+        },
+        {
+          "hash": "b5bb0d873a421d7055191acea646739e53e834fe",
+          "author": "Jose Francisco Flres Amador",
+          "date": "2026-12-06",
+          "message": "Grafana",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/b5bb0d873a421d7055191acea646739e53e834fe"
+        }
+      ],
+      "authors": [
+        "Jose Francisco Flres Amador"
+      ],
+      "start": "2026-10-12",
+      "end": "2026-12-06",
+      "count": 46
+    },
+    {
+      "id": "alcance:sketches",
+      "name": "sketches",
+      "groupType": "alcance",
+      "commits": [
+        {
+          "hash": "218541bfa6ab7e1e46508bc27da5319e860c5b83",
+          "author": "Edgar Cabrera",
+          "date": "2026-10-26",
+          "message": "fix(sketches): solucionar renderizado de Rough.js, fallback de estrellas y exportación",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/218541bfa6ab7e1e46508bc27da5319e860c5b83"
+        },
+        {
+          "hash": "a162bf78cf681e2b53997f458ad07d122eae0eb1",
+          "author": "Edgar Cabrera",
+          "date": "2026-10-28",
+          "message": "feat(sketches): agregar pantallas obligatorias C1-C5, apartado de pantallas comunes y documentacion Practica 07",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/a162bf78cf681e2b53997f458ad07d122eae0eb1"
+        },
+        {
+          "hash": "6b4840bee058b43929f59c11baec6b7651f8c796",
+          "author": "Edgar Cabrera",
+          "date": "2026-10-29",
+          "message": "feat(sketches): agregar medidas en px a wireframes, 4 etapas UOC y boton de pantallas en comun",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/6b4840bee058b43929f59c11baec6b7651f8c796"
+        },
+        {
+          "hash": "b5c688f1a11598bae2e4562e2a82f14f50d02e6b",
+          "author": "Edgar Cabrera",
+          "date": "2026-11-03",
+          "message": "docs(sketches): incorporar proceso Archify, prompts clave, matriz de validacion y atajos de la Practica 07",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/b5c688f1a11598bae2e4562e2a82f14f50d02e6b"
+        },
+        {
+          "hash": "a1274a1d1b53d79f978903484d72531d6f19cce3",
+          "author": "Edgar Cabrera",
+          "date": "2026-11-17",
+          "message": "fix(sketches): ordenar pantallas y navegacion secuencial en recorrido natural de usuario",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/a1274a1d1b53d79f978903484d72531d6f19cce3"
+        },
+        {
+          "hash": "8f7a33b4bc980ce1874ee92d876b042e2fa02aba",
+          "author": "Edgar Cabrera",
+          "date": "2026-11-19",
+          "message": "feat(sketches): add Google, Facebook, and LinkedIn icons to social login buttons",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/8f7a33b4bc980ce1874ee92d876b042e2fa02aba"
+        },
+        {
+          "hash": "26199adf214ce7fb917184c41910b34d985b1108",
+          "author": "Edgar Cabrera",
+          "date": "2026-11-19",
+          "message": "feat(sketches): order Splash Screen (C1) first and Loading Screen (E6) second across all flows",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/26199adf214ce7fb917184c41910b34d985b1108"
+        },
+        {
+          "hash": "41af1fd61a20f115fd8b354ce3bbbd77919f382b",
+          "author": "Edgar Cabrera",
+          "date": "2026-11-19",
+          "message": "feat(sketches): redisenar Splash Screen (Launch Screen) y Loading Screen (Skeleton Sync) bajo estandares UX/UI",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/41af1fd61a20f115fd8b354ce3bbbd77919f382b"
+        },
+        {
+          "hash": "608c6397e518335f5cc7f67c439d0c57b0738c92",
+          "author": "Edgar Cabrera",
+          "date": "2026-11-19",
+          "message": "feat(sketches): alinear medidas y estructura de sketches y wireframes 1:1 con el prototipo",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/608c6397e518335f5cc7f67c439d0c57b0738c92"
+        },
+        {
+          "hash": "e77b384a4c16943211f0d6b214676f325aafceb1",
+          "author": "Edgar Cabrera",
+          "date": "2026-12-02",
+          "message": "fix(sketches): rename E1 to Home/Inicio, switch OAuth icons to GitHub/Discord, remove C2/C3 lock screens",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/e77b384a4c16943211f0d6b214676f325aafceb1"
+        }
+      ],
+      "authors": [
+        "Edgar Cabrera"
+      ],
+      "start": "2026-10-26",
+      "end": "2026-12-02",
+      "count": 10
+    },
+    {
+      "id": "alcance:readme",
+      "name": "readme",
+      "groupType": "alcance",
+      "commits": [
+        {
+          "hash": "ddd859453bec21a5534e230cad9e3823a0d5c660",
+          "author": "Edgar Cabrera",
+          "date": "2026-10-29",
+          "message": "docs(readme): referenciar README de Sketches en tabla del proyecto",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/ddd859453bec21a5534e230cad9e3823a0d5c660"
+        }
+      ],
+      "authors": [
+        "Edgar Cabrera"
+      ],
+      "start": "2026-10-29",
+      "end": "2026-10-29",
+      "count": 1
+    },
+    {
+      "id": "alcance:wireframes",
+      "name": "wireframes",
+      "groupType": "alcance",
+      "commits": [
+        {
+          "hash": "c47cf355a3e7fd7186d3d41b22675a335b5c4af7",
+          "author": "Edgar Cabrera",
+          "date": "2026-10-29",
+          "message": "chore(wireframes): normalizar salto de linea en wireframe-redlines.js",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/c47cf355a3e7fd7186d3d41b22675a335b5c4af7"
+        },
+        {
+          "hash": "220eb90cb4ac1d3eca60c76210da35edf46d51a1",
+          "author": "Edgar Cabrera",
+          "date": "2026-10-29",
+          "message": "feat(wireframes): implementar laminas tecnicas de cajas y medidas con cotas CAD y redlines (#E0003C)",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/220eb90cb4ac1d3eca60c76210da35edf46d51a1"
+        }
+      ],
+      "authors": [
+        "Edgar Cabrera"
+      ],
+      "start": "2026-10-29",
+      "end": "2026-10-29",
+      "count": 2
+    },
+    {
+      "id": "alcance:mockups",
+      "name": "mockups",
+      "groupType": "alcance",
+      "commits": [
+        {
+          "hash": "eb8e0ddf393f06d9e6126d8aaefd122017d894d4",
+          "author": "Edgar Cabrera",
+          "date": "2026-11-04",
+          "message": "feat(mockups): incorporar fotografias reales de dormitorios, edificio, comprobante SPEI y retratos",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/eb8e0ddf393f06d9e6126d8aaefd122017d894d4"
+        }
+      ],
+      "authors": [
+        "Edgar Cabrera"
+      ],
+      "start": "2026-11-04",
+      "end": "2026-11-04",
+      "count": 1
+    },
+    {
+      "id": "alcance:docs",
+      "name": "docs",
+      "groupType": "alcance",
+      "commits": [
+        {
+          "hash": "ec0695d9ec8adf995633994d614efae422720793",
+          "author": "Edgar Cabrera",
+          "date": "2026-11-09",
+          "message": "fix(docs): corregir adscripcion institucional a Universidad Tecnologica de Xicotepec de Juarez (UTXJ)",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/ec0695d9ec8adf995633994d614efae422720793"
+        }
+      ],
+      "authors": [
+        "Edgar Cabrera"
+      ],
+      "start": "2026-11-09",
+      "end": "2026-11-09",
+      "count": 1
+    },
+    {
+      "id": "alcance:raci",
+      "name": "raci",
+      "groupType": "alcance",
+      "commits": [
+        {
+          "hash": "1cb828452b3e9e2a7e29293db9a299a58d3294e9",
+          "author": "Edgar Cabrera",
+          "date": "2026-11-09",
+          "message": "feat(raci): agregar Matriz RACI interactiva y documentacion generada con Archify AI",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/1cb828452b3e9e2a7e29293db9a299a58d3294e9"
+        }
+      ],
+      "authors": [
+        "Edgar Cabrera"
+      ],
+      "start": "2026-11-09",
+      "end": "2026-11-09",
+      "count": 1
+    },
+    {
+      "id": "autor:giovany",
+      "name": "giovany",
+      "groupType": "autor",
+      "commits": [
+        {
+          "hash": "477e6bc844fc2f08fe6bae4e84116f9d0ce7e4d1",
+          "author": "giovany",
+          "date": "2026-11-18",
+          "message": "se agrego el flujo de trabajo",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/477e6bc844fc2f08fe6bae4e84116f9d0ce7e4d1"
+        },
+        {
+          "hash": "71e46226b00414ba92aa7b8dca7acd832e6f08b6",
+          "author": "giovany",
+          "date": "2026-11-23",
+          "message": "Merge branch 'workflow' into main",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/71e46226b00414ba92aa7b8dca7acd832e6f08b6"
+        },
+        {
+          "hash": "6890b6edf952197fc7395c6803415f9dcae16b12",
+          "author": "giovany",
+          "date": "2026-12-03",
+          "message": "Merge branch 'Plantillas' of https://github.com/JFFA25/SICPES_INTEGRADORA into Plantillas",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/6890b6edf952197fc7395c6803415f9dcae16b12"
+        }
+      ],
+      "authors": [
+        "giovany"
+      ],
+      "start": "2026-11-18",
+      "end": "2026-12-03",
+      "count": 3
+    },
+    {
+      "id": "alcance:workflow",
+      "name": "workflow",
+      "groupType": "alcance",
+      "commits": [
+        {
+          "hash": "2d21c0a436cc311d60427dd977c3f6855e5a2c67",
+          "author": "giovany",
+          "date": "2026-11-18",
+          "message": "feat(workflow): agregar flujo de trabajo de SICPES",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/2d21c0a436cc311d60427dd977c3f6855e5a2c67"
+        },
+        {
+          "hash": "e3057170ef137328be5e365990cd7718c42e0788",
+          "author": "giovany",
+          "date": "2026-11-23",
+          "message": "feat(workflow): reemplazar workflows por simulación animada de reserva de habitación",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/e3057170ef137328be5e365990cd7718c42e0788"
+        }
+      ],
+      "authors": [
+        "giovany"
+      ],
+      "start": "2026-11-18",
+      "end": "2026-11-23",
+      "count": 2
+    },
+    {
+      "id": "alcance:plantillas",
+      "name": "plantillas",
+      "groupType": "alcance",
+      "commits": [
+        {
+          "hash": "ea257843d5ec566fd36f4ae146ae6f8639ab0f36",
+          "author": "giovany",
+          "date": "2026-11-30",
+          "message": "feat(plantillas): agregar presupuesto del proyecto y presupuesto anual de la empresa",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/ea257843d5ec566fd36f4ae146ae6f8639ab0f36"
+        },
+        {
+          "hash": "a2c4f0294e65fb01f57da244d3c76e91d83e9763",
+          "author": "giovany",
+          "date": "2026-12-03",
+          "message": "fix(plantillas): poner al M.T.I. Marco Antonio R. como cliente en las firmas",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/a2c4f0294e65fb01f57da244d3c76e91d83e9763"
+        },
+        {
+          "hash": "0627ac77c4e05effa391d555c4b8499784fd0419",
+          "author": "giovany",
+          "date": "2026-12-03",
+          "message": "feat(plantillas): agregar plantillas corregidas v2.0 en PDF y ordenar el README por ciclo del proyecto",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/0627ac77c4e05effa391d555c4b8499784fd0419"
+        },
+        {
+          "hash": "4ec4a51c9872db87990155b0214df1316142ced6",
+          "author": "giovany",
+          "date": "2026-12-06",
+          "message": "fix(plantillas): quitar el logo de la universidad de las plantillas",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/4ec4a51c9872db87990155b0214df1316142ced6"
+        }
+      ],
+      "authors": [
+        "giovany"
+      ],
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "count": 4
+    },
+    {
+      "id": "autor:edwinhdzcm",
+      "name": "Edwinhdzcm",
+      "groupType": "autor",
+      "commits": [
+        {
+          "hash": "382b8ac9e2a2d991779980cf38a52c7a80335842",
+          "author": "Edwinhdzcm",
+          "date": "2026-12-01",
+          "message": "Plantillas",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/382b8ac9e2a2d991779980cf38a52c7a80335842"
+        },
+        {
+          "hash": "fb6c77524127e1e2629c2ec0286a29f51d6a3b53",
+          "author": "Edwinhdzcm",
+          "date": "2026-12-06",
+          "message": "Fusion de Ramal",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/fb6c77524127e1e2629c2ec0286a29f51d6a3b53"
+        },
+        {
+          "hash": "c57d07d841fbc7b260b988b9d447efb03698374c",
+          "author": "Edwinhdzcm",
+          "date": "2026-12-06",
+          "message": "Plantillas",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/c57d07d841fbc7b260b988b9d447efb03698374c"
+        },
+        {
+          "hash": "1df6b31e3a66a7f54c855c8048aea9d8378ccb97",
+          "author": "Edwinhdzcm",
+          "date": "2026-12-06",
+          "message": "Plantillas",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/1df6b31e3a66a7f54c855c8048aea9d8378ccb97"
+        },
+        {
+          "hash": "cf68172c3dc563cc1fb291ab1a04f64657fc99bf",
+          "author": "Edwinhdzcm",
+          "date": "2026-12-06",
+          "message": "Plantillas",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/cf68172c3dc563cc1fb291ab1a04f64657fc99bf"
+        },
+        {
+          "hash": "036a8c2cfb5478eeab0e74cb1c7b47f6fa65d996",
+          "author": "Edwinhdzcm",
+          "date": "2026-12-06",
+          "message": "Plantillas",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/036a8c2cfb5478eeab0e74cb1c7b47f6fa65d996"
+        },
+        {
+          "hash": "61463710212127ee4c1ce7465a1dc27d9ba7810f",
+          "author": "Edwinhdzcm",
+          "date": "2026-12-06",
+          "message": "Plantillas",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/61463710212127ee4c1ce7465a1dc27d9ba7810f"
+        },
+        {
+          "hash": "de15395148ead5045ad283388df509b7df8db947",
+          "author": "Edwinhdzcm",
+          "date": "2026-12-06",
+          "message": "Plantillas",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/de15395148ead5045ad283388df509b7df8db947"
+        },
+        {
+          "hash": "3595743697085d89b9579e2782adbf779dc94914",
+          "author": "Edwinhdzcm",
+          "date": "2026-12-06",
+          "message": "Plantillas",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/3595743697085d89b9579e2782adbf779dc94914"
+        },
+        {
+          "hash": "3ee2b0c41eb1a01aff6db6a5f534c492a80f95a3",
+          "author": "Edwinhdzcm",
+          "date": "2026-12-06",
+          "message": "Plantillas",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/3ee2b0c41eb1a01aff6db6a5f534c492a80f95a3"
+        },
+        {
+          "hash": "d6be6b396f258500ce67d1f9e02ef37425e8e97f",
+          "author": "Edwinhdzcm",
+          "date": "2026-12-06",
+          "message": "Plantillas",
+          "url": "https://github.com/JFFA25/SICPES_INTEGRADORA/commit/d6be6b396f258500ce67d1f9e02ef37425e8e97f"
+        }
+      ],
+      "authors": [
+        "Edwinhdzcm"
+      ],
+      "start": "2026-12-01",
+      "end": "2026-12-06",
+      "count": 11
+    }
+  ]
+}

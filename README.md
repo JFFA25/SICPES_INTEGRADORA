@@ -143,6 +143,7 @@ El diagrama es interactivo: al hacer clic en cada componente se abre su detalle,
 - [Práctica 05 · Diagrama de Roles de Usuario](https://jffa25.github.io/SICPES_INTEGRADORA/RolesDeUsuario/diagrama-roles-usuario-sicpes.html)
 - [Práctica 07 · Sketches y navegación](https://jffa25.github.io/SICPES_INTEGRADORA/Sketches/index.html)
 - [Diagrama de Arquitectura](https://jffa25.github.io/SICPES_INTEGRADORA/DiagramaDeArquitectura/arquitectura.html)
+- [Diagrama de Gantt interactivo](https://jffa25.github.io/SICPES_INTEGRADORA/gantt/gantt.html)
 - [Matriz RACI del Proyecto](https://jffa25.github.io/SICPES_INTEGRADORA/MatrizRACI/index.html)
 - [Workflow de reserva de habitación](https://jffa25.github.io/SICPES_INTEGRADORA/workflow/reserva-habitacion.html)
 - [Reportes de Grafana, Loki y Prometheus](https://jffa25.github.io/SICPES_INTEGRADORA/ReportesGrafana/Reportes_Grafana.html)
@@ -203,9 +204,22 @@ El organigrama muestra cómo se reparte el trabajo en el equipo: la líder de pr
 
 ### Cronograma (Gantt)
 
-El diagrama de Gantt organiza las actividades del proyecto en el tiempo: qué tareas hay, cuánto duran, en qué orden se hacen y cuáles dependen de otras. Sirve para dar seguimiento al avance y detectar retrasos.
+El diagrama de Gantt organiza las actividades del proyecto en el tiempo y permite dar seguimiento al avance. La imagen es una vista previa; haz clic en ella o en el enlace para abrir el Gantt interactivo generado desde el historial de Git.
 
-![Gantt](images/Diagrama_Gantt_SICPES.jpeg)
+<p align="center">
+  <a href="https://jffa25.github.io/SICPES_INTEGRADORA/gantt/gantt.html">
+    <img src="images/Diagrama_Gantt_SICPES.jpeg" alt="Vista previa del cronograma Gantt de SICPES. Abrir el diagrama interactivo publicado en GitHub Pages." width="900"/>
+  </a>
+</p>
+
+El diagrama interactivo se actualiza automáticamente en cada push a `main`. Para generarlo y visualizarlo en local, ejecuta desde la raíz del repositorio:
+
+```powershell
+node gantt/scripts/generar-gantt.js
+py -m http.server 8000 --directory gantt
+```
+
+Después abre `http://localhost:8000/gantt.html` en el navegador.
 
 
 
