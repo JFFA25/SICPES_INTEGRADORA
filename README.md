@@ -234,10 +234,11 @@ Los documentos formales de SICPES están en PDF y siguen el ciclo de vida del pr
 
 | Desarrollador | Rol | GitHub |
 | :--- | :--- | :--- |
-| **Jose Francisco Flores Amador** | Líder de Proyecto / Fullstack / Documentación | [@JFFA25](https://github.com/JFFA25) |
-| **Edgar Cabrera Velázquez** | Backend / Lógica del sistema | [@Edgar-Cbr](https://github.com/Edgar-Cbr) |
-| **Edwin Hernández Campos** | Base de datos / Estructura | [@Edwinhdzcm](https://github.com/Edwinhdzcm) |
-| **Giovany Raul Pazos Cruz** | Frontend / Interfaz | [@giova0412](https://github.com/giova0412) |
+| **Jose Francisco Flores Amador** | Líder de Proyecto / Fullstack / Documentación | [![JFFA25](https://img.shields.io/badge/@JFFA25-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/JFFA25) |
+| **Edgar Cabrera Velázquez** | Backend / Lógica del sistema | [![Edgar-Cbr](https://img.shields.io/badge/@Edgar--Cbr-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Edgar-Cbr) |
+| **Edwin Hernández Campos** | Base de datos / Estructura | [![Edwinhdzcm](https://img.shields.io/badge/@Edwinhdzcm-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Edwinhdzcm) |
+| **Giovany Raul Pazos Cruz** | Frontend / Interfaz | [![giova0412](https://img.shields.io/badge/@giova0412-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/giova0412) |
+| **Todos** | Pruebas / Soporte / Documentación | [![Todos](https://img.shields.io/badge/@Todos-181717?style=flat-square&logo=github&logoColor=white)](https://github.com) |
 
 ## Docente
 
