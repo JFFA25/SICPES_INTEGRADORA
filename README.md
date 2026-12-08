@@ -55,7 +55,20 @@ Descarga directamente los instaladores compilados de SICPES correspondientes a l
 | ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) | `SICPES_Android.apk` · 56.8 MB | [![Descargar APK](https://img.shields.io/badge/Descargar-APK-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/JFFA25/SICPES_INTEGRADORA/releases/download/v1.0.0/SICPES_Android.apk) | Habilitar *"Instalar aplicaciones de orígenes desconocidos"*. |
 | ![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white) | `SICPES_iOS.ipa` · 21.0 MB | [![Descargar IPA](https://img.shields.io/badge/Descargar-IPA-0A84FF?style=flat-square&logo=apple&logoColor=white)](https://github.com/JFFA25/SICPES_INTEGRADORA/releases/download/v1.0.0/SICPES_iOS.ipa) | Paquete sin firma (`--no-codesign`). Instalar con **Sideloadly** o **AltStore**. |
 
+
+Prueba la aplicación Android directamente en el navegador:
+
+[![Probar SICPES en Appetize](https://img.shields.io/badge/Probar%20app-Appetize-6F42C1?style=for-the-badge&logo=android&logoColor=white)](https://appetize.io/app/b_kp7dti6vbvrdfryei5egrlybqu)
+
 [![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-2E6B55?style=flat-square&logo=github&logoColor=white)](https://github.com/JFFA25/SICPES_INTEGRADORA/releases/tag/v1.0.0) Consulta todos los archivos e información de esta versión en la página del release.
+
+## Preview de las interfaces
+
+| Aplicación móvil | PWA |
+| :---: | :---: |
+| <img src="Screens/imagenes/img22.jpeg" alt="Vista previa de la aplicación móvil SICPES" width="180"> | <img src="Sketches/mockups-pwa.png" alt="Vista previa de la PWA SICPES" width="600"> |
+
+Consulta todas las [capturas de la web y la aplicación móvil](Screens/README.md) o explora los [prototipos interactivos](https://jffa25.github.io/SICPES_INTEGRADORA/Sketches/index.html#prototype/mobile/student/landing).
 
 ## Resumen Ejecutivo
 

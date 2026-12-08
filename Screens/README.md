@@ -46,20 +46,14 @@ Las siguientes capturas muestran el flujo móvil de acceso y el portal del resid
 
 ### Inicio y acceso
 
-| Página principal | Registro |
-| --- | --- |
-| ![Página principal de SICPES en una pantalla móvil](imagenes/img18.jpeg) | ![Formulario móvil para crear una cuenta](imagenes/img19.jpeg) |
-
-| Inicio de sesión | Confirmación de correo |
-| --- | --- |
-| ![Formulario móvil de inicio de sesión](imagenes/img20.jpeg) | ![Pantalla que solicita confirmar el correo para activar la cuenta](imagenes/img21.jpeg) |
+| Página principal | Registro | Inicio de sesión |
+| --- | --- | --- |
+| <img src="imagenes/img18.jpeg" alt="Página principal de SICPES en una pantalla móvil" width="180"> | <img src="imagenes/img19.jpeg" alt="Formulario móvil para crear una cuenta" width="180"> | <img src="imagenes/img20.jpeg" alt="Formulario móvil de inicio de sesión" width="180"> |
+| <img src="imagenes/img21.jpeg" alt="Pantalla que solicita confirmar el correo para activar la cuenta" width="180"><br>Confirmación de correo |  |  |
 
 ### Portal del residente
 
-| Inicio | Reservar habitación |
-| --- | --- |
-| ![Panel móvil con resumen de residencia, pago y navegación](imagenes/img22.jpeg) | ![Pantalla móvil para elegir fecha, piso y tipo de habitación](imagenes/img23.jpeg) |
-
-| Pagos | Cuenta |
-| --- | --- |
-| ![Sección móvil de pagos con próximo pago e historial](imagenes/img24.jpeg) | ![Perfil móvil con datos personales y detalles de estancia](imagenes/img25.jpeg) |
+| Inicio | Reservar habitación | Pagos |
+| --- | --- | --- |
+| <img src="imagenes/img22.jpeg" alt="Panel móvil con resumen de residencia, pago y navegación" width="180"> | <img src="imagenes/img23.jpeg" alt="Pantalla móvil para elegir fecha, piso y tipo de habitación" width="180"> | <img src="imagenes/img24.jpeg" alt="Sección móvil de pagos con próximo pago e historial" width="180"> |
+| <img src="imagenes/img25.jpeg" alt="Perfil móvil con datos personales y detalles de estancia" width="180"><br>Cuenta |  |  |
