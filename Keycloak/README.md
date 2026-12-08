@@ -2,7 +2,7 @@
 
 ## Vista previa
 
-Abre la [vista previa interactiva](index.html) para leer el resumen, comparar la arquitectura actual con la alternativa evaluada y consultar el PDF original. El [documento fuente](Keycloak.pdf) es una evaluación técnica de cuatro páginas, versión 1.0, fechada el 6 de diciembre de 2026.
+Abre la [vista previa interactiva](https://jffa25.github.io/SICPES_INTEGRADORA/Keycloak/index.html) para leer el resumen, comparar la arquitectura actual con la alternativa evaluada y consultar el PDF original. El [documento fuente](https://jffa25.github.io/SICPES_INTEGRADORA/Keycloak/Keycloak.pdf) es una evaluación técnica de cuatro páginas, versión 1.0, fechada el 6 de diciembre de 2026.
 
 ## Decisión
 
