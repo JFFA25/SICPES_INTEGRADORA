@@ -246,5 +246,5 @@ Los documentos formales de SICPES están en PDF y siguen el ciclo de vida del pr
 
 | Docente | Rol | GitHub |
 | :--- | :--- | :--- |
-| **M.T.I Marco Antonio R.** | Asesor / Evaluador del proyecto | [![MTI-MarcoRH](https://img.shields.io/badge/@MTI-MarcoRH-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MTIMarcoRH) |
+| **M.T.I Marco Antonio R.** | Asesor / Evaluador del proyecto | [![MTI-MarcoRH](https://img.shields.io/badge/@MTI--MarcoRH-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MTI-MarcoRH) |
 
