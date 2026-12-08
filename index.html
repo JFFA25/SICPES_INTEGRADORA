@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SICPES · Proyecto Integrador</title>
-  <meta name="description" content="Sistema Integral de Control de Pensión de Estudiantes: Business Model Canvas, diagrama de roles, sketches, arquitectura, matriz RACI y Gantt interactivo.">
+  <meta name="description" content="Sistema Integral de Control de Pensión de Estudiantes: Business Model Canvas, diagrama de roles, sketches, arquitectura, evaluación de Keycloak, matriz RACI y Gantt interactivo.">
   <link rel="icon" href="images/SICPES_Producto.png">
   <style>
     :root{
@@ -30,6 +30,8 @@
     .card:focus-visible{outline:3px solid var(--g3);outline-offset:2px}
     .thumb{aspect-ratio:16/9;background:var(--soft);overflow:hidden;border-bottom:1px solid var(--line)}
     .thumb img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block}
+    .keycloak-thumb{display:grid;place-items:center;background:linear-gradient(135deg,#EAF4EC,#D7EBDD);color:var(--g1)}
+    .keycloak-thumb svg{width:88px;height:88px}
     .body{padding:16px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
     .tag{font:600 .72rem/1 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--g1)}
     .body h2{margin:0;font-size:1.25rem}
@@ -93,6 +95,22 @@
             <span class="tag">Arquitectura</span>
             <h2>Diagrama de Arquitectura</h2>
             <p>Capas, tecnologías, bases de datos y servicios externos, con detalle por componente y flujos animados.</p>
+            <span class="go">Abrir →</span>
+          </div>
+        </a>
+
+        <a class="card" href="Keycloak/index.html">
+          <div class="thumb keycloak-thumb" aria-hidden="true">
+            <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M50 8 82 20v24c0 22-13 39-32 48C31 83 18 66 18 44V20L50 8Z" fill="#fff" stroke="currentColor" stroke-width="5"/>
+              <path d="M42 49a10 10 0 1 1 15 8.7V70H43V57.7A10 10 0 0 1 42 49Z" fill="#EAF4EC" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+              <path d="M48 53v5" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="body">
+            <span class="tag">Decisión de arquitectura</span>
+            <h2>Evaluación de Keycloak</h2>
+            <p>Vista previa del PDF: beneficios, costos, riesgos de migración y motivos para no adoptarlo en esta etapa.</p>
             <span class="go">Abrir →</span>
           </div>
         </a>

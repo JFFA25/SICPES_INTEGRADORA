@@ -156,6 +156,7 @@ El diagrama es interactivo: al hacer clic en cada componente se abre su detalle,
 - [Práctica 05 · Diagrama de Roles de Usuario](https://jffa25.github.io/SICPES_INTEGRADORA/RolesDeUsuario/diagrama-roles-usuario-sicpes.html)
 - [Práctica 07 · Sketches y navegación](https://jffa25.github.io/SICPES_INTEGRADORA/Sketches/index.html)
 - [Diagrama de Arquitectura](https://jffa25.github.io/SICPES_INTEGRADORA/DiagramaDeArquitectura/arquitectura.html)
+- [Evaluación técnica de Keycloak](https://jffa25.github.io/SICPES_INTEGRADORA/Keycloak/index.html) · [PDF original](Keycloak/Keycloak.pdf)
 - [Diagrama de Gantt interactivo](https://jffa25.github.io/SICPES_INTEGRADORA/gantt/gantt.html)
 - [Matriz RACI del Proyecto](https://jffa25.github.io/SICPES_INTEGRADORA/MatrizRACI/index.html)
 - [Workflow de reserva de habitación](https://jffa25.github.io/SICPES_INTEGRADORA/workflow/reserva-habitacion.html)

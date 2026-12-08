@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vista previa de la evaluación técnica de Keycloak para SICPES: decisión, beneficios, costos y riesgos de integración.">
+  <title>Evaluación de Keycloak · SICPES</title>
+  <link rel="icon" href="../images/SICPES_Producto.png">
+  <style>
+    :root{
+      color-scheme:light;
+      --bg:#F3F7F1;--surface:#FFFFFF;--ink:#163524;--muted:#5C6E61;
+      --line:#D9E5D9;--green:#2F8A5C;--bright:#4CAF50;--soft:#EAF4EC;
+      --shadow:0 16px 38px #12301f12;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 12% 0,#DBEEDF 0,transparent 38%),var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:var(--green)}
+    .wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+    .top{padding:22px 0;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:800;letter-spacing:.04em}
+    .brand img{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#fff}
+    .brand small{color:var(--muted);font:600 .75rem ui-monospace,monospace}
+    .top a.back{font-size:.9rem;font-weight:700;text-decoration:none}
+    .hero{padding:45px 0 42px;display:grid;grid-template-columns:1.35fr .65fr;gap:30px;align-items:center}
+    .eyebrow,.label{font:700 .74rem ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--green)}
+    h1{font-size:clamp(2.4rem,6vw,4.7rem);line-height:1.02;letter-spacing:-.055em;margin:12px 0 16px}
+    .lead{max-width:65ch;color:var(--muted);font-size:1.12rem;margin:0}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+    .button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border:1px solid var(--green);border-radius:10px;background:var(--green);color:white;text-decoration:none;font-weight:750}
+    .button.secondary{background:var(--surface);color:var(--green)}
+    .button:hover{filter:brightness(.96)}
+    .decision{background:var(--ink);color:#FDFBF7;border-radius:20px;padding:25px;box-shadow:var(--shadow)}
+    .decision .label{color:#A8D9B3}
+    .decision strong{display:block;font-size:1.55rem;line-height:1.2;margin:9px 0}
+    .decision p{color:#D1E2D4;margin:0;font-size:.95rem}
+    main section{padding:22px 0 38px}
+    h2{font-size:clamp(1.55rem,3vw,2.1rem);letter-spacing:-.03em;line-height:1.2;margin:7px 0 12px}
+    .section-intro{max-width:72ch;margin:0 0 20px;color:var(--muted)}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .stat,.card,.architecture,.criteria,.pdf-panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+    .stat{padding:19px}
+    .stat strong{display:block;color:var(--green);font-size:1.35rem;margin-bottom:5px}
+    .stat span{color:var(--muted);font-size:.92rem}
+    .architecture{padding:22px}
+    .arch-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .arch-card{padding:18px;border:1px solid var(--line);border-radius:13px;background:#FBFDFB}
+    .arch-card.proposed{border-style:dashed;background:#F7FAF6}
+    .arch-card h3{margin:7px 0 12px;font-size:1.1rem}
+    .flow{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:12px 0}
+    .node{padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);font-size:.85rem;font-weight:700}
+    .node.key{border-color:#81C784;color:#1F6B45}
+    .arrow{color:var(--green);font-weight:900}
+    .arch-card p{color:var(--muted);font-size:.92rem;margin:8px 0 0}
+    .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .card{padding:20px}
+    .card .num{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--soft);color:var(--green);font-weight:850;font-size:.86rem}
+    .card h3{margin:10px 0 6px;font-size:1.05rem}
+    .card p{margin:0;color:var(--muted);font-size:.94rem}
+    .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--surface);box-shadow:var(--shadow)}
+    table{width:100%;border-collapse:collapse;min-width:660px}
+    th,td{padding:13px 15px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+    th{background:var(--soft);font-size:.83rem;color:#24563A}
+    td{font-size:.91rem}
+    tbody tr:last-child td{border-bottom:0}
+    .criteria{padding:22px}
+    .criteria ul{display:grid;grid-template-columns:1fr 1fr;gap:10px 26px;padding-left:22px;margin:12px 0 0}
+    .criteria li{padding-left:3px}
+    .callout{margin-top:16px;border-left:4px solid var(--bright);background:var(--soft);padding:14px 16px;border-radius:0 10px 10px 0;color:#315640}
+    .pdf-panel{overflow:hidden}
+    .pdf-head{padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+    .pdf-head p{margin:0;color:var(--muted);font-size:.9rem}
+    iframe{display:block;width:100%;height:min(78vh,900px);min-height:520px;border:0;border-top:1px solid var(--line);background:#E8ECE8}
+    footer{padding:14px 0 38px;color:var(--muted);font-size:.88rem}
+    :focus-visible{outline:3px solid #D3942E;outline-offset:3px}
+    @media(max-width:760px){
+      .hero{grid-template-columns:1fr;padding-top:28px}
+      .stats{grid-template-columns:1fr}
+      .arch-grid,.cards,.criteria ul{grid-template-columns:1fr}
+      .architecture,.criteria{padding:16px}
+      iframe{height:68vh;min-height:420px}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="../index.html">
+        <img src="../images/SICPES_Producto.png" alt="">
+        <span>SICPES <small>/ DECISIONES DE ARQUITECTURA</small></span>
+      </a>
+      <a class="back" href="../index.html">← Inicio del proyecto</a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div>
+          <div class="eyebrow">Evaluación técnica · 6 de diciembre de 2026 · versión 1.0</div>
+          <h1 id="page-title">¿Keycloak en SICPES?</h1>
+          <p class="lead">Una vista visual del PDF: qué resuelve Keycloak, qué ya resuelve SICPES y por qué la recomendación es no incorporarlo en esta etapa.</p>
+          <div class="hero-actions">
+            <a class="button" href="#documento">Ver PDF en esta página</a>
+            <a class="button secondary" href="Keycloak.pdf" target="_blank" rel="noopener">Abrir PDF original</a>
+          </div>
+        </div>
+        <aside class="decision" aria-label="Decisión de la evaluación">
+          <div class="label">Decisión del documento</div>
+          <strong>No se adopta por ahora</strong>
+          <p>La autenticación actual ya cubre el alcance descrito. El valor adicional no compensa hoy el servicio, la operación y el riesgo de migración.</p>
+        </aside>
+      </section>
+
+      <section aria-labelledby="summary-title">
+        <div class="eyebrow">En una mirada</div>
+        <h2 id="summary-title">La razón principal es de proporción</h2>
+        <p class="section-intro">Keycloak es una opción válida para centralizar identidad. La evaluación concluye que SICPES todavía no necesita esa capa independiente: el costo y la complejidad serían inmediatos, mientras que el beneficio del inicio de sesión único no se aprovecharía sustancialmente.</p>
+        <div class="stats">
+          <article class="stat"><strong>Capacidad existente</strong><span>Cuenta propia, verificación y recuperación por correo; acceso social con Google, GitHub y Discord, según el PDF.</span></article>
+          <article class="stat"><strong>+1 servicio que operar</strong><span>Keycloak tendría que desplegarse, actualizarse, respaldarse, protegerse y monitorearse junto al resto de SICPES.</span></article>
+          <article class="stat"><strong>Migración transversal</strong><span>El cambio afecta el inicio de sesión de web, backend y app móvil, además de las cuentas y contraseñas existentes.</span></article>
+        </div>
+      </section>
+
+      <section aria-labelledby="architecture-title">
+        <div class="eyebrow">Comparación de arquitectura</div>
+        <h2 id="architecture-title">Lo actual frente a lo propuesto</h2>
+        <div class="architecture">
+          <div class="arch-grid">
+            <article class="arch-card">
+              <div class="label">Actual · descrito en la evaluación</div>
+              <h3>Autenticación propia de SICPES</h3>
+              <div class="flow" aria-label="Clientes SICPES conectan con su autenticación y base de datos actual">
+                <span class="node">Web / móvil</span><span class="arrow" aria-hidden="true">→</span>
+                <span class="node">Backend SICPES</span><span class="arrow" aria-hidden="true">→</span>
+                <span class="node">TiDB</span>
+              </div>
+              <p>El informe describe cuenta y recuperación por correo, sesión web con cookie, JWT para la app móvil y proveedores sociales ya disponibles.</p>
+            </article>
+            <article class="arch-card proposed">
+              <div class="label">Alternativa evaluada · no implementada</div>
+              <h3>Keycloak como proveedor de identidad</h3>
+              <div class="flow" aria-label="Clientes SICPES redirigen a Keycloak, que devuelve tokens al backend">
+                <span class="node">Web / móvil</span><span class="arrow" aria-hidden="true">↔</span>
+                <span class="node key">Keycloak</span><span class="arrow" aria-hidden="true">→</span>
+                <span class="node">Backend</span>
+              </div>
+              <p>Añadiría otro servicio y su propia persistencia. Aplicaciones y backend tendrían que validar tokens y coordinar el cambio de flujo.</p>
+            </article>
+          </div>
+          <div class="callout"><strong>Importante:</strong> este preview resume una evaluación documental; no instala Keycloak ni cambia el inicio de sesión de SICPES.</div>
+        </div>
+      </section>
+
+      <section aria-labelledby="reasons-title">
+        <div class="eyebrow">Motivos de la decisión</div>
+        <h2 id="reasons-title">Por qué no se integró en SICPES</h2>
+        <div class="cards">
+          <article class="card"><span class="num">01</span><h3>Funcionalidad duplicada</h3><p>El informe considera que registro, verificación, recuperación y los proveedores sociales ya cubren lo necesario. Keycloak no añade una capacidad prioritaria para el usuario final en el estado actual.</p></article>
+          <article class="card"><span class="num">02</span><h3>Más infraestructura y operación</h3><p>Se suma un servicio Java que requiere despliegue, actualizaciones, HTTPS, monitoreo y respaldos. En hospedaje gratuito, el documento también advierte sobre suspensión y arranques lentos.</p></article>
+          <article class="card"><span class="num">03</span><h3>Persistencia adicional por resolver</h3><p>La evaluación señala que TiDB no figura entre las bases listadas para Keycloak y anticipa una base separada. Eso implica revisar compatibilidad y operar usuarios, respaldos y recuperación en dos sistemas.</p></article>
+          <article class="card"><span class="num">04</span><h3>Riesgo en cuentas y contraseñas</h3><p>La migración afectaría web, backend y móvil a la vez. Las contraseñas existentes no se trasladan automáticamente: habría que validar la migración de hashes o planear restablecimientos.</p></article>
+          <article class="card"><span class="num">05</span><h3>Nuevo punto crítico de disponibilidad</h3><p>Si Keycloak deja de responder, los usuarios podrían no iniciar sesión aunque el resto de SICPES esté disponible. La autenticación pasaría a depender de ese servicio.</p></article>
+          <article class="card"><span class="num">06</span><h3>Discord requiere una extensión</h3><p>El PDF indica que Discord depende de una extensión comunitaria que no considera suficientemente revisada. Añadirla trae mantenimiento y una revisión adicional de acceso a datos sensibles.</p></article>
+        </div>
+      </section>
+
+      <section aria-labelledby="comparison-title">
+        <div class="eyebrow">Balance de la evaluación</div>
+        <h2 id="comparison-title">¿Qué se gana y qué se asume?</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Aspecto</th><th>SICPES actual</th><th>Con Keycloak</th><th>Lectura para esta etapa</th></tr></thead>
+            <tbody>
+              <tr><td>Inicio de sesión único (SSO)</td><td>Un sistema principal</td><td>Útil entre varias aplicaciones</td><td>Beneficio limitado ahora; puede cambiar si SICPES se amplía.</td></tr>
+              <tr><td>Autenticación en dos pasos</td><td>No incluida como 2FA; hay verificación por correo</td><td>Opción integrada</td><td>Reevaluar si se vuelve un requisito obligatorio o de auditoría.</td></tr>
+              <tr><td>Proveedores sociales</td><td>Google, GitHub y Discord descritos como existentes</td><td>Google/GitHub integrables; Discord depende de extensión</td><td>La migración no es equivalente en todos los proveedores.</td></tr>
+              <tr><td>Operación y datos</td><td>Autenticación en la arquitectura existente</td><td>Nuevo servicio y persistencia por administrar</td><td>Más carga operativa y más componentes críticos.</td></tr>
+              <tr><td>Contraseñas actuales</td><td>El informe indica contraseñas almacenadas con bcrypt</td><td>Migración o restablecimiento</td><td>Hay que diseñar y probar el traspaso antes de cualquier adopción.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section aria-labelledby="revisit-title">
+        <div class="eyebrow">No es un “nunca”</div>
+        <h2 id="revisit-title">Cuándo tendría sentido reconsiderarlo</h2>
+        <div class="criteria">
+          <p class="section-intro">El propio documento recomienda reevaluar Keycloak si aparece una necesidad que justifique su costo operativo:</p>
+          <ul>
+            <li>SICPES crece a varias aplicaciones que deban compartir un inicio de sesión.</li>
+            <li>La institución exige autenticación en dos pasos obligatoria o auditoría de accesos.</li>
+            <li>Se necesita conectar con un directorio existente, como LDAP o Active Directory.</li>
+            <li>Hay infraestructura propia y una persona responsable de operar el servicio.</li>
+          </ul>
+          <div class="callout">La ruta futura propuesta es tratar Keycloak como otro proveedor OIDC, con redirección y callback, siguiendo un patrón similar al flujo social ya descrito; primero habría que planear compatibilidad, cuentas y continuidad.</div>
+        </div>
+      </section>
+
+      <section id="documento" aria-labelledby="pdf-title">
+        <div class="eyebrow">Fuente primaria</div>
+        <h2 id="pdf-title">Evaluación técnica de Keycloak</h2>
+        <p class="section-intro">Documento original: SICPES, versión 1.0, fechado el 6 de diciembre de 2026. La decisión formal indicada en la portada es “No se adopta por ahora”.</p>
+        <div class="pdf-panel">
+          <div class="pdf-head">
+            <p>Si el visor no aparece en tu navegador, usa el enlace para abrir o descargar el archivo.</p>
+            <a class="button secondary" href="Keycloak.pdf" target="_blank" rel="noopener">Abrir PDF ↗</a>
+          </div>
+          <iframe src="Keycloak.pdf" title="Documento original: Evaluación técnica de Keycloak"></iframe>
+        </div>
+      </section>
+    </main>
+    <footer>Resumen basado en las páginas 1–4 de <a href="Keycloak.pdf">Keycloak.pdf</a> y contrastado con la arquitectura documentada de SICPES. No representa una integración desplegada.</footer>
+  </div>
+</body>
+</html>
