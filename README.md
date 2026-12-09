@@ -58,7 +58,7 @@ Descarga directamente los instaladores compilados de SICPES correspondientes a l
 
 Prueba la aplicación Android directamente en el navegador:
 
-[![Probar SICPES en Appetize](https://img.shields.io/badge/Probar%20app-Appetize-6F42C1?style=for-the-badge&logo=android&logoColor=white)](https://appetize.io/app/b_kp7dti6vbvrdfryei5egrlybqu)
+[![Probar SICPES en Appetize](https://img.shields.io/badge/Probar%20app-Appetize-6F42C1?style=for-the-badge&logo=android&logoColor=white)](https://appetize.io/app/b_m57wbxis7mv4e4ipk2avttxyuq)
 
 [![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-2E6B55?style=flat-square&logo=github&logoColor=white)](https://github.com/JFFA25/SICPES_INTEGRADORA/releases/tag/v1.0.0) Consulta todos los archivos e información de esta versión en la página del release.
 
