@@ -52,7 +52,7 @@ Descarga directamente los instaladores compilados de SICPES correspondientes a l
 
 | Plataforma | Archivo | Descarga | Nota de instalación |
 | :--- | :--- | :--- | :--- |
-| ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) | `SICPES_Android.apk` · 56.8 MB | [![Descargar APK](https://img.shields.io/badge/Descargar-APK-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/JFFA25/SICPES_INTEGRADORA/releases/download/v1.0.0/SICPES_Mobile_V2.apk) | Habilitar *"Instalar aplicaciones de orígenes desconocidos"*. |
+| ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) | `SICPES_Android.apk` · 56.8 MB | [![Descargar APK](https://img.shields.io/badge/Descargar-APK-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/JFFA25/SICPES_INTEGRADORA/releases/download/v1.0.0/SICPES_Up-v3.apk) | Habilitar *"Instalar aplicaciones de orígenes desconocidos"*. |
 | ![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white) | `SICPES_iOS.ipa` · 21.0 MB | [![Descargar IPA](https://img.shields.io/badge/Descargar-IPA-0A84FF?style=flat-square&logo=apple&logoColor=white)](https://github.com/JFFA25/SICPES_INTEGRADORA/releases/download/v1.0.0/SICPES_iOS.ipa) | Paquete sin firma (`--no-codesign`). Instalar con **Sideloadly** o **AltStore**. |
 
 
