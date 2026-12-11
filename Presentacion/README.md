@@ -6,23 +6,6 @@ Presentación del proyecto **Sistema Integral de Control de Pensión de Estudian
 
 ### Versión PDF
 
-<p align="center">
-  <a href="SICPES.pdf">
-    <img src="https://img.shields.io/badge/Ver-PDF%20completo-D32F2F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Ver presentación en PDF"/>
-  </a>
-  <a href="SICPES.pptx">
-    <img src="https://img.shields.io/badge/Descargar-PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="Descargar presentación PowerPoint"/>
-  </a>
-</p>
-
-<p align="center">
-  <iframe
-    src="SICPES.pdf"
-    title="Presentación SICPES en PDF"
-    width="100%"
-    height="600"
-  ></iframe>
-</p>
 
 Si el visor integrado no aparece en tu navegador o en GitHub, abre directamente el documento:
 
